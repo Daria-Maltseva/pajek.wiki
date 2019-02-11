@@ -7,4 +7,5 @@ Examples 1-mode and 2-mode networks: [Test Datasets](http://mrvar.fdv.uni-lj.si/
 
 ## Different programs for Pajek files creation
 [Text2Pajek](http://www.pfeffer.at/txt2pajek/)     
-Data for bibliometric analysis [WoS2Pajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek)     
+Data for bibliometric analysis [WoS2Pajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek)  
+[My description of how to download data from the WoS and to install the WoS2Pajek program](https://drive.google.com/open?id=1ELk9X03MGDjoqClULSO2FyCwxhY8guE7rF4zHWskE0Y)     
