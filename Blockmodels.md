@@ -1,0 +1,1 @@
+[Vlado`s Lecture 9. Clustering and blockmodeling](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet:pdf:rnet8.pdf)
