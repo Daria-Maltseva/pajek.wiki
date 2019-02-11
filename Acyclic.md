@@ -1,1 +1,2 @@
-[Vlado`s lecture 7. Acyclic networks and patterns search](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet:pdf:rnet6.pdf)    
+[Vlado`s lecture 7. Acyclic networks and patterns search](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet:pdf:rnet6.pdf)   
+Maltseva D., Batagelj V. Social Network Analysis: Bibliographic Network Analysis of the Field and its Evolution. Part 1. Basic Statistics and Citation Network Analysis - [preprint of the article](https://arxiv.org/pdf/1812.05908.pdf) 
