@@ -1,0 +1,1 @@
+[Vlado`s lecture 7. Acyclic networks and patterns search](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet:pdf:rnet6.pdf)    
