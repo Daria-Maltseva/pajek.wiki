@@ -40,6 +40,10 @@ Network - Create new network - Transform - Remove - Lines with value - Lower tha
 Network - Create partititon - Islands - Generate networks with islands
 Network - Create partititon - Islands - Line Weights [minimum and maximum numbers of nodes in isands] 
 ```
+## Extract subnetwork from 1-mode network using partition 
+choose any network
+choose its partition
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of selected clusters [choose cluster you want]
 
 ## Extract subnetwork from 2-mode network using partition 
 
