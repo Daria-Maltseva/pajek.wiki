@@ -8,4 +8,4 @@ Datasets:
 
 [[Matrices and Permutation|Matrices_Perm]]    
 [[Roles and Positions: Equivalence|Equivalence]]    
-[[Blocks (blockmodeling on Structural and Regular Equivalence)|Blockmodeling]]    
+[[Blocks: Blockmodeling on Structural and Regular Equivalence|Blockmodeling]]    
