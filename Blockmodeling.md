@@ -215,9 +215,9 @@ Instead of using a particular type of equivalence to define the block types that
 ! The user has no control over the location of complete, empty, and regular blocks in the image matrix.
 - Generalized blockmodeling: the possibility of specifying (and fixing) the equivalence type of each block in the image matrix. 
 
-student_government.paj
-network info 
-partition info 
+student_government.paj    
+network info    
+partition info     
 
 ### Regular equivalence
 ```
