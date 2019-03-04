@@ -1,4 +1,4 @@
-# Blocks (blockmodeling on Structural and Regular Equivalence) 
+# Blocks: Blockmodeling on Structural and Regular Equivalence
 
 The blue lines divide the adjacency matrix into rectangles, and these rectangles are called blocks. We can describe the structure of the network (within and between positions) by analyzing the blocks of the adjacency matrix.
 A block contains the cells of an adjacency matrix that belong to the cross section of one or two classes.
