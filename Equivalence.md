@@ -63,7 +63,7 @@ Which clusters represent structural equivalence classes and which do not? Under 
 Hierarchy> Make Partition
 Partition - info 
 ```
-Create matrix: 
+### Create matrix  
 Select:    
 Hierarchical Clustering Permutation [Ward]    
 Partition from hierarchy    
