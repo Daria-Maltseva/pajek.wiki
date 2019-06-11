@@ -4,3 +4,8 @@ Welcome to the Pajek wiki!
 [[Creation of networks|Networks creation]]     
 [[Network analysis with Pajek|Analysis]]    
 
+### Workshop in Tomsk 
+
+Citation [data for Tomsk](https://cloud.mail.ru/public/541w/2yr6fyLK9)
+
+
