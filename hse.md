@@ -20,7 +20,7 @@ Networks
 
 ### Mltirelational network       
 
-Moreno sociogram: 
+Moreno sociogram:     
 [Original pic](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/c13.jpg)    
 [Keys](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/keys.jpg)    
 Descriptions [1](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/soc1.jpg), [2](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/soc2.jpg)    
