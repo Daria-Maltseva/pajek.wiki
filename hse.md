@@ -9,7 +9,7 @@
 
 ### Students
 Example of a simple network     
-[Network]()     
+[Network](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as11.net)     
 [Patition]()     
 
 ### Moreno
