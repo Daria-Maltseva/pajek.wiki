@@ -36,7 +36,7 @@ Article [The Strength of Weak Ties](https://www.journals.uchicago.edu/doi/abs/10
 
 ### 2-mode network 
 Add:     
-[Exploratory Social Network Analysis with Pajek](https://www.amazon.com/Exploratory-Social-Network-Analysis-Pajek/dp/1108474144) 
+[Exploratory Social Network Analysis with Pajek](https://www.amazon.com/Exploratory-Social-Network-Analysis-Pajek/dp/1108474144)      
 [Analysis and visualization of large networks with program package Pajek](https://casmodeling.springeropen.com/articles/10.1186/s40294-016-0017-8)      
 
 Coauthorship network throught network multiplication    
