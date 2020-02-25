@@ -7,13 +7,14 @@
 
 ## Datasets 
 
-### Students
-Example of a simple network     
+### Simple network    
+Students      
 [Network](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as11.net)     
 [Patition]()     
 
-### Moreno
-Еxample of multirelational network 
+### Mltirelational network       
+[Same students, more questions](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:pajek:students)
+Moreno  
 
-### Coauthorship 
-Exapmple of 2-mode network and network multiplication 
+### 2-mode network
+Coauthorship network throught network multiplication 
