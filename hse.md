@@ -8,9 +8,9 @@
 ## Datasets 
 
 ### Students
-Example of a simple network 
-[Network]()
-[Patition]()
+Example of a simple network     
+[Network]()     
+[Patition]()     
 
 ### Moreno
 Еxample of multirelational network 
