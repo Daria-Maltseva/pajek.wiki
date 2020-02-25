@@ -26,7 +26,7 @@ Moreno sociogram:
 Descriptions [1](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/soc1.jpg), [2](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/soc2.jpg)    
 Structures [1](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/str1.jpg), [2](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/str2.jpg)
 
-Bibliographic network: 
+Bibliographic network:     
 Books [Generalized Blockmodeling](https://www.cambridge.org/tw/academic/subjects/sociology/sociology-general-interest/generalized-blockmodeling)      
 Article [Clustering with relational constraint](https://link.springer.com/article/10.1007/BF02293706)     
 Article [Partitioning signed social networks](https://www.sciencedirect.com/science/article/abs/pii/S0378873308000397)     
