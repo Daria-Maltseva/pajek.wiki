@@ -7,7 +7,7 @@
 
 ## Datasets 
 
-### Simple network    
+### Simple networks    
 [Students dataset](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:pajek:students)      
 Networks     
 [Borrowing materials](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as11.net)        
@@ -18,9 +18,9 @@ Networks
 `Suppose you have a birthday next week and you organize a party. Whom would you like to invite to the party? Choose no more than 3 students`     
 [Patition](https://github.com/Daria-Maltseva/pajek/blob/master/as.clu)         
 
-### Mltirelational network       
+### Multirelational networks       
 
-Moreno sociogram:     
+**Moreno sociogram: **    
 [Original pic](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/c13.jpg)    
 [Keys](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/keys.jpg)    
 Descriptions [1](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/soc1.jpg), [2](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/soc2.jpg)    
@@ -29,7 +29,7 @@ Structures [1](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/str1.jpg), [2](h
 [Moreno net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Moreno.net)     
 [Moreno ini](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Moreno%20ini.ini)    
 
-Bibliographic network:     
+**Bibliographic network:   **  
 Books [Generalized Blockmodeling](https://www.cambridge.org/tw/academic/subjects/sociology/sociology-general-interest/generalized-blockmodeling)      
 Article [Clustering with relational constraint](https://link.springer.com/article/10.1007/BF02293706)     
 Article [Partitioning signed social networks](https://www.sciencedirect.com/science/article/abs/pii/S0378873308000397)     
