@@ -10,6 +10,7 @@ Datasets:
 [Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)   
 [Student government discussion network](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/student.htm)    
 
+Analyses:     
 [[Matrices and Permutation|Matrices_Perm]]    
 [[Roles and Positions: Equivalence|Equivalence]]    
 [[Blocks: Blockmodeling on Structural and Regular Equivalence|Blockmodeling]]    
