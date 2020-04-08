@@ -30,4 +30,5 @@ File> Network> Export as Matrix to EPS> Options
 Reorder network and double click on its name: 
 ```
 Operations> Network + Permutation - Reorder Network
+#don't forget to reorder the partition as well:       
 Operations> Partition + Permutation> Reorder Partition [dont forget reorder partitions and vectors]
