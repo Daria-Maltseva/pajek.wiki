@@ -1,4 +1,4 @@
-[Anuska Ferligoj - Lecture Introduction to blockmodeling](https://github.com/Daria-Maltseva/pajek/blob/master/Moscow%20Blockmodeling.pdf)
+[Anuska Ferligoj - Lecture Introduction to blockmodeling](https://github.com/Daria-Maltseva/pajek/blob/master/Moscow%20Blockmodeling.pdf)      
 [Vladimir Batagelj - Lecture. Clustering and blockmodeling](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet:pdf:rnet8.pdf)      
 Books:      
 de Nooy et al. 2018. Exploratory SNA with Pajek [Part12_Blockmodels](https://github.com/Daria-Maltseva/pajek/blob/master/Pajek_Part12_Blocmodels.pdf)
