@@ -38,7 +38,20 @@ Export -- Options
 * EPS Border    
 
 ## Customized representation for vertices, arcs and edges    
-Open the `net.` file and make changes there.   
+Open the `net.` file and make changes there, after the vertices / edges / arcs: 
+```
+*Vertices 
+....
+6 "John" 0.3337  0.5746 0.5000 WRITE HERE
+% serial number of node, title, coordinates 
+...
+*Edges
+2 3 1 WRITE HERE
+%first node, second node, line weight 
+*Arcs 
+1 4 1 WRITE HERE 
+%first node, second node, line weight 
+``` 
 ### Vertices:    
 * ic - interior color     
 * bc - border color      
