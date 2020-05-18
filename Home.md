@@ -3,6 +3,7 @@ Welcome to the Pajek wiki!
 [[Get started|Start]]    
 [[Creation of networks|Networks creation]]     
 [[Network analysis with Pajek|Analysis]]    
+[[Visualisation with Pajek|Visual]]   
 
 ### Workshop in Tomsk 
 
