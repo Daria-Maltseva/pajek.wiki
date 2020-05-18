@@ -29,7 +29,7 @@ Export -- 2D -- SVG -- General -- the picture may be different, opens in browser
 SVG -- Scalable Vector Graphics; EPS -- Encapsulated PostScript.     
 Export -- Options 
 * EPS/ SVG vertex default   
-** Shapes -- can be applied if no different shapes are specified in the file 
+** Shapes -- can be applied if no different shapes are specified in the net file 
 ** Exporting options overwrite Shapes files -- should be chosen     
 * EPS/ SVG line default     
 ** Besier curves: to have a curve, try Angle1 = 0, Velocity1 = 1, Angle2 = 0, Velocity2 = 1             
@@ -51,9 +51,10 @@ Label position:
 * lr - polar radius
 * lphi - polar angle   
 
+* Shapes: ellipse, box, diamond, triangle, cross, house, man, woman, empty 
 * Colors 
 ** Different formats: RGBFFCC00, RGB(1,0.8,0), CMYK0033FF00, CMYK(0,0.2,1,0)
-** Names of the colors in Pajek      
+** Names of the colors in Pajek (you can simply write them) - [Pajek manual page 103](http://mrvar.fdv.uni-lj.si/pajek/pajekman.pdf)      
 ** be sure to choose Optiions -- Colors -- Vertices / Vertcies border / Arcs /  -- As defined in input file   
 
 ```
@@ -76,10 +77,14 @@ Label position
 1 2  1 c Gray95 p Dots w 2 fos 20 lp 0.6 lr 10 la 270
 ``` 
 ### Arcs 
-Same + 
-ap - arrowhead 
+* ap - arrowhead 
 ```
 *Arcs
 2 3  1 ap 0.5
 ```
 
+### Using symbols 
+Add: Options -- Mark Vertices Using -- Cluster Symbols of Second Partition          
+Select Symbols: Options -- Symbols for Partition Clusters     
+Size: Export -- Options -- Symbol Size (0.75 = 75% of vertex size; -20 = absolute size in pixels, 20 is a recommended value)     
+** to make vertices invisible, set vertices border = 0, and vertices color = white.  
