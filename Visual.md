@@ -48,6 +48,7 @@ Open the `net.` file and make changes there, after the vertices / edges / arcs:
 *Edges
 2 3 1 WRITE HERE
 %first node, second node, line weight 
+... 
 *Arcs 
 1 4 1 WRITE HERE 
 %first node, second node, line weight 
