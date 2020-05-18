@@ -91,7 +91,7 @@ Label position
 1 2  1 c Gray95 p Dots w 2 fos 20 lp 0.6 lr 10 la 270
 ``` 
 ### Arcs 
-* ap - arrowhead 
+* ap - arrowhead position on the line 
 ```
 *Arcs
 2 3  1 ap 0.5
