@@ -29,7 +29,7 @@ Export -- 2D -- SVG -- General -- the picture may be different, opens in browser
 SVG -- Scalable Vector Graphics; EPS -- Encapsulated PostScript.     
 Export -- Options 
 * EPS/ SVG vertex default   
-** Shapes -- can be applied if no different shapes are specified in the net file 
+** Shapes -- can be applied if no different shapes are specified in the net file      
 ** Exporting options overwrite Shapes files -- should be chosen     
 * EPS/ SVG line default     
 ** Besier curves: to have a curve, try Angle1 = 0, Velocity1 = 1, Angle2 = 0, Velocity2 = 1             
