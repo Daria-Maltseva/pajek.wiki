@@ -32,7 +32,7 @@ Export -- Options
 ** Shapes -- can be applied if no different shapes are specified in the net file      
 ** Exporting options overwrite Shapes files -- should be chosen     
 * EPS/ SVG line default     
-** Besier curves: to have a curve, try Angle1 = 0, Velocity1 = 1, Angle2 = 0, Velocity2 = 1             
+** Besier curves: to have a straight line: Angle1 = 0, Velocity1 = 1, Angle2 = 0, Velocity2 = 1; for curves, try: Angle1 = 10, Velocity1 = 1, Angle2 = 10, Velocity2 = 1.                    
 * EPS/ SVG/ X3D/ VRML Size of vertices       
 * Background colors    
 * EPS Border    
@@ -96,6 +96,7 @@ Label position
 *Arcs
 2 3  1 ap 0.5
 ```
+** For edges and arcs the options should be specified on each line separately (or, if you want some options for ALL the lines, use the window `Options` in `Export`). 
 
 ### Using symbols 
 Add: Options -- Mark Vertices Using -- Cluster Symbols of Second Partition          
