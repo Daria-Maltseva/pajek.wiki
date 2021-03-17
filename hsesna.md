@@ -22,7 +22,7 @@ Pajek main window - Options - Read-Write - Save coordinates of vertices
 [as11.net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as11.net)        
 `Based on question "Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students"`      
 
-## Procedures - Vectors and partitions 
+## Procedures: Vectors and partitions 
 ### assigned vector or partition     
 [as.clu](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as.clu)     
 [as.vec](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as.vec)     
