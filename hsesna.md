@@ -104,5 +104,5 @@ From text tables to Pajek [Text2Pajek](http://www.pfeffer.at/txt2pajek/)
 Data for bibliometric analysis [WoS2Pajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek)
 
 ## Visualization
-[Hints for visualization](https://github.com/Daria-Maltseva/pajek/wiki/Visual) 
-[Pic](https://github.com/Daria-Maltseva/pajek/blob/master/PicVis.jpg)
+[Hints for visualization](https://github.com/Daria-Maltseva/pajek/wiki/Visual)      
+![Pic](https://github.com/Daria-Maltseva/pajek/blob/master/PicVis.jpg)
