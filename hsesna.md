@@ -1,27 +1,59 @@
+[all data](https://github.com/Daria-Maltseva/pajek/blob/master/all%20data.rar)
+
 # Types of networks and some procedures in Pajek 
 
 ## Simple networks   
 **Test**   
 without coordinates:       
-[example1]()       
-[example2]()     
-[example3]()   
+[example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1.net)       
+[example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2.net)     
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3.mat)   
 with coordinates:     
-[example1]()    
-[example2]()     
-[example3]()   
+[example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1c.net)    
+[example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2c.net)     
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3c.mat)   
 
 save coordinates: 
 ```
 Pajek main window - Options - Read-Write - Save coordinates of vertices
 ```
 **Borrowing materials**     
-[Borrowing materials network](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as11.net)        
+[as11.net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as11.net)        
 `Question Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students`      
-[clustering]()
 
 ## Procedures - Vectors and partitions 
-....
+### assigned vector or partition     
+[as.clu](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as.clu)     
+[as.vec](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as.vec)     
+
+### Draw network 
+```
+Draw - Network / Network + Partitin / Network + Vector, etc
+```
+
+### Create vector 
+```
+Network - Create vector - Centrality - Degree - Input \ Output \ All 
+OR other metrics 
+can save: 
+File - Vector - Save
+```
+### Create partition     
+```
+Network - Create partititon - Degree - Input \ Output \ All 
+OR other metrics 
+can save: 
+File - Partition - Save
+```
+### Link cut
+for valued networks     
+[as11val.net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as11val.net)
+```
+[look at line values]
+Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
+[choose treshold]
+Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold]
+```
 
 ## Multirelational networks       
 
@@ -34,7 +66,7 @@ Structures [1](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/str1.jpg), [2](h
 [Moreno net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Moreno.net)     
 [Moreno ini](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Moreno%20ini.ini) 
 
-Saving network and associated info in project file and ini files:
+### Saving network and associated info
 ```
 File - Pajek project file - Save
 File - ini file - Save
@@ -56,11 +88,18 @@ For reading the files, the same but "Load"
 Coauthorship network throught network multiplication:
 ```
 (WA)T х WA = AA
+Network - 2-mode network - Transpose 2-mode
+[choose transposed network as 1st]
+[choose regular network as 2nd]
+Network - Multiply Networks
 ```   
   
 Other Examples of 1-mode and 2-mode networks:       
 [Test Datasets](http://mrvar.fdv.uni-lj.si/sola/info4/uvod/net/data.zip)    
 
 ## Programs for Pajek files creation
-[Text2Pajek](http://www.pfeffer.at/txt2pajek/)     
+From text tables to Pajek [Text2Pajek](http://www.pfeffer.at/txt2pajek/)     
 Data for bibliometric analysis [WoS2Pajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek)
+
+## Visualization
+[Hints for visualization](https://github.com/Daria-Maltseva/pajek/wiki/Visual) 
