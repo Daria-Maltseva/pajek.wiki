@@ -30,3 +30,11 @@ Add:
 
 Coauthorship network throught network multiplication    
 [Pajek network AW](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/AW.net) 
+
+
+[Vlado`s Lecture 3. Sources of networks](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet18:pdf:rnet2.pdf)    
+Examples 1-mode and 2-mode networks: [Test Datasets](http://mrvar.fdv.uni-lj.si/sola/info4/uvod/net/data.zip)    
+
+## Programs for Pajek files creation
+[Text2Pajek](http://www.pfeffer.at/txt2pajek/)     
+Data for bibliometric analysis [WoS2Pajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek)
