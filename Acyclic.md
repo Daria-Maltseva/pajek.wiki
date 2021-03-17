@@ -1,2 +1,2 @@
 [Vlado`s lecture 7. Acyclic networks and patterns search](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet:pdf:rnet6.pdf)   
-Maltseva D., Batagelj V. Social Network Analysis: Bibliographic Network Analysis of the Field and its Evolution. Part 1. Basic Statistics and Citation Network Analysis - [preprint of the article](https://arxiv.org/pdf/1812.05908.pdf) 
+Maltseva D., Batagelj V. Social network analysis as a field of invasions: bibliographic approach to study SNA development // Scientometrics. 2019. Vol. 121. No. 2. P. 1085-1128. [article](https://link.springer.com/article/10.1007/s11192-019-03193-x) 
