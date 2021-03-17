@@ -1,4 +1,4 @@
-[all data](https://github.com/Daria-Maltseva/pajek/blob/master/all%20data.rar)
+[all data](https://github.com/Daria-Maltseva/pajek/blob/master/all_data.rar)
 
 # Types of networks and some procedures in Pajek 
 [Vlado Batagelj Lecture - Description of networks](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet18:pdf:rnet1.pdf)  
