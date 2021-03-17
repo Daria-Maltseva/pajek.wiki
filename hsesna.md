@@ -105,3 +105,4 @@ Data for bibliometric analysis [WoS2Pajek](http://vladowiki.fmf.uni-lj.si/doku.p
 
 ## Visualization
 [Hints for visualization](https://github.com/Daria-Maltseva/pajek/wiki/Visual) 
+[Pic](https://github.com/Daria-Maltseva/pajek/blob/master/PicVis.jpg)
