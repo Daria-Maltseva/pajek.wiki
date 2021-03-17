@@ -88,7 +88,8 @@ For reading the files, the same but "Load"
 [Pajek network AW](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/AW.net)      
 Coauthorship network throught network multiplication:
 ```
-(WA)T х WA = AA
+transposed AW(T) = WA 
+AW х (AW)T = AA
 Network - 2-mode network - Transpose 2-mode
 [choose transposed network as 1st]
 [choose regular network as 2nd]
