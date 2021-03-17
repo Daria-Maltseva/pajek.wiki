@@ -20,7 +20,7 @@ Pajek main window - Options - Read-Write - Save coordinates of vertices
 ```
 **Borrowing materials**     
 [as11.net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as11.net)        
-`Question Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students`      
+`Based on question "Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students"`      
 
 ## Procedures - Vectors and partitions 
 ### assigned vector or partition     
