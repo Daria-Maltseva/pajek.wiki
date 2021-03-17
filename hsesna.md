@@ -1,6 +1,8 @@
 [all data](https://github.com/Daria-Maltseva/pajek/blob/master/all%20data.rar)
 
 # Types of networks and some procedures in Pajek 
+# Description of networks and sources of data 
+[Vlado Batagelj Lecture - Description of networks](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet18:pdf:rnet1.pdf)  
 
 ## Simple networks   
 **Test**   
