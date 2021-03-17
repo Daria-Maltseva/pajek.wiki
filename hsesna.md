@@ -96,7 +96,7 @@ Network - 2-mode network - Transpose 2-mode
 Network - Multiply Networks
 ```   
   
-Other Examples of 1-mode and 2-mode networks:       
+### Other Examples of 1-mode and 2-mode networks:       
 [Test Datasets](http://mrvar.fdv.uni-lj.si/sola/info4/uvod/net/data.zip)    
 
 ## Programs for Pajek files creation
