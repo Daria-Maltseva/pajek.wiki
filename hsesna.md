@@ -15,9 +15,9 @@ save coordinates:
 ```
 Pajek main window - Options - Read-Write - Save coordinates of vertices
 ```
-**Borrowing materials**
+**Borrowing materials**     
 [Borrowing materials network](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as11.net)        
-` Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students`      
+`Question Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students`      
 
 ## Multirelational networks       
 
