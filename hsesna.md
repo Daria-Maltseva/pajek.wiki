@@ -85,7 +85,7 @@ For reading the files, the same but "Load"
 ## 2-mode networks    
 * [Exploratory Social Network Analysis with Pajek](https://www.amazon.com/Exploratory-Social-Network-Analysis-Pajek/dp/1108474144)      
 * [Analysis and visualization of large networks with program package Pajek](https://casmodeling.springeropen.com/articles/10.1186/s40294-016-0017-8)       
-[Pajek network AW](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/AW.net) 
+[Pajek network AW](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/AW.net)      
 Coauthorship network throught network multiplication:
 ```
 (WA)T х WA = AA
