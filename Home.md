@@ -10,6 +10,6 @@ Welcome to the Pajek wiki!
 
 ### [[Worskshop HSE|hse]]
 
-### [[Seminar HSE March 17, 2021|hsesna]]
+### [[Seminar HSE|hsesna]]
 
 
