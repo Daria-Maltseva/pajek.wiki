@@ -95,10 +95,11 @@ Network - 2-mode network - Transpose 2-mode
 [choose regular network as 2nd]
 Network - Multiply Networks
 ```   
-  
-### Other Examples of 1-mode and 2-mode networks:       
-[Test Datasets](http://mrvar.fdv.uni-lj.si/sola/info4/uvod/net/data.zip)   
-2-mode network [DAVIS]()       
+### Other Examples of 1-mode and 2-mode networks:  
+
+Real [WA network](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/WA.net) 
+[Datasets](http://mrvar.fdv.uni-lj.si/sola/info4/uvod/net/data.zip)   
+2-mode network [DAVIS](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/DAVIS.NET)       
 
 ## Programs for Pajek files creation
 From text tables to Pajek [Text2Pajek](http://www.pfeffer.at/txt2pajek/)     
