@@ -99,7 +99,7 @@ More on multiplication is [here](https://github.com/Daria-Maltseva/pajek/wiki/Mu
 
 ### Other Examples of 1-mode and 2-mode networks:  
 
-Real [WA network](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/WA.net) 
+Real [WA network](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/WA.net)       
 [Datasets](http://mrvar.fdv.uni-lj.si/sola/info4/uvod/net/data.zip)   
 2-mode network [DAVIS](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/DAVIS.NET)       
 
