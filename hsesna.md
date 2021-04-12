@@ -95,6 +95,8 @@ Network - 2-mode network - Transpose 2-mode
 [choose regular network as 2nd]
 Network - Multiply Networks
 ```   
+More on multiplication is [here](https://github.com/Daria-Maltseva/pajek/wiki/Multiply)
+
 ### Other Examples of 1-mode and 2-mode networks:  
 
 Real [WA network](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/WA.net) 
