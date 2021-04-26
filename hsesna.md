@@ -28,7 +28,9 @@ Networks
 [Birthday party](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as8.net)     
 `Suppose you have a birthday next week and you organize a party. Whom would you like to invite to the party? Choose no more than 3 students`     
 [Partition](https://github.com/Daria-Maltseva/pajek/blob/master/as.clu)       
-
+[World trade in miscellaneous manufactures of metal, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)     
+[Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)      
+[Student government discussion network](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/student.htm)      
 ## Procedures: Vectors and partitions 
 ### assigned vector or partition     
 [as.clu](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as.clu)     
