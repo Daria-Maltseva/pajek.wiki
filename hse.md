@@ -16,7 +16,7 @@ Networks
 `Whom would you select to inform you about important news in school, if you were out of school because of illness? Choose no more than 3 students`     
 [Birthday party](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as8.net)     
 `Suppose you have a birthday next week and you organize a party. Whom would you like to invite to the party? Choose no more than 3 students`     
-[Patition](https://github.com/Daria-Maltseva/pajek/blob/master/as.clu)         
+[Partition](https://github.com/Daria-Maltseva/pajek/blob/master/as.clu)         
 
 ### Multirelational networks       
 
