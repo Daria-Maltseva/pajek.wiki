@@ -18,9 +18,16 @@ save coordinates:
 ```
 Pajek main window - Options - Read-Write - Save coordinates of vertices
 ```
-**Borrowing materials**     
-[as11.net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as11.net)        
-`Based on question "Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students"`      
+** Simple networks **    
+[Students dataset](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:pajek:students)      
+Networks     
+[Borrowing materials](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as11.net)        
+` Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students`      
+[Inform about news](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as10.net)      
+`Whom would you select to inform you about important news in school, if you were out of school because of illness? Choose no more than 3 students`     
+[Birthday party](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as8.net)     
+`Suppose you have a birthday next week and you organize a party. Whom would you like to invite to the party? Choose no more than 3 students`     
+[Partition](https://github.com/Daria-Maltseva/pajek/blob/master/as.clu)       
 
 ## Procedures: Vectors and partitions 
 ### assigned vector or partition     
