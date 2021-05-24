@@ -100,5 +100,5 @@ Label position
 ### Using symbols 
 Add: Options -- Mark Vertices Using -- Cluster Symbols of Second Partition          
 Select Symbols: Options -- Symbols for Partition Clusters     
-Size: Export -- Options -- Symbol Size (0.75 = 75% of vertex size; -20 = absolute size in pixels, 20 is a recommended value)     
+Size: Options -- Size of Symbols -- Select (window opens: 0.75 = 75% of vertex size; negative value -20 = absolute size in pixels, 20 is a recommended value)     
 ** to make vertices invisible: draw the network without partition, set vertices border = 0, and vertices color = white; there should not be any specification on the colors of the nodes inside the net file.  
