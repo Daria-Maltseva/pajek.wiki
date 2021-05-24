@@ -64,12 +64,11 @@ Open the `net.` file and make changes there, after the vertices / edges / arcs:
 Label position: 
 * lr - polar radius
 * lphi - polar angle   
-
 * Shapes: ellipse, box, diamond, triangle, cross, house, man, woman, empty 
-* Colors 
+* Colors     
 ** Different formats: RGBFFCC00, RGB(1,0.8,0), CMYK0033FF00, CMYK(0,0.2,1,0)        
 ** Names of the colors in Pajek (you can simply write them) - [Pajek manual page 103](http://mrvar.fdv.uni-lj.si/pajek/pajekman.pdf)        
-** be sure to choose Optiions -- Colors -- Vertices / Vertcies border / Arcs /  -- As defined in input file      
+** be sure to choose Options -- Colors -- Vertices / Vertcies border / Arcs /  -- As defined in input file      
 
 ```
 *Vertices     24
