@@ -1,4 +1,5 @@
-[[Vectors and Partitions|Vec Сlu]]    
+[[Vectors and Partitions|Vec Сlu]] 
+[[Two-mode networks|2-mode]]        
 [[Networks multiplication|Multiply]]    
 [[Acyclic networks|Acyclic]]    
 [[Blockmodeling|Blockmodels]]   
