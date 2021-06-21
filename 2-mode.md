@@ -38,5 +38,48 @@ Network -- 2-mode networks -- Partition into 2 modes
 
 Techniques for analyzing one-mode networks cannot always be applied to two-mode networks without modifications or change of meaning, e.g. network density should be considered for each set of vertices separately. The solution is to change two-mode network into one-mode network. The resulting network can have multiple lines, or be valued. Also loops should be considered (they mean size of an event and rate of participation). 
 ```
+Network -- 2-mode networks -- 2-mode to 1-mode
+```
+* 1st set: rows, 2nd set: columns     
+* Include loops: if we want to know the number of affiliations per vertex     
+* Multiple lines:  if we want 1 line for each shared actor or event with labels of events\actors which create the line    
 
+Standard techniques for extracting classes from a partition can be applied:   
+```
+Network -- Create Partiton -- Degree -- Input [select as 1st]
+2-mode partition [select as 2nd]
+Partitions -- Extract SubPartition (second from first) 
+Partition -- Info
+```
+
+## Islands approach 
+The networks should be valued. 
+```
+Network -- Create Partition -- Islands -- Line Weights 
+Minimum and maximum sizes of islands [2,70]
+```
+The command
+```  
+Generate network with islands
+```
+produces the new network containing all vertices and only the lines that define islands. We remove the vertices that don't belong to islands: 
+```
+[New network] Degree partition
+Operations -- Network + Partition -- Extract -- SubNetwork Induced by the Union of Selected Clusters
+```
+Obtained network contains only part of the original networks. Create subpartiton for industrical categories and subvector of capital
+```
+[Choose Industrical categories partition as 1st]
+[Choose Islands partition as 2nd partition] 
+Partitions -- Extract SubPartition (2nd from 1st) 
+
+[Choose Capital vector] 
+[Choose Islands partition]
+Operations -- Vector + Partition -- Extract SubVector 
+```
+
+Draw it. 
+```
+Export -- 2D -- SVG -- Line values -- Nested Classes
+[accept the default number of classes suggested in the dialog box] 
 ```
