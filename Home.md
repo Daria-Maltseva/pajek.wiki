@@ -1,15 +1,19 @@
 Welcome to the Pajek wiki!
+Here I share some features of network analysis with Pajek - program for the analysis and visualization of very large networks. 
 
+## General information
 [[Get started|start]]    
 [[Creation of networks|Networks creation]]     
 [[Network analysis with Pajek|Analysis]]    
 [[Visualization with Pajek|Visual]]   
+
+## Workships and seminars: 
+[[Workshop Tomsk|tomsk]]
+[[Worskshop HSE|hse]]
+[[Seminar HSE|hsesna]]
 [[Semiars video|video]]
 
-### [[Workshop Tomsk|tomsk]]
-
-### [[Worskshop HSE|hse]]
-
-### [[Seminar HSE|hsesna]]
-
+## Summer schools
+[[Summer school bibliometrics 2019|ssbiblio19]]
+[[Summer school CSR 2022|sscsr22]]
 
