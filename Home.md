@@ -1,4 +1,4 @@
-Welcome to the Pajek wiki!
+Welcome to the Pajek wiki!    
 Here I share some features of network analysis with Pajek - program for the analysis and visualization of very large networks. 
 
 ## General information
