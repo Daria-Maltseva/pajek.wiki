@@ -9,11 +9,11 @@ Consider this graph representation of network as an example:
 ### Networks in Pajek 
 There are several main formats of how the network data can be represented in Pajek. Let's look how the network above can be reprsented:   
 1. Pajek Arcs/Edges (*.net format)    
-[File example 1]()       
+[File example 1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Ex1.net)       
 2. Pajek ArcsList/EdgesList (*.net format)   
-[File example 2]()      
+[File example 2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Ex1-list.net)      
 3. Pajek Matrix (*.mat format)    
-[File example 3]()      
+[File example 3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Ex1-mat.mat)      
 All these files can be produced in any text editor, however you need to put the right file extention.   
 
 You can also create Pajek files from text files:    
