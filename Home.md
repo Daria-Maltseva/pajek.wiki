@@ -7,11 +7,11 @@ Here I share some features of network analysis with Pajek - program for the anal
 [[Network analysis with Pajek|Analysis]]    
 [[Visualization with Pajek|Visual]]   
 
-## Workships and seminars: 
-[[Workshop Tomsk|tomsk]]
-[[Worskshop HSE|hse]]
-[[Seminar HSE|hsesna]]
-[[Semiars video|video]]
+## Workships and seminars:    
+[[Workshop Tomsk|tomsk]]     
+[[Worskshop HSE|hse]]    
+[[Seminar HSE|hsesna]]    
+[[Semiars video|video]]     
 
 ## Summer schools
 [[Summer school bibliometrics 2019|ssbiblio19]]     
