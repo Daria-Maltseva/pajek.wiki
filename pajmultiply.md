@@ -5,7 +5,7 @@ Let's come back to [Example 4](http://vlado.fmf.uni-lj.si/pub/networks/data/esna
 * `Scotland.net`: Pajek two-mode network with 244 vertices (136 multiple directors and 108 companies), 356 edges (directorate), no arcs, no loops.
 * `Industrial_categories.clu`: classification of the 108 companies according to industry type (1 - oil & mining, 2 - railway, 3 - engineering & steel, 4 - electricity & chemicals, 5 - domestic products, 6 - banks, 7 - insurance, 8 - investment.
 * `Capital.vec`: the total capital or deposits of the (108) companies (in 1,000 pound sterling).       
-Create partition according into two modes: 
+Create partition according to two modes: 
 ```
 Network -- 2-mode networks -- Partition into 2 modes
 Network -- 2-mode networks -- 2-mode to 1-mode
