@@ -6,17 +6,28 @@ A **network** is based on two sets – set of nodes (vertices), that represent t
 Consider this graph representation of network as an example:  
 ![Example](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?cache=&media=ru:hse:rnet18:pic:ex1circ.png)
 
+### One-mode and two-mode networks 
+Besides ordinary (one-mode) networks, the extended type of networks is two-mode (bipartite) networks - networks between two disjoint sets of nodes.
+Affiliation network is a typical example of a two-mode network, where one set of vertices is called actors, and another - events, e.g. directors and boards of corporations. Degrees for 2 sets have different meaning: for an event - size of an event, for an actor - rate of participation. 
+
 ## Networks in Pajek 
-There are several main formats of how the network data can be represented in Pajek. Let's look how the network above can be reprsented:   
+There are several main formats of how the network data can be represented in Pajek. Let's look how the *one-mode network* above can be reprsented:   
 1. Pajek Arcs/Edges (*.net format)    
 [File example 1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Ex1.net)       
 2. Pajek ArcsList/EdgesList (*.net format)   
 [File example 2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Ex1-list.net)      
 3. Pajek Matrix (*.mat format)    
-[File example 3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Ex1-mat.mat)      
-All these files can be produced in any text editor, however you need to put the right file extention.   
+[File example 3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Ex1-mat.mat)   
 
-You can also create Pajek files from text files:    
+For a *two-mode network*, the data can be presented in the same format, but at the beginning it's important to specify the number of *all* vertices and then the number of vertices in the first mode, so that Pajek can differentiate between them.      
+[File example 4](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/scotland.htm) `Scotland.net`: Pajek two-mode network with 244 vertices (136 multiple directors and 108 companies), 356 edges (directorate), no arcs, no loops (_we notices that the number of the 1st set of vertces is missed, added it manually_). This information should be stored in the following way:      
+```
+*Vertices     244  108
+ ```
+These data files can be produced in any text editor, however you need to put the right file extention. 
+
+### Special tools    
+You can create Pajek files from text files:    
 * From .csv tables:    
 [txt2Pajek](http://www.pfeffer.at/txt2pajek) (by Juergen Pfeffer)(version 3)    
 _This is a very useful program that can create Pajek 1-mode and 2-mode networks out of any Excel table._          
