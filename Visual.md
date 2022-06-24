@@ -7,8 +7,8 @@
 3. Old (over 30) English- speaking employees      
 `Strike.paj`: Pajek project file containing both files.
 
-# Hints for the visualization (part 1) 
-## Representation in Pajek and JPEG 
+## Hints for the visualization - part 1 
+### Representation in Pajek and JPEG 
 Draw -- Network     
 Draw -- Network + 1st Partition   
 
@@ -24,7 +24,7 @@ Options --
 Export -- 2D -- JPEG -- RUN - the same picture     
 Export -- 2D -- SVG -- General -- the picture may be different, opens in browser   
 
-## Representation in SVG / EPS  
+### Representation in SVG / EPS  
 SVG -- Scalable Vector Graphics; EPS -- Encapsulated PostScript.     
 Export -- Options 
 * EPS/ SVG vertex default   
@@ -36,8 +36,8 @@ Export -- Options
 * Background colors    
 * EPS Border    
 
-# Hints for the visualization (part 2) 
-## Customized representation for vertices, arcs and edges    
+## Hints for the visualization - part 2 
+### Customized representation for vertices, arcs and edges    
 Open the `net.` file and make changes there, after the vertices / edges / arcs: 
 ```
 *Vertices 
@@ -53,7 +53,7 @@ Open the `net.` file and make changes there, after the vertices / edges / arcs:
 1 4 1 WRITE HERE 
 %first node, second node, line weight 
 ``` 
-### Vertices:    
+*Vertices*:    
 * ic - interior color     
 * bc - border color      
 * bw - border width      
@@ -74,7 +74,7 @@ Label position:
 *Vertices     24
 1 "Frank"  0.0410  0.6175 0.5000 man ic RGB(1,0.8,0) bc RGB(1,1,0) bw 3 phi 90 fos 20 la 90 lr 10 lphi 336
 ```
-###  Edges 
+*Edges* 
 * color - c      
 * p - dots / solid      
 * w - width     
@@ -89,7 +89,7 @@ Label position
 *Edges
 1 2  1 c Gray95 p Dots w 2 fos 20 lp 0.6 lr 10 la 270
 ``` 
-### Arcs 
+*Arcs* 
 * ap - arrowhead position on the line 
 ```
 *Arcs
