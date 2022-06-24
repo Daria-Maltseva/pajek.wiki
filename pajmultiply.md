@@ -1,4 +1,4 @@
-## Network multiplication 
+## Two-mode networks transformation  
 > Techniques for analyzing one-mode networks cannot always be applied to two-mode networks without modifications or change of meaning, e.g. network density should be considered for each set of vertices separately. The solution is to change two-mode network into one-mode network. The resulting network can have multiple lines, or be valued. Also loops should be considered (they mean size of an event and rate of participation).   `
 
 Let's come back to [Example 4](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/scotland.htm) - `Scotland.paj`, Pajek project file with the data:
@@ -21,5 +21,16 @@ Network -- Create Partiton -- Degree -- Input [select as 1st]
 Partitions -- Extract SubPartition (second from first) 
 Partition -- Info
 ```
+## Network multiplication 
 
-[See also](https://github.com/Daria-Maltseva/pajek/wiki/Multiply)
+Bibliometric network data [Pajek tw-mode network AW](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/AW.net)      
+Using the procedure of network multiplication, We can make a *Co-authorship network* as: 
+```
+transposed AW(T) = WA 
+AW х (AW)T = AA
+Network - 2-mode network - Transpose 2-mode
+[choose transposed network as 1st]
+[choose regular network as 2nd]
+Network - Multiply Networks
+```   
+More on multiplication is [here](https://github.com/Daria-Maltseva/pajek/wiki/Multiply)     
