@@ -1,12 +1,12 @@
 Welcome to the wiki with the essential information on networks and files format that can be used in Pajek!     
 
-### Networks:   
+## Networks:   
 A **network** is based on two sets – set of nodes (vertices), that represent the selected units, and set of links (lines), that represent ties between units. They determine a graph. A link can be directed – an arc, or undirected – an edge. Additional data about nodes or links can be known – their properties (attributes, e.g.: name/label, type, value, etc.).  
 
 Consider this graph representation of network as an example:  
 ![Example](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?cache=&media=ru:hse:rnet18:pic:ex1circ.png)
 
-### Networks in Pajek 
+## Networks in Pajek 
 There are several main formats of how the network data can be represented in Pajek. Let's look how the network above can be reprsented:   
 1. Pajek Arcs/Edges (*.net format)    
 [File example 1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Ex1.net)       
