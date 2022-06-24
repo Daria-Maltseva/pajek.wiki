@@ -14,13 +14,6 @@ Network -- 2-mode networks -- 2-mode to 1-mode
 * Include loops: if we want to know the number of affiliations per vertex     
 * Multiple lines:  if we want 1 line for each shared actor or event with labels of events\actors which create the line    
 
-Standard techniques for extracting classes from a partition can be applied:   
-```
-Network -- Create Partiton -- Degree -- Input [select as 1st]
-2-mode partition [select as 2nd]
-Partitions -- Extract SubPartition (second from first) 
-Partition -- Info
-```
 ## Network multiplication 
 
 Bibliometric network data: [Pajek two-mode network AW](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/AW.net)      
