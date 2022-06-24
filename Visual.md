@@ -5,11 +5,9 @@
 1. Spanish-speaking employees     
 2. Young (30 or younger) English-speaking employees          
 3. Old (over 30) English- speaking employees      
-
 `Strike.paj`: Pajek project file containing both files.
 
-# Hints for the visualization 
-
+# Hints for the visualization (part 1) 
 ## Representation in Pajek and JPEG 
 Draw -- Network     
 Draw -- Network + 1st Partition   
@@ -38,6 +36,7 @@ Export -- Options
 * Background colors    
 * EPS Border    
 
+# Hints for the visualization (part 2) 
 ## Customized representation for vertices, arcs and edges    
 Open the `net.` file and make changes there, after the vertices / edges / arcs: 
 ```
