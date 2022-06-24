@@ -23,8 +23,8 @@ Partition -- Info
 ```
 ## Network multiplication 
 
-Bibliometric network data [Pajek tw-mode network AW](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/AW.net)      
-Using the procedure of network multiplication, We can make a *Co-authorship network* as: 
+Bibliometric network data: [Pajek two-mode network AW](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/AW.net)      
+Using the procedure of network multiplication, we can make a *Co-authorship network* such as: 
 ```
 transposed AW(T) = WA 
 AW х (AW)T = AA
