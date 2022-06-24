@@ -9,7 +9,7 @@ International laboratory for applied network research, HSE University
 [[Get started with Pajek|start]]        
 [[Network data|intro]]      
 [[Network visualization|visual]]    
-[[Network multiplication|multiply]]       
+[[Network multiplication|pajmultiply]]       
 [[Subnetworks|subnets]]       
 [[Connectivity|connect]]      
 [[Cohesion|cohesion]]         
