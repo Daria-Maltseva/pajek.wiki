@@ -1,5 +1,5 @@
-## Global network properties     
-## General information on network 
+## Global network properties
+
 Number of vertices, lines, loops, multiple lines; Density, Average Degree    
 ```
 Network/Info/General
