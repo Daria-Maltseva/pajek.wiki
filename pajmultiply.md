@@ -33,7 +33,7 @@ Network - 2-mode network - Transpose 2-mode
 [choose regular network as 2nd]
 Network - Multiply Networks
 ```   
-The resulting network is 1-mode network.    
+The resulting network is 1-mode network, which can be further analyzed.    
 
 More on multiplication is [here](https://github.com/Daria-Maltseva/pajek/wiki/Multiply).     
 When multiplying networks, network normalization can be used - [macros](https://github.com/bavla/biblio/tree/master/Pajek/macro).      
