@@ -37,8 +37,9 @@ Export -- Options
 * EPS Border    
 
 ### Descending order of lines
+Can be useful for better graphs representattion:    
 ```
-Sort lines - Line values - Descending 
+Network - Create new network - Transform - Sort lines - Line values - Descending 
 ```
 
 ## Hints for the visualization - part 2 
