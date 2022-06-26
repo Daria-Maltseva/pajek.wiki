@@ -36,8 +36,8 @@ For a *two-mode network*, the data can be presented in the same format, but at t
 These data files can be produced in any text editor, however you need to put the right file extention. 
 
 ### Other files format:
-* Cluster - `.clu` extention
-* Vector - `.vec` extention
+* Cluster - `.clu` extention     
+* Vector - `.vec` extention    
 For both of them, you need to provide the number of Vertices first, and then put the column with the values. 
 ```
 *Vertices 6
