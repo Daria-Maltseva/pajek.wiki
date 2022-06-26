@@ -22,7 +22,7 @@ Network -- 2-mode networks -- 2-mode to 1-mode
 
 Very ofther used in bibliometric network analysis. Consider Pajek two-mode network of authors and works [AW](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/AW.net)      
 Using the procedure of network multiplication, we can make a *Co-authorship network* as `AW х (AW)T = AA `
-* Create transposed AW(T) = WA 
+* Create transposed `AW(T) = WA`
 ```
 Network - 2-mode network - Transpose 2-mode
 ```
