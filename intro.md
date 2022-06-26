@@ -12,12 +12,12 @@ Affiliation network is a typical example of a two-mode network, where one set of
 
 ## Networks in Pajek 
 ### File formats      
-* Network .net, .mat 
-* Clustering .clu 
-* Vector .vec
-* Permutation 
-* Cluster 
-* Hierarchy 
+* Network (graph) `.net`, `.mat` 
+* Partition (nominal or ordinal properties of nodes) `.clu `
+* Vector (numerical properties of nodes) `.vec`
+* Permutation (reordering of nodes, ordinal properties) 
+* Cluster (subset of nodes) 
+* Hierarchy (general tree structure on nodes) 
 
 ### Network formats    
 There are several main formats of how the network data can be represented in Pajek. Let's look how the *one-mode network* above can be reprsented:   
