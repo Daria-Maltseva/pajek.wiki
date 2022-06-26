@@ -12,7 +12,9 @@ choose treshold, and then go:
 Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold]
 ```
 
-### Islands 
+## Islands 
+### Islands for 1-mode networks 
+### Islands for 2-mode networks 
 ```
 [Open Network]
 Network - Create partititon - Islands - Generate networks with islands
