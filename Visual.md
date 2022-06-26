@@ -36,6 +36,11 @@ Export -- Options
 * Background colors    
 * EPS Border    
 
+### Descending order of lines
+```
+Sort lines - Line values - Descending 
+```
+
 ## Hints for the visualization - part 2 
 ### Customized representation for vertices, arcs and edges    
 Open the `net.` file and make changes there, after the vertices / edges / arcs: 
