@@ -14,6 +14,7 @@ International laboratory for applied network research, HSE University
 [[Network visualization|visual]]          
 
 [[Network analysis|netanalysis]]     
+* [[Network properties|netprop]]   
 * [[Subnetworks|subnets]]       
 * [[Connectivity|connect]]      
 * [[Cohesion|cohesion]]         
