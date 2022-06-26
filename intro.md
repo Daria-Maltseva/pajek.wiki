@@ -11,6 +11,15 @@ Besides ordinary (one-mode) networks, the extended type of networks is two-mode 
 Affiliation network is a typical example of a two-mode network, where one set of vertices is called actors, and another - events, e.g. directors and boards of corporations. Degrees for 2 sets have different meaning: for an event - size of an event, for an actor - rate of participation. 
 
 ## Networks in Pajek 
+### File formats      
+* Network .net, .mat 
+* Clustering .clu 
+* Vector .vec
+* Permutation 
+* Cluster 
+* Hierarchy 
+
+### Network formats    
 There are several main formats of how the network data can be represented in Pajek. Let's look how the *one-mode network* above can be reprsented:   
 1. Pajek Arcs/Edges (*.net format)    
 [File example 1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Ex1.net)       
@@ -26,7 +35,18 @@ For a *two-mode network*, the data can be presented in the same format, but at t
 >  ```
 These data files can be produced in any text editor, however you need to put the right file extention. 
 
-### Special tools    
+### Other files format:
+* Cluster - '.clu' extention
+* Vector - '.vec' extention
+For both of them, you need to provide the number of Vertices first, and then put the column with the values. 
+```
+*Vertices     244 
+4
+5
+2
+```
+
+### Special tools to create data in Pajek     
 You can create Pajek files from text files:    
 * From .csv tables:    
 [txt2Pajek](http://www.pfeffer.at/txt2pajek) (by Juergen Pfeffer)(version 3)    
@@ -34,3 +54,12 @@ _This is a very useful program that can create Pajek 1-mode and 2-mode networks 
 * Data for bibliometric analysis 
 [WoS2Pajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek) (by Vladimir Batagelj)      
 [Description of](https://drive.google.com/open?id=1ELk9X03MGDjoqClULSO2FyCwxhY8guE7rF4zHWskE0Y) how to download data from WoS and to install WoS2Pajek program    
+
+### Operating with the data
+Start the program. There are two ways of *reading* and *saving* the files:     
+* from the windows Networks, Partitions, Vectors, etc.
+* from File (first in console) - go to Networks, Partitions, Vectors, etc. 
+You can also read and save all the files you are working with (a project) by `File - Pajek project file - Read/Save`    
+To save the properties of the graph visualization, go to `File - Ini File - Load/Save`
+
+
