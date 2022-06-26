@@ -44,6 +44,7 @@ For both, you need to provide the number of vertices in the first line, and then
 4
 5
 2
+...
 ```
 Example: 
 * `Scotland.net`
