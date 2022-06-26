@@ -38,10 +38,8 @@ Vector - Info -  +10
 ```
 To make a distribution, the obtained vector can be saved and sent to **R** (before that you might need to locate the program):
 ```
-Network/Create Vector/Centrality/Degree/All
 Tools/R/Send to R/Current Vector
-```
-Note that the two commands above (through Partition and Vector) create the same vector.    
+```  
 In **R** we can visualize the distribution:
 ```
 summary(v2)
@@ -49,6 +47,13 @@ t <- table(v2)
 x<-as.numeric(names(t))
 plot(x,t,log=’xy’,main=’degree distribution’, xlab=’deg’,ylab=’freq’)
 ```
+
+Another way to create a degree distribution: 
+```
+Network - Create vector - Centrality - Degree - Input/Output/All  
+```
+Note that the two commands above (through Partition and Vector) create the same vector.  
+
 # New networks 
 ## Network creation  
 Create new **regular** network:    
