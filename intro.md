@@ -28,7 +28,7 @@ There are several main formats of how the network data can be represented in Paj
 3. Pajek Matrix (*.mat format)    
 [File example 3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Ex1-mat.mat)   
 
-For a *two-mode network*, the data can be presented in the same format, but at the beginning it's important to specify the number of *all* vertices and then the number of vertices in the first mode, so that Pajek can differentiate between them.      
+For a *two-mode network*, the data can be presented in the same format, but at the beginning it's important to specify the number of *all* vertices and then the number of vertices in the *first* mode, so that Pajek can differentiate between them.      
 > 4. [File example 4](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/scotland.htm) `Scotland.net`: Pajek two-mode network with 244 vertices (136 multiple directors and 108 companies), 356 edges (directorate), no arcs, no loops (_we notices that the number of the 1st set of vertces is missed, added it manually_). This information should be stored in the following way:      
 > ```
 > *Vertices     244  108
