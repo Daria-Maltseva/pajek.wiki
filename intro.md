@@ -45,8 +45,10 @@ For both, you need to provide the number of vertices in the first line, and then
 5
 2
 ```
-`Ex1.clu` file
-`Ex1.vec` file
+Example: 
+* `Scotland.net`
+* `Industrial_categories.clu`: classification of the 108 companies according to industry type (1 - oil & mining, 2 - railway, 3 - engineering & steel, 4 - electricity & chemicals, 5 - domestic products, 6 - banks, 7 - insurance, 8 - investment.
+* `Capital.vec`: the total capital or deposits of the (108) companies (in 1,000 pound sterling).       
 
 ### Special tools to create data in Pajek     
 You can create Pajek files from text files:    
