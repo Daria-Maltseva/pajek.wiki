@@ -62,6 +62,6 @@ _This is a very useful program that can create Pajek 1-mode and 2-mode networks 
 ### Operating with the data
 Start the program. There are two ways of *reading* and *saving* the files:     
 * from the windows Networks, Partitions, Vectors, etc.
-* from File (first in console) - go to Networks, Partitions, Vectors, etc. 
-You can also read and save all the files you are working with (a project) by `File - Pajek project file - Read/Save`    
+* from File (first in console) - go to Networks, Partitions, Vectors, etc.       
+You can also **read and save** all the files you are working with (a project) by `File - Pajek project file - Read/Save`    
 To save the properties of the graph visualization, go to `File - Ini File - Load/Save`
