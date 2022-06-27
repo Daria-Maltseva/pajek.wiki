@@ -6,7 +6,7 @@ A subgraph can be induced by a given subset of nodes or links. In such network, 
 Operations - Network + Partition - Extract Subnetwork Induced by Union of Selected Clusers [choose clusters]
 Operations - Network + Partition - Transform - Remove lines - Inside clusters [choose the same clusters] 
 ```
-The cut-out can also be based on the Partitions produced by the analysis:
+The cut-out can also be based on the Partitions produced by the analysis:     
 For 1-mode networks:    
 ```
 Network - Create Partition - Degree - All (or any other metric)  
