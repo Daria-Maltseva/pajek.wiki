@@ -1,5 +1,4 @@
 # Islands 
-[Vlado`s Lecture 6. Cohesion](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet18:pdf:rnet5.pdf)   
 
 ## Islands approach 
 The networks should be valued. 
