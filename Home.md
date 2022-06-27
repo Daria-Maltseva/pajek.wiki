@@ -8,8 +8,8 @@ Here I share some features of network analysis with Pajek - program for the anal
 [[Visualization with Pajek|Visual]]   
 
 ## Workships and seminars:    
-[[Workshop Tomsk|tomsk]]     
-[[Worskshop HSE|hse]]    
+[[Workshop Tomsk 2019|tomsk]]     
+[[Worskshop HSE 2021|hse]]    
 [[Seminar HSE|hsesna]]    
 [[Semiars video|video]]     
 
