@@ -3,7 +3,7 @@ Welcome to the wiki page of Summer school of Centre for Sociocultural Research o
 [Daria Maltseva](https://www.hse.ru/staff/dariamaltseva), Ph.D.     
 [Stanislav Moiseev](https://www.hse.ru/staff/sp_moiseev), Ph.D.    
 International laboratory for applied network research, HSE University     
-* [School schedule](https://github.com/Daria-Maltseva/pajek/blob/master/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D0%9B%D0%A8_2022_%D0%B4%D0%BB%D1%8F_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2.pdf)     
+* [School schedule](https://github.com/Daria-Maltseva/pajek/blob/master/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D0%9B%D0%A8_2022_%D0%B4%D0%BB%D1%8F_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%2B.pdf)     
 * [Slides]()          
 
 ## Content
