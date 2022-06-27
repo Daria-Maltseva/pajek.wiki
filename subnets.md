@@ -20,6 +20,7 @@ Network - Create Partiton - Degree - Input [select as 1st]
 Partitions -- Extract SubPartition (second from first) 
 Partition -- Info
 ```
+Extract subnetwork from 2-mode network: [description](https://github.com/Daria-Maltseva/pajek/wiki/Vec-%D0%A1lu#extract-subnetwork-from-2-mode-network-using-partition)
 
 ## Cuts
 The standard approach to find interesting groups inside a network is based on properties/weights – they can be measured or computed from network structure. The threshold value _t_ is determined on the basis of distribution of values of weight _w_ or property _p_.    
