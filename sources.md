@@ -1,0 +1,1 @@
+Maltseva D., Batagelj V. Social network analysis as a field of invasions: bibliographic approach to study SNA development // Scientometrics. 2019. Vol. 121. No. 2. P. 1085-1128. [DOI](https://link.springer.com/article/10.1007/s11192-019-03193-x) 
