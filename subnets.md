@@ -1,14 +1,12 @@
 # Subnetworks  
-local properties 
+Subnetworks show the local properties of networks. To produce subnetwork:    
 ## Cut-out 
 A subgraph can be induced by a given subset of nodes or links. In such network, we use existing `Partition` to extract (cut-out) the subnetwork out of `Network`. We can remove the lines between the selected obtained clusters: 
 ```
 Operations - Network + Partition - Extract Subnetwork Induced by Union of Selected Clusers [choose clusters]
 Operations - Network + Partition - Transform - Remove lines - Inside clusters [choose the same clusters] 
 ```
-## Cuts
-The standard approach to find interesting groups inside a network is based on properties/weights – they can be measured or computed from network structure.     
- 
+The cut-out can also be based on the Partitions produced by the analysis:
 For 1-mode networks:    
 ```
 Network - Create Partition - Degree - All (or any other metric)  
@@ -21,4 +19,21 @@ Network - Create Partiton - Degree - Input [select as 1st]
 2-mode partition [select as 2nd]
 Partitions -- Extract SubPartition (second from first) 
 Partition -- Info
-``
+```
+
+## Cuts
+The standard approach to find interesting groups inside a network is based on properties/weights – they can be measured or computed from network structure. The threshold value _t_ is determined on the basis of distribution of values of weight _w_ or property _p_.    
+  
+### Node-cut: _p_ stored in a vector
+```
+Vector/Info [+10] [#10]
+Vector/Make Partition/by Intervals/Selected Thresholds [t]
+Operations/Network + Partition/Extract Subnetwork [2]
+```
+### Link-cut: weighted network
+```
+Network/Info/Line values [#10]
+Network/Create New Network/Transform/Remove/Lines with Value/lower than [t]
+Network/Create Partition/Degree/All
+Operations/Network + Partition/Extract Subnetwork [1-*]
+```
