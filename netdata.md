@@ -69,3 +69,6 @@ Start the program. There are two ways of *reading* and *saving* the files:
 
 You can also **read and save** all the files you are working with (a project) by `File - Pajek project file - Read/Save`    
 To save the properties of the graph visualization, go to `File - Ini File - Load/Save`
+
+### Collected datasets 
+[All data](https://github.com/Daria-Maltseva/pajek/blob/master/all_data.rar)
