@@ -1,5 +1,5 @@
 # Cohesion 
-Shows the local properties of networks.  
+Shows the local properties of networks -- how cohesive the network is. 
 
 ## Islands
 The networks should be valued. 
@@ -33,4 +33,10 @@ Export -- 2D -- SVG -- Line values -- Nested Classes
 ```
 
 ## Cores 
-## Generalized cores 
+If from a given graph G = (V, E) we recursively delete all nodes, and edges incident with them, of degree less than k, the remaining graph is the k core.
+```
+Network/Create Partition/k-Core/All
+Info/Partition
+Operations/Network+Partition/Extract Subnetwork 
+Draw/Network+First Partition
+```
