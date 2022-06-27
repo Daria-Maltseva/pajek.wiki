@@ -32,7 +32,8 @@ Operations/Network + Partition/Extract Subnetwork [2]
 ```
 ### Link-cut: weighted network
 ```
-Network/Info/Line values [#10]
+Network/Info/Line values (write the number of clusters to which you`d like to split the line values) [#10]
+(inspect the values, choose threshold)
 Network/Create New Network/Transform/Remove/Lines with Value/lower than [t]
 Network/Create Partition/Degree/All
 Operations/Network + Partition/Extract Subnetwork [1-*]
