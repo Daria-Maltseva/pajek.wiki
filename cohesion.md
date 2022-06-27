@@ -1,20 +1,41 @@
-## Cuts and Islands 
+# Islands 
 [Vlado`s Lecture 6. Cohesion](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=ru:hse:rnet18:pdf:rnet5.pdf)   
 
-### Link cut
-at first look at line values
+## Islands approach 
+The networks should be valued. 
 ```
-[Open network]
-Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
+Network -- Create Partition -- Islands -- Line Weights 
+Minimum and maximum sizes of islands [2,70]
 ```
-choose treshold, and then go:
+The command
+```  
+Generate network with islands
 ```
-Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold]
+produces the new network containing all vertices and only the lines that define islands. We remove the vertices that don't belong to islands: 
+```
+[New network] Degree partition
+Operations -- Network + Partition -- Extract -- SubNetwork Induced by the Union of Selected Clusters
+```
+Obtained network contains only part of the original networks. Create subpartiton for industrical categories and subvector of capital
+```
+[Choose Industrical categories partition as 1st]
+[Choose Islands partition as 2nd partition] 
+Partitions -- Extract SubPartition (2nd from 1st) 
+
+[Choose Capital vector] 
+[Choose Islands partition]
+Operations -- Vector + Partition -- Extract SubVector 
+```
+
+Draw it. 
+```
+Export -- 2D -- SVG -- Line values -- Nested Classes
+[accept the default number of classes suggested in the dialog box] 
 ```
 
 ## Islands 
 ### Islands for 1-mode networks 
-### Islands for 2-mode networks 
+### Islands for 2-mode networks - ? 
 ```
 [Open Network]
 Network - Create partititon - Islands - Generate networks with islands
@@ -170,37 +191,4 @@ Number of loops                           0              0
 Number of multiple lines                821              0
 ----------------------------------------------------------
 2-Mode Network: Rows=3282, Cols=3193
-```
-
-
-## Islands approach 
-The networks should be valued. 
-```
-Network -- Create Partition -- Islands -- Line Weights 
-Minimum and maximum sizes of islands [2,70]
-```
-The command
-```  
-Generate network with islands
-```
-produces the new network containing all vertices and only the lines that define islands. We remove the vertices that don't belong to islands: 
-```
-[New network] Degree partition
-Operations -- Network + Partition -- Extract -- SubNetwork Induced by the Union of Selected Clusters
-```
-Obtained network contains only part of the original networks. Create subpartiton for industrical categories and subvector of capital
-```
-[Choose Industrical categories partition as 1st]
-[Choose Islands partition as 2nd partition] 
-Partitions -- Extract SubPartition (2nd from 1st) 
-
-[Choose Capital vector] 
-[Choose Islands partition]
-Operations -- Vector + Partition -- Extract SubVector 
-```
-
-Draw it. 
-```
-Export -- 2D -- SVG -- Line values -- Nested Classes
-[accept the default number of classes suggested in the dialog box] 
 ```
