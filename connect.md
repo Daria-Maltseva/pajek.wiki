@@ -25,8 +25,7 @@ Network - Create Vector - Centrality - Degree - All / Input / Output
 ### Closenness 
 ```
 Network/Create Vector/Centrality/Closeness
-Network/Create New Network/Subnetwork with
-Paths/Info on Diameter
+Network/Create New Network/Subnetwork with Paths/Info on Diameter
 ```
 ### Betweeness 
 ```
@@ -36,7 +35,6 @@ Network/Create Vector/Centrality/Betweenness
 To each node v of a network N = (V,L) we assign two values: quality of its content (authority) x-v and quality of its references
 (hub) y-v .
 A good authority is selected by good hubs; and good hub points to good authorities.
-
 ```
 Network/Create New Network/Subnetwork with Paths/Info onNetwork/Create Vector/Centrality/Closeness
 Network/Create Vector/Centrality/Betweeness
