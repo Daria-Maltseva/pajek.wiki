@@ -1,5 +1,5 @@
 # Connectivity 
-Connectivity shows the local properties of networks. 
+Connectivity shows the local properties of networks, and helps imspecting the top nodes.  
  
 ## Components
 ```
