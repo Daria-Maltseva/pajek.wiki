@@ -1,3 +1,5 @@
+(File People-Values)[https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/krasnodar_min_postsov.net]
+
 Techniques for analyzing one-mode networks cannot always be applied to two-mode networks without modifications or change of meaning (e.g. network density should be considered for each set of vertices separately). The solution is to change two-mode network into one-mode network. Here we show how 1-mode network is constructed out of 2-mode network through the procedure of network multiplication.      
 
 Note that the resulting network can have multiple lines, or be valued. Also loops should be considered (they mean size of an event and rate of participation). 
