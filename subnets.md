@@ -1,4 +1,5 @@
 # Subnetworks  
+[Florentine families](http://vlado.fmf.uni-lj.si/pub/networks/data/Ucinet/padgett.paj)      
 Subnetworks show the local properties of networks. To produce subnetwork:    
 ## Cut-out 
 A subgraph can be induced by a given subset of nodes or links. In such network, we use existing `Partition` to extract (cut-out) the subnetwork out of `Network`. We can remove the lines between the selected obtained clusters: 
