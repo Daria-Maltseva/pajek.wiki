@@ -1,5 +1,5 @@
 # Connectivity 
-[Medici](https://github.com/Daria-Maltseva/pajek/blob/master/padgett.paj)
+[Medici](https://github.com/Daria-Maltseva/pajek/blob/master/padgett.paj)      
 Connectivity shows the local properties of networks, and helps imspecting the top nodes.  
  
 ## Components
