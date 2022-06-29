@@ -12,24 +12,21 @@ Knowing the dissimilarities between all pairs of vertices, how can we cluster ve
 
 ## Application 
 
-world_trade.paj   
+[File](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm) `world_trade.paj`   
 info on network    
 info on partition    
 
 ### Calculate dissimilarity of the rows and columns: 
-The method requires that we indicate which vertices it should use. We must identify them in a special data object, which is called a cluster. We want to include all countries, so we create a cluster
-containing all vertices with:
-```
+The method requires that we indicate which vertices it should use. We must identify them in a special data object, which is called a cluster. We want to include all countries, so we create a *cluster containing all vertices* with:
+ ```
 Cluster> Create Complete Cluster   
 ```
-! If you want to restrict your analysis to a part of the network, however, identify the vertices for which you want to compute dissimilarities in a partition and translate the desired class or classes from this partition into a
-cluster with:   
+! If you want to restrict your analysis to a part of the network, however, identify the vertices for which you want to compute dissimilarities in a partition and translate the desired class or classes from this partition into a cluster with:   
 ```
 Partition> Make Cluster> Vertices from selected Clusters   
 ```
 Calculate dissimilarity.    
-There are several dissimilarity indices, but we present and use only the index d1. The dissimilarity d1 of two vertices is simply the number of neighbors that they do not share (normalized to the interval 0–1). This
-index may be restricted to input neighbors (Input; the columns are compared) or output neighbors (Output; the rows are compared), or it may consider both input and output neighbors (All). Choose the All command unless you have good reasons for concentrating on either input or output neighbors.   
+There are several dissimilarity indices, but we present and use only the index d1. The dissimilarity d1 of two vertices is simply the number of neighbors that they do not share (normalized to the interval 0–1). This index may be restricted to input neighbors (Input; the columns are compared) or output neighbors (Output; the rows are compared), or it may consider both input and output neighbors (All). Choose the All command unless you have good reasons for concentrating on either input or output neighbors.   
 ```
 [select]
 Operations> Network + Cluster> Dissimilarity∗> Network based> Options> Report Matrix [note: do not select the other options in this submenu]
@@ -38,7 +35,7 @@ Operations> Network + Cluster> Dissimilarity∗> Network based> d1> All
 ! Note that this network is directed and very dense because each pair of vertices that are not completely similar (hence: have a dissimilarity larger than 0) are connected by a pair of arcs. As a rule, do not attempt to draw and energize this network.   
 ! The d1 dissimilarity index examines the neighborhoods of vertices, so it does not consider the values of lines. If you want the dissimilarity scores to reflect line values, you should select the Euclidean or Manhattan distance indices (d5 and d6).        
 
-It results with the dendrogram of the clustering Hierarchical Clustering[Ward].    
+It results with the dendrogram of the Hierarchical Clustering [Ward].    
 “Ward” refers to the default hierarchical clustering method in Pajek. Other methods are accessible by:    
 ```
 Network> Create Hierarchy> Clustering - Hierarchy [Edit screen]
@@ -58,7 +55,6 @@ Which clusters represent structural equivalence classes and which do not? Under 
 ! Always cut it from “right to left”: Separate the most dissimilar clusters first.     
 
 ### Create a partition from the hierarchy that identifies the clusters   
-
 ```
 Hierarchy> Make Partition
 Partition - info 
