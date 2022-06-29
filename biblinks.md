@@ -1,4 +1,4 @@
-[NetGlow Workshop](https://github.com/bavla/biblio/wiki/ngWS)
+[NetGlow Workshop](https://github.com/bavla/biblio/wiki/ngWS)      
 [Summer school 2019](https://github.com/bavla/biblio/wiki/SS19) 
 
 Citation network analysis:  
