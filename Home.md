@@ -14,6 +14,5 @@ Here I share some features of network analysis with Pajek - program for the anal
 [[Semiars video|video]]     
 
 ## Summer schools
-[[Summer school bibliometrics 2019|ssbiblio19]]     
+[[Summer school bibliometrics 2019|SS19]]     
 [[Summer school CSR 2022|sscsr22]]
-
