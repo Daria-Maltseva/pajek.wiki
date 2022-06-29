@@ -4,7 +4,7 @@ Techniques for analyzing one-mode networks cannot always be applied to two-mode 
 
 Note that the resulting network can have multiple lines, or be valued. Also loops should be considered (they mean size of an event and rate of participation). 
 
-## Transformation of a 2-mode network  `
+## Transformation of a 2-mode network
 
 Let's come back to [Example 4](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/scotland.htm). Now consider `Scotland.paj`, Pajek project file with the data:
 * `Scotland.net`: Pajek two-mode network with 244 vertices (136 multiple directors and 108 companies), 356 edges (directorate), no arcs, no loops.
