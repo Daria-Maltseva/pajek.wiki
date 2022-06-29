@@ -27,10 +27,15 @@ Reorder network and double click on its name:
 ```
 Operations> Network + Permutation - Reorder Network
 ```
-Dont forget to reorder partitions (and vectors) as well
+! Dont forget to reorder partitions (and vectors) when reordering network:
 ```    
 Operations> Partition + Permutation> Reorder Partition
 ```
+Draw:
+```
+File> Network - Export as Matrix to EPS> Using Permutation + Partition
+```
+
 see also: options 
 ```
 File> Network> Export as Matrix to EPS> Options 
