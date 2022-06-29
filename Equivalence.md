@@ -67,4 +67,9 @@ Original network
 ```
 File> Network> Export as Matrix to EPS> Using Permutation + Partition
 ```
-Matrix with blue lines indicating the splits that we made in the hierarchy of clusters       
+Matrix with blue lines indicating the splits that we made in the hierarchy of clusters   
+
+### Image matrix   
+```
+Operations - Network + Partition (done from hierarchy) - Shrink network
+```   
