@@ -20,6 +20,6 @@ International laboratory for applied network research, HSE University
 * [[Cohesion|cohesion]]         
 * [[Clustering and blockmodeling|blockmodels]]    
 
-[Bibliometric analysis](https://github.com/bavla/biblio/wiki/ngWS)
+[[Bibliometric analysis|biblinks]]
 
-[[Useful sources|sources]]
+[[Sources for discussion|sources]]
