@@ -1,5 +1,5 @@
 
-* Uzzi B., Spiro J. [Collaboration and Creativity: The Small World Problem](https://www.journals.uchicago.edu/doi/10.1086/432782#)Collaboration and Creativity: The Small World Problem      
+* Uzzi B., Spiro J. [Collaboration and Creativity: The Small World Problem](https://www.journals.uchicago.edu/doi/10.1086/432782#) Collaboration and Creativity: The Small World Problem      
 * Cugmas, M., Ferligoj, A. & Kronegger, L. The stability of co-authorship structures. Scientometrics 106, 163–186 (2016)[Link](https://doi-org.proxylibrary.hse.ru/10.1007/s11192-015-1790-4)    
 * Centola D. The Spread of Behavior in an Online Social Network Experiment. [Link](https://www.researchgate.net/publication/46124439_The_Spread_of_Behavior_in_an_Online_Social_Network_Experiment)  
 * Christakis N., Fowler J. The spread of obesity in a large social network over 32 years
