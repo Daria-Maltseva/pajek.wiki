@@ -38,7 +38,7 @@ Pajek main window - Options - Read-Write - Save coordinates of vertices
 [Оригинальное изображение](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/c13.jpg)    
 [Ключи](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/keys.jpg)    
 Описания [1](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/soc1.jpg), [2](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/soc2.jpg)    
-Структуры [1](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/str1.jpg), [2](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/str2.jpg)
+Структуры [1](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/str1.jpg), [2](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/pics/str2.jpg)     
 [Moreno net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Moreno.net)     
 [Moreno ini](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Moreno%20ini.ini) 
 
