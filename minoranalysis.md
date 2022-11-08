@@ -86,6 +86,9 @@ Network - Create partititon - Degree - Input \ Output \ All
 можем сохранить файл: 
 File - Partition - Save
 ```
+Чтобы вывести топ значений - кнопка Info рядом с окошком Partition / Vector и после знака + ставим нужное количество групп / узлов.      
+Кнопка с лупой выводит таблицу со значениями для каждого узла в сети (в той же последовательности, что узлы в Network).     
+
 ## Обрезка по связям (Link cut) 
 для взвешенных (с разными силами связей) сетей      
 [as11val.net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as11val.net)
@@ -94,6 +97,20 @@ File - Partition - Save
 Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
 [выбираем пороговое значение]
 Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold]
+```
+## Расчет центральности 
+```
+Network - Create vector - Centrality - Degree / Weighted degree / Closenness / Betweenness / etc. 
+```
+## Трансформация сети 
+Иногда имеющуюся сеть нужно трансформировать:
+```
+Network - Create new network - Transform      
+... Remove - Selected vertices / All edges / All Arcs / Miltiple Lines / Loops, etc. 
+... Add - Vertcies - добавить узлы 
+... Edges->Arcs - ненаправленные связи в направленные 
+... Arcs->Edges - All / Bidirected Only - направленные в ненаправленные - все / только взаимно направленные 
+... Line values - Set all line values to 1 / Recode / Multiply by / Constant / Normilize, etc. 
 ```
 # Работа с файлами 
 ## Сохранение / чтение сети и связанной информации 
