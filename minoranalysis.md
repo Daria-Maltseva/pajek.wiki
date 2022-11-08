@@ -54,6 +54,8 @@ Draw - Network / Network + Partitin / Network + Vector, etc.
 ```
 [Подсказки для визуализации](https://github.com/Daria-Maltseva/pajek/wiki/Visual)      
 ![Pic](https://github.com/Daria-Maltseva/pajek/blob/master/PicVis.jpg)
+Но можно делать и красивые картинки тоже: 
+![James Moody Collaboration](https://user-images.githubusercontent.com/40298662/200572463-e0700cf3-438a-4921-985b-1725d38bcd0f.png)
 
 # Анализ данных в Pajek 
 ## Информация о сети 
