@@ -51,11 +51,13 @@ Pajek main window - Options - Read-Write - Save coordinates of vertices
 Draw - Network / Network 
 ИЛИ 
 Draw - Network / Network + Partitin / Network + Vector, etc. 
-```
-[Подсказки для визуализации](https://github.com/Daria-Maltseva/pajek/wiki/Visual)      
+```    
+Pajek позволяет использовать различные цвета для всех компонентов графа, использовать символы вместо узлов и т.д.     
 ![Pic](https://github.com/Daria-Maltseva/pajek/blob/master/PicVis.jpg)      
-Но можно делать и красивые картинки тоже:        
+Но можно делать и красивые картинки:        
 ![James Moody Collaboration](https://user-images.githubusercontent.com/40298662/200572463-e0700cf3-438a-4921-985b-1725d38bcd0f.png)
+
+[Подсказки для красивой визуализации](https://github.com/Daria-Maltseva/pajek/wiki/Visual) (про визуализацию поговорим на следующем семинаре)       
 
 # Анализ данных в Pajek 
 ## Информация о сети 
