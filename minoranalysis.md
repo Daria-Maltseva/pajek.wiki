@@ -53,8 +53,8 @@ Draw - Network / Network
 Draw - Network / Network + Partitin / Network + Vector, etc. 
 ```
 [Подсказки для визуализации](https://github.com/Daria-Maltseva/pajek/wiki/Visual)      
-![Pic](https://github.com/Daria-Maltseva/pajek/blob/master/PicVis.jpg)
-Но можно делать и красивые картинки тоже: 
+![Pic](https://github.com/Daria-Maltseva/pajek/blob/master/PicVis.jpg)      
+Но можно делать и красивые картинки тоже:        
 ![James Moody Collaboration](https://user-images.githubusercontent.com/40298662/200572463-e0700cf3-438a-4921-985b-1725d38bcd0f.png)
 
 # Анализ данных в Pajek 
@@ -63,7 +63,7 @@ Draw - Network / Network + Partitin / Network + Vector, etc.
 ```
 Network - Info - General 
 ```
-(или используем кнопку I рядом с окошком) 
+(или используем кнопку I рядом с окошком Networks) 
 
 ## Векторы и разделения на группы (vectors and partitions)    
 Могут быть предзаданными и могут рассчитываться в программе. 
