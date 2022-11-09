@@ -88,9 +88,36 @@ Export -- Options
 [Мировая торговля различными изделиями из металла, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)     
 [Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)  
 
-Откройте файл сети и сделайте следующее:    
+Откройте сети `net` и связанные файлы (`vec`, `clu`) и сделайте следующее:    
 - выведите основную информацию по сети 
-- посчитайте для узлов различные виды центральностей 
-- сделайте line cut для сети и удалите узлы-изолянты 
+```
+Network - Info - General 
+```
+(или используем кнопку I рядом с окошком Networks)      
+
+- посчитайте для узлов различные виды центральностей, выведите топ значений 
+```
+Network - Create vector - Centrality - Degree - Input \ Output \ All 
+```
+
+- сделайте line cut для сети, удалите узлы-изолянты (node cut)     
+```
+[смотрим на line values]
+Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
+[выбираем пороговое значение]
+Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold]
+[чтобы удалить узлы-изолянты]
+Network - Create Partition - Centrality - Degree - All [смотрим на partition, видим кластер 0] 
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, т.е. не включаем кластер 0] 
+получаем подсеть без изолянтов
+```
 - переведите взаимные связи из направленных в ненаправленные 
+```
+... Arcs->Edges - Bidirected Only [только взаимно направленные]    
+```
 - визуализируйте получившуюся сеть, поменяйте цвета 
+```
+Draw -- Network
+Draw -- Network + First Partition
+Draw -- Network + First Partition + First Vector 
+``` 
