@@ -99,6 +99,10 @@ File - Partition - Save
 Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
 [выбираем пороговое значение]
 Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold]
+[чтобы удалить узлы-изолянты, которые неизбежно появляются при удалении связей]
+Network - Create Partition - Centrality - Degree - All [смотрим на partition, видим кластер 0] 
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, т.е. не включаем кластер 0] 
+[получаем подсеть без изолянтов]
 ```
 ## Расчет центральности 
 ```
@@ -115,12 +119,13 @@ Network - Create new network - Transform
 ... Line values - Set all line values to 1 / Recode / Multiply by / Constant / Normilize, etc. 
 ```
 # Работа с файлами 
-## Сохранение / чтение сети и связанной информации 
+## Сохранение / чтение сетей и связанных файлов: 
 ```
-File - Pajek project file - Save
-File - ini file - Save
+File - Network / Vector / Partition - Read / Save 
+[`paj` - проектный файл `ini` - файлы с параметрами визуализации]
+File - Pajek project file - Load / Save
+File - ini file - Load / Save
 ```
-Чтобы прочитать файлы, используем те же команды, но "Загрузить" ("Load")
 
 ## Программы для создания файлов Pajek     
 Из текста в Pajek [Text2Pajek](http://www.pfeffer.at/txt2pajek/)     
