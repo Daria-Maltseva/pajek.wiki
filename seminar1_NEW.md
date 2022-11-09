@@ -88,7 +88,8 @@ Export -- Options
 [Мировая торговля различными изделиями из металла, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)     
 [Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)  
 
-Откройте сети `net` и связанные файлы (`vec`, `clu`) и сделайте следующее:    
+Откройте сети `net` и связанные файлы (`vec`, `clu`), либо файл `paj`, и попробуйте сделать следующие шаги. Внимательно прочтите описание сетей, обратите внимание на их характеристики и подумайте, что из предложенного вы можете сделать, а что нет. 
+
 - выведите основную информацию по сети 
 ```
 Network - Info - General 
@@ -111,11 +112,18 @@ Network - Create Partition - Centrality - Degree - All [смотрим на part
 Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, т.е. не включаем кластер 0] 
 получаем подсеть без изолянтов
 ```
+Для сети `strike` этот пункт невыполним, т.к. сеть является невзвешенной (сила всех связей = 1, что видно из файла). 
+
 - переведите взаимные связи из направленных в ненаправленные 
 ```
-... Arcs->Edges - Bidirected Only [только взаимно направленные]    
+Network - Create New Network - Transform - Arcs->Edges - Bidirected Only [только взаимно направленные]    
 ```
-- визуализируйте получившуюся сеть, поменяйте цвета 
+Для сети `strike` этот пункт невыполним, т.к. сеть является ненаправленной (имеет только edges, видно из файла). С ней можно сделать обратную процедуру: 
+```
+Network - Create New Network - Transform - Edges->Arcs    
+```
+
+- визуализируйте получившуюся сеть, поменяйте цвета, сохраните визуализации (используйте код выше, также см. подсказки [здесь](https://github.com/Daria-Maltseva/pajek/wiki/Visual)
 ```
 Draw -- Network
 Draw -- Network + First Partition
