@@ -1,4 +1,4 @@
-Скачайте файл с данными [all data](https://github.com/Daria-Maltseva/pajek/blob/master/all_data.rar)
+Для удобства скачайте файл с данными [all data](https://github.com/Daria-Maltseva/pajek/blob/master/all_data.rar)
 
 # Типы сетей в Pajek    
 Вернемся к Лекции 3 "Сбор данных и интерпретация" и посмотрим на то, в каких форматах могут быть записаны сетевые данные. Pajek поддерживает все три указанных формата.     
@@ -27,12 +27,10 @@ Pajek main window - Options - Read-Write - Save coordinates of vertices
 [Заимствование материалов 1](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as11.net)        
 `Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students`  
 [Заимствование материалов 2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as11val.net)     
-`How ofthen did you borrow the teaching materials from the studnets you nominated?` 
+`How ofthen did you borrow the teaching materials from the studnets you nominated?`       
 [Разделение на группы](https://github.com/Daria-Maltseva/pajek/blob/master/as.clu)    
 
-Другие сети:     
-[Мировая торговля различными изделиями из металла, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)     
-[Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)      
+Другие сети:         
 [Сеть студенческого самоуправления](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/student.htm)      
 
 ## Сети с несколькими типами связей       
