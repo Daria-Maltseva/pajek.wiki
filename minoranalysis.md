@@ -19,14 +19,16 @@ Pajek main window - Options - Read-Write - Save coordinates of vertices
 ```
 **Простые сети**    
 [Сеть студентов](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:pajek:students)      
-Сети:      
-[Заимствование материалов](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as11.net)        
-` Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students`      
+Сети:          
 [Информирование о новостях](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as10.net)      
 `Whom would you select to inform you about important news in school, if you were out of school because of illness? Choose no more than 3 students`     
 [Приглашения на ДР](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as8.net)     
 `Suppose you have a birthday next week and you organize a party. Whom would you like to invite to the party? Choose no more than 3 students`     
-[Разделение на группы](https://github.com/Daria-Maltseva/pajek/blob/master/as.clu)       
+[Заимствование материалов 1](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as11.net)        
+`Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students`  
+[Заимствование материалов 2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/as11val.net)     
+`How ofthen did you borrow the teaching materials from the studnets you nominated?` 
+[Разделение на группы](https://github.com/Daria-Maltseva/pajek/blob/master/as.clu)    
 
 Другие сети:     
 [Мировая торговля различными изделиями из металла, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)     
