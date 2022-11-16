@@ -1,5 +1,5 @@
 ### Данные:     
-[Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)
+[Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)      
 `Strike.net`: 24 узлов (работники), 38 связей (обсуждали забастовку с какой-то минимальной частотой), отсутствие арок, петлей, силы связей.      
 `Strike_groups.clu`: классификация (24) работников возрасту и этнической группе:      
 1. Испано-говорящие работники     
@@ -81,9 +81,9 @@ Label position:
 * lphi - polar angle   
 * Shapes: ellipse, box, diamond, triangle, cross, house, man, woman, empty 
 * Colors     
-** Different formats: RGBFFCC00, RGB(1,0.8,0), CMYK0033FF00, CMYK(0,0.2,1,0)        
-** Names of the colors in Pajek (you can simply write them) - [Pajek manual page 103](http://mrvar.fdv.uni-lj.si/pajek/pajekman.pdf)        
-** be sure to choose Options -- Colors -- Vertices / Vertcies border / Arcs /  -- As defined in input file      
+** Разные форматы: RGBFFCC00, RGB(1,0.8,0), CMYK0033FF00, CMYK(0,0.2,1,0)        
+** Названия цветов в Pajek (можно просто написать их) - [Pajek manual стр. 103](http://mrvar.fdv.uni-lj.si/pajek/pajekman.pdf)        
+** Обязательно выберите: Options -- Colors -- Vertices / Vertcies border / Arcs /  -- As defined in input file      
 
 ```
 *Vertices     24
