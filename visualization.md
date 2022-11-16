@@ -1,5 +1,5 @@
 ### Данные:     
-[Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)    
+[Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)
 `Strike.net`: 24 узлов (работники), 38 связей (обсуждали забастовку с какой-то минимальной частотой), отсутствие арок, петлей, силы связей.      
 `Strike_groups.clu`: классификация (24) работников возрасту и этнической группе:      
 1. Испано-говорящие работники     
