@@ -123,7 +123,7 @@ Network - Create New Network - Transform - Arcs->Edges - Bidirected Only [тол
 Network - Create New Network - Transform - Edges->Arcs    
 ```
 
-- визуализируйте получившуюся сеть, поменяйте цвета, сохраните визуализации (используйте код выше, также см. подсказки [здесь](https://github.com/Daria-Maltseva/pajek/wiki/Visual)
+- визуализируйте получившуюся сеть, поменяйте цвета, сохраните визуализации (используйте код выше, также см. подсказки [здесь](https://github.com/Daria-Maltseva/pajek/wiki/visualization)
 ```
 Draw -- Network
 Draw -- Network + First Partition
