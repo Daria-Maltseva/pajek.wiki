@@ -288,9 +288,14 @@ Network - Create New Network - Transform - Line values - Set all line values to 
 ```
 
 ### Важные узлы в сети     
-В семинаре 2 мы рассчитывали различные меры центральности:     
+**Степень центральности**
+В семинаре 2 мы уже рассчитывали центральность. В Pajek есть различные меры центральности:     
 ```
 Network - Create vector - Centrality - Degree - Input \ Output \ All 
+Network - Create vector - Centrality - Weighted Degree - Input \ Output \ All [для взвешенных (с разным весом связей) сетей] 
+Network - Create vector - Centrality - Closenness
+Network - Create vector - Centrality - Betweenness 
+...
 ```
 
 ### Подгруппы в сети    
@@ -320,14 +325,14 @@ Operations - Network + Partition - Extract - SubNetwork Induced by Union of Sele
 ![Spanish2](https://user-images.githubusercontent.com/40298662/203666545-4461eef2-89d7-4346-bf02-a33159fecccf.jpg)
 
 **Выделение групп по сетевым характеристикам**
-* **Components**      
+* **Компоненты**      
 ```
 Network - Create Partition - Components [Weak/ Strong] 
 ```
 Вспомните - в чем разница между слабыми и сильными компонентами? 
 
 * **k-Core**    
-k-ядро (k-cores) - подграф, в котором каждый узел примыкает по крайней мере к минимальному числу k других узлов в подгруппе (in-, out-, all). 
+k-Ядро - подграф, в котором каждый узел примыкает по крайней мере к минимальному числу k других узлов в подгруппе (in-, out-, all). 
 Если из графа рекурсивно удалить все узлы и связи, инцидентные им, степени меньше чем k, оставшийся граф является k-ядром.      
 ```
 Network - Create Partition - k-Core 
