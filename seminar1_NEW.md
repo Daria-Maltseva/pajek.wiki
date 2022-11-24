@@ -287,9 +287,9 @@ Operations - Network + Partition - Extract - SubNetwork Induced by Union of Sele
 Network - Create New Network - Transform - Line values - Set all line values to 1
 ```
 
-### Важные узлы в сети     
-**Степень центральности**
-В семинаре 2 мы уже рассчитывали центральность. В Pajek есть различные меры центральности:     
+### Важные узлы в сети       
+**Степень центральности**     
+В семинаре 2 мы уже рассчитывали центральность. В Pajek есть различные меры центральности:        
 ```
 Network - Create vector - Centrality - Degree - Input \ Output \ All 
 Network - Create vector - Centrality - Weighted Degree - Input \ Output \ All [для взвешенных (с разным весом связей) сетей] 
@@ -298,8 +298,8 @@ Network - Create vector - Centrality - Betweenness
 ...
 ```
 
-### Подгруппы в сети    
-**Выделение групп по атрибутам**      
+### Подгруппы в сети      
+**Выделение групп по атрибутам**        
 Посмотрим на сеть `strike.paj` и выделим группу испаноговорящих работников (Strike_groups.clu: classification of the (24) employees according to age and ethnic group: 1 - Spanish-speaking employees, 2 - young (30 or younger) English-speaking employees, 3 - old (over 30) English- speaking employees). 
 ```
 Partition - Info
@@ -324,8 +324,8 @@ Operations - Network + Partition - Extract - SubNetwork Induced by Union of Sele
 ```
 ![Spanish2](https://user-images.githubusercontent.com/40298662/203666545-4461eef2-89d7-4346-bf02-a33159fecccf.jpg)
 
-**Выделение групп по сетевым характеристикам**
-* **Компоненты**      
+**Выделение групп по сетевым характеристикам**     
+* **Компоненты**         
 ```
 Network - Create Partition - Components [Weak/ Strong] 
 ```
