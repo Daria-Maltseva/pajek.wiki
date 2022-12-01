@@ -480,8 +480,9 @@ Frequency distribution of cluster values:
        Sum        32  100.0000
 ```
 Дальше можем посчитать Indegree для узлов и визуализировать через `Draw - Network + First Partition + First Vector` - видим, что попавшие в отдельные группы узлы действительно отличаются по силе связи. 
-<img width="957" alt="2022-12-01" src="https://user-images.githubusercontent.com/40298662/204919400-0ea49f2b-bfca-4e45-8bec-4a4ee827af44.png">
 
+<img width="957" alt="2022-12-01" src="https://user-images.githubusercontent.com/40298662/204919400-0ea49f2b-bfca-4e45-8bec-4a4ee827af44.png">      
+ 
 **2-mode cores**     
 Двумодальные ядра `(p,q)-core`- максимальный подграф в двумодальной сети, где значение степени (degree) для узлов одного набора (mode) меньше порогового значения `p`, а значение степени (degree) для узлов другого набора (mode) меньше порогового значения `q`. Процедура расчета (p,q)-ядра аналогична обычной процедуре поиска ядер: мы итеративно удаляем из первого множества все вершины степени меньше p, а из второго множества все вершины степени меньше q до тех пор, пока ни один узел не может быть удален. Можно использовать следующие команды: 
 ```
@@ -583,7 +584,9 @@ Frequency distribution of cluster values:
        Sum        32  100.0000
 ```
 Если экстрагировать сеть по кластеру 1 (`Operations - Network + Partition - Extract - Subnetwork induced by the Union of Selected Clusters`), получим сеть из 12 узлов с 4 и 8 узлами в первом и втором множествах.      
+
 <img width="824" alt="2022-12-01 (2)" src="https://user-images.githubusercontent.com/40298662/204926367-a5be63ed-5402-413b-b2bb-c4114cc8ee31.png">
+
 Поскольку в новой сети нет разделения на множества, полезно сделать:      
 ```
 Network - 2-mode Network - Partition into 2 modes 
@@ -623,7 +626,7 @@ Network/Create New Network/with Ring Counts stored as line values / 4-Rings/Undi
 Network/Create New Network/with Ring Counts stored as line values /4-Rings/Directed` [здесь может понадобиться перевести edges в arcs] 
 ```
 Типы направленных 4-колец:    
-<img width="308" alt="2022-12-01 (3)" src="https://user-images.githubusercontent.com/40298662/204929510-64953f0f-c05c-4816-b710-a50efdf902ce.png">
+<img width="308" alt="2022-12-01 (3)" src="https://user-images.githubusercontent.com/40298662/204929510-64953f0f-c05c-4816-b710-a50efdf902ce.png">      
 Можно использовать line cut или Islands approach, чтобы вытащить компоненты, основанные на рассчитанном весе связи.  
 
 ### 2-mode to 1-mode через перемножение сетей
@@ -650,6 +653,7 @@ Density [2-Mode] = 0.36904762
 Average Degree = 5.81250000
 ```
 Оригинальная сети - женщины х события (W x E), транспонированная - события х женщины (E x W). Соответственно, чтобы получить одномодальную сеть связанных событий EE, мы перемножаем EW x WE, а чтобы получить одномодальную сеть связанных женщин WW = WE x EW.      
+
 **Сеть событий EE**: 
 ```
 Выбираем Transpose of N1 [2-Mode] как 1ую 
