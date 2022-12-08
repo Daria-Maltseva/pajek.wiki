@@ -731,7 +731,7 @@ Average Degree = 32.88888889
 
 Построим первую сеть коллаборации: 
 `Co = AW x WA `  
-Мы уже умеем транспонировать и перемножать сеть через `Networks - Multiply networks`. Постройте сеть соавторства `Co`, визуализируйте ее и проинтерпретируйте. 
+Мы уже умеем транспонировать и перемножать сеть через `Networks - Multiply networks`. Постройте сеть соавторства `Co` (умножьте оригинальную сеть на транспонированную), визуализируйте ее и проинтерпретируйте. 
 
 ### Сеть цитирований между работами 
 Здесь мы уже не можем обойтись "игрушечной" сетью, поскольку для применения алгоритма SPC нужна достаточно большая сеть (чтобы был результат), поэтому будем использовать данные одного из наших проектов:
@@ -760,11 +760,15 @@ Average Degree = 13.70130490
 #### Шаг 2. Проверяем наличие сильных компонентов 
 Зачем, кстати?   
 ```
-Components - Strong
+Network - Create Partition - Components - Strong [minimum size - 2] 
 ```
-We found 103 nodes       
-[picture](https://github.com/bavla/SocNet/blob/master/analysis/cite/Cite_strong%20comp.PNG)      
-
+Мы нашли 41 компонент из 103 узлов.     
+Чтобы кластеры располагались в порядке убывания, делаем следующее:
+```
+Partition - Canonical Partition - With Decreasing Frequences 
+```
+Получаем табличку:       
+```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
          1        12   11.6505        12   11.6505 GODFREY_S(2009)63:1045
@@ -814,6 +818,10 @@ We found 103 nodes
 
 #### Шаг 3. Используем функцию Preprint transformation   
 ```
+Network - Acyclic Network - Transform - Preprint transformation 
+```
+Смотрим на новую сеть (что в ней изменилось? сравните с оригинальной) 
+```
 ==============================================================================
 11. Preprint Transformation of N9 (222189)
 ==============================================================================
@@ -831,13 +839,23 @@ Density2 [no loops allowed] = 0.00003082
 Average Degree = 13.69696970
 ```
 #### Шаг 4. Рассчитываем метрику SPC - Search path count   
+```
+Network - Acyclic Network - Create weighted network + Vector - Traversal weights - Search Path Count (SPC)
+```
+Посмотрите на `Network - Info - Line weights` - что изменилось?
 
 #### Шаг 5. Находим основные пути 
+```
+Create (Sub)Network - Main Paths - Global search - Standart 
+```
+Мы находит основной путь размеров в 59 узлов - выделите его и визуализируйте. 
 
-CPM = 59 nodes     
-Main path = 59 nodes   
-и вариация:   
-Key Routes [1-100] = 127  
+
+Посмотрите также на различные вариации основного пути - например, Key Routes 
+```
+Create (Sub)Network - Main Paths - Global search - Key-Route 
+```
+Укажем Key Routes [1-100] = 127  
 
 Также можем попытаться извлечь подгруппы с помощью `line cut / islands approach` (это тоже вы знаете, как делать). 
 
