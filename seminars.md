@@ -859,7 +859,7 @@ Create (Sub)Network - Main Paths - Global search - Key-Route
 
 Для визуализации основных путей можно использовать макрос LAYERS: 
 ```
-Macro - Play - [найдите папку с Pajek, там есть папка macro] - [выберите LAYERS / LAYERS1 / LAYERS2
+Macro - Play - [найдите папку с Pajek, там есть папка macro] - draw - [выберите LAYERS / LAYERS1 / LAYERS2]
 ```
 Сохраните картинки. 
 
