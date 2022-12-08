@@ -848,15 +848,19 @@ Network - Acyclic Network - Create weighted network + Vector - Traversal weights
 ```
 Create (Sub)Network - Main Paths - Global search - Standart 
 ```
-Мы находит основной путь размеров в 59 узлов - выделите его и визуализируйте. 
-
+Мы находит основной путь размеров в 59 узлов - выделите его и визуализируйте.     
 
 Посмотрите также на различные вариации основного пути - например, Key Routes 
 ```
 Create (Sub)Network - Main Paths - Global search - Key-Route 
 ```
-Укажем Key Routes [1-100] = 127  
+Укажем Key Routes [1-100] и получим 127 узлов - выделите их и визуализируйте.     
+Также можем попытаться извлечь подгруппы с помощью `line cut / islands approach` (это тоже вы знаете, как делать).   
 
-Также можем попытаться извлечь подгруппы с помощью `line cut / islands approach` (это тоже вы знаете, как делать). 
+Для визуализации основных путей можно использовать макрос LAYERS: 
+```
+Macro - Play - [найдите папку с Pajek, там есть папка macro] - [выберите LAYERS / LAYERS1 / LAYERS2
+```
+Сохраните картинки. 
 
 
