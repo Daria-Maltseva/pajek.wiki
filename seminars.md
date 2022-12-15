@@ -999,6 +999,7 @@ Network - Create Partition - Islands - Line Weights
 2-Mode Network: Rows=149742, Cols=8254
 ```
 Чтобы нормализовать сеть с помощью фракционного подхода, используем макрос (доступные макросы лежат в папке Pajek). 
+Файл [norm2.mcr](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/norm2.mcr)      
 ```
 Macros - Play - [выбираем в папке] - norm2 - [в открывшемся окошке указываем количество узлов в первом наборе (1st mode)]
 ```
