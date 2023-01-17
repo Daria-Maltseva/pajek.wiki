@@ -10,9 +10,9 @@ Here I share some features of network analysis with Pajek - program for the anal
 ## Workshops and seminars:    
 [[Workshop Tomsk 2019|tomsk]]     
 [[Worskshop HSE 2021|hse]]    
-[[Seminar HSE|hsesna]]    
-[[Seminar Minor HSE|hseminor]]  
-[[Seminars Bachelors HSE|sna2023]]           
+[[Seminar HSE 2021|hsesna]]    
+[[Seminar Minor HSE 2022/2023|hseminor]]  
+[[Seminars Bachelors HSE 2023|sna2023]]           
 [[Semiars video|video]]     
 
 ## Summer schools
