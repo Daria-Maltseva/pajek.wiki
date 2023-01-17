@@ -1,6 +1,6 @@
 # Seminar 1
-For the network below, create a `net` format file, open it in Pajek and draw.
-Use the `vec` and `clu` format files to display the node size and partition color.
+For the network below, create a `net` format file, open it in Pajek and draw.     
+Use the `vec` and `clu` format files to display the node size and partition color.     
 ![sem11](https://user-images.githubusercontent.com/40298662/200954914-39bedd2e-2d38-49e0-bd3e-c58e2c9cb960.png)    
 
 Network:    
