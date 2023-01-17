@@ -12,7 +12,7 @@ Here I share some features of network analysis with Pajek - program for the anal
 [[Worskshop HSE 2021|hse]]    
 [[Seminar HSE|hsesna]]    
 [[Seminar Minor HSE|hseminor]]  
-[[Seminars Bachelors HSE|sna_hse]]           
+[[Seminars Bachelors HSE|sna2023]]           
 [[Semiars video|video]]     
 
 ## Summer schools
