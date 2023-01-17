@@ -1,6 +1,7 @@
-Welcome to the seminars on the course "Introduction to Network Analytics", implemented by Daria Maltseva in Higher School of Economics. Here you will find basic information for working with Pajek -- program for the analysis and visualization of very large networks.    
+Welcome to the seminars on the course **"Introduction to Network Analytics"**, implemented by **Daria Maltseva** in Higher School of Economics in the 3rd module of 2023.     
+Below you will find the materials on how to work in **Pajek** - program for the analysis and visualization of very large networks.    
 
-[[Get started|start]]   
-[[Hints for visualization|Visual]]   
-[[Seminars materials|seminars_sna_hse]]     
-[All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki) 
+[[Get started|start]]: how to install Pajek on your computer       
+[[Hints for visualization|Visual]]: how to create castomized pictures in Pajek       
+[[Seminars materials|seminars_sna_hse]]: materials for and from our seminars         
+[All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki): find more information about Pajek in my wiki      
