@@ -1,4 +1,4 @@
-# Seminar 1
+# Seminar 1. Data input and basic visualization
 
 ## Drawing network from the picture 
 
