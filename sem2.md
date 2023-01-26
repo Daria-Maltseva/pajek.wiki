@@ -1,3 +1,5 @@
+# Seminar 2. Basic network statistics
+
 Для удобства, продолжим работать с уже знакомыми нам сетевыми объектами:  
 [Мировая торговля различными изделиями из металла, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)        
 [Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)      
