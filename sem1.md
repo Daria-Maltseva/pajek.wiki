@@ -1,4 +1,7 @@
 # Seminar 1
+
+## Drawing network from the picture 
+
 For the network below, create a `net` format file, open it in Pajek and draw.     
 Use the `vec` and `clu` format files to display the node size and partition color.     
 ![sem11](https://user-images.githubusercontent.com/40298662/200954914-39bedd2e-2d38-49e0-bd3e-c58e2c9cb960.png)    
@@ -88,4 +91,19 @@ File - Network / Vector / Partition - Read / Save
 File - Pajek project file - Load / Save
 File - ini file - Load / Save
 ```
+## Other network file formats
 
+### Without coordinates:       
+[example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1.net)       
+[example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2.net)     
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3.mat)   
+
+### With coordinates:     
+[example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1c.net)    
+[example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2c.net)     
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3c.mat)   
+
+To save coordinates of the vertices: 
+```
+Pajek main window - Options - Read-Write - Save coordinates of vertices
+```
