@@ -66,7 +66,7 @@ What we get:
 * average distance,     
 * graph diameter (marked as "The most distant vertices are ... Distance is")   
 
-** Strenght of ties**       
+**Strenght of ties**       
 ```
 Network - Info - Line values [select the number of clusters on which we distribute the weights of connections]
 ```
@@ -136,7 +136,7 @@ It returns the **assortative coefficient** - the Pearson correlation between the
 ### Network transitivity 
 
 **Triadic census **        
-Let's recall what types of triads exist (Triadic Census):        
+Let's recall what types of triads exist (Triadic Census):           
 ![image](https://user-images.githubusercontent.com/40298662/203658453-54c62628-ecba-4fef-b2d0-a321b54ca8a7.png)         
 Count the number of dyads and triads in the network, determine their reciprocity, find transitive triads:       
 ```
@@ -184,8 +184,8 @@ Example [No]:
 ```
 The number of triads present in the network can be compared with the calculation of their random distribution in this network (and see that some types of triads occur in the network more often than expected).
 
-**Transitivity**
-Transitivity is a clustering coefficient: 
+**Transitivity**     
+Transitivity is a clustering coefficient:     
 ```
 Network - Create Vector - Clustering - Coefficients - CC1
 ```
