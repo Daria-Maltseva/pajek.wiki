@@ -1,6 +1,6 @@
 # Seminar 2. Basic network statistics
 
-Let's work with the following network objects: 
+Let's work with the following network objects:      
 [World trade in miscellaneous manufactures of metal, 1994.](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)        
 [Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)      
 
