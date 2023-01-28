@@ -1,20 +1,23 @@
 # Seminar 2. Basic network statistics
 
-Для удобства, продолжим работать с уже знакомыми нам сетевыми объектами:  
-[Мировая торговля различными изделиями из металла, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)        
-[Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)      
+Let's work with the following network objects: 
+[World trade in miscellaneous manufactures of metal, 1994.](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)        
+[Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)      
 
-### Сетевая статистика   
-**Размер сети**     
+## Basic Network Concepts: Global Properties 
+### Basic network description 
+| Size | Dencity | Average Degree | Distancies | Strength of ties |
+
+**Size | Density | Average Degree**
 ```
 Network - Info - General 
 ```
-(или используем кнопку I рядом с окошком Networks)  
-(!) Если вы потеряли окошко с отчетом (Report), откройте его через (да, иногда его приходится открывать таким образом): 
+(or use the I button next to the window `Networks`)  
+(!) if you have lost the `Report` window, open it via (yes, sometimes you have to open it this way):
 ```
 Info - Child Windows - Report Windows - Show 
 ```
-Пример информации о сети: 
+**Network information**
 ```
 ==============================================================================
 1. Strike.net (24)
@@ -32,22 +35,17 @@ Density1 [loops allowed]    = 0.13194444
 Density2 [no loops allowed] = 0.13768116
 Average Degree = 3.16666667
 ```
-Получаем:      
-* размер сети (количество узлов)    
-* количество направленных и ненаправленных связей, петлей и множественных связей        
-* плотность сети (с петлями и без)    
-* среднее значение количества связей (average degree) 
+What we get:      
+* network size (number of vertices)    
+* number of arcs, edges, loops, multiple lines    
+* network dencity (with and without loops)   
+* average degree
 
 **Distances**     
-We can count:
-* geodesic, or distance (shortest path between 2 vertices) between the vertcies in the network (Distribution of Distances),     
-* average distance,     
-* graph diameter (marked as "The most distant vertices are ... Distance is"    
-
 ```
-Network - Create Vector - Distribution of Distances* [звездочка означает, что выполнение требует вычислительных мощностей и лучше использовать для небольших сетей]
+Network - Create Vector - Distribution of Distances* [an asterisk means that the execution requires processing power and is best used for small networks]
 ```
-Для сети `strike.paj`: 
+For `strike.paj`: 
 ```
 Distribution of Distances
 ==============================================================================
@@ -55,7 +53,7 @@ Distribution of Distances
  Average distance among reachable pairs: 2.99275
  The most distant vertices: Frank (1) and Russ (20). Distance is 6.
 ```
-Для сети `trade.paj`: 
+For `trade.paj`: 
 ```
   Distribution of Distances
 ==============================================================================
@@ -63,13 +61,16 @@ Distribution of Distances
  Average distance among reachable pairs: 2.93833
  The most distant vertices: Turkey (76) and Czech Rep. (17). Distance is 12.
 ```
+What we get:
+* geodesic, or distance (shortest path between 2 vertices) between the vertcies in the network (Distribution of Distances),     
+* average distance,     
+* graph diameter (marked as "The most distant vertices are ... Distance is")   
 
-**Сила связей**       
-Для сети `trade.paj` 
+** Strenght of ties**       
 ```
-Network - Info - Line values [выбираем количество кластеров, на которые распределяем веса связей]
+Network - Info - Line values [select the number of clusters on which we distribute the weights of connections]
 ```
-Пример выдачи: 
+For `trade.paj`: 
 ```
 2. Imports_manufactures (80)
 ==============================================================================
@@ -85,85 +86,81 @@ Highest value of line:        3059235.00000000
 ---------------------------------------------------------------------------------------------------
   Total                                                     1000    100.0000
 ```
-* **Дихотомизация сети по силе связи**     
-Для дихотомизации сеть должна иметь разную силу связей, поэтому используем сеть `trade.paj` (в R мы также дихотомизировали сети мировой торговли). 
-Выше мы уже рассмотрели, как можно удалить в сети связи ниже определенного порогового значения (и соответствующие им узлы); в таком случае у нас удаляются связи ниже определенного значения, но у оставшихся связей присутствует вариация в силе связи. При дихотомизации такой вариации нет - связи делятся на две группы - 1 (которые не входят в новую сеть) и 2 (которые входят). Чтобы определить группу 1, нужно задать условие - при каком пороговом значении показатели силы связи делятся на две группы. 
+* **Network Dichotomization by Ties Strength**  
+For dichotomization, the network must have different link strengths, so we use the `trade.paj` network.      
+With dichotomization, the links are divided into two groups - 1 (which are not included in the new network) and 2 (which are included). To determine group 1, you need to set the condition - at what threshold value the indicators of the strength of the link are divided into two groups.
 ```
-Network - Create New Network - Transform - Line values - Recode [в открывающемся окошке указать пороговое значение]
-[проверим]
-Network - Info - Line Values [видим разделение на 1 и 2] 
-[Этого уже может быть достаточно для наших целей, но также можно и сократить сеть.]  
-[удалим связи, относящиеся к группе 1]
-Network - Create new network - Transform - Remove - Lines with value - Lower than [2] [указываем значение, которое НЕ входит в нужный промежуток]
-[удалим узлы, относящиеся к связям, вошедшим в группу 1]
-Network - Create Partition - Centrality - Degree - All [смотрим на partition, видим кластер 0] 
-Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, т.е. не включаем кластер 0] 
-[получаем подсеть без изолянтов - остались только узлы, связанные силой связи 2; можем перекодировать] 
+Network - Create New Network - Transform - Line values - Recode [specify the threshold value in the opening window]
+[let's check]
+Network - Info - Line Values [we can see the division into 1 and 2] 
+[This may already be enough for our purposes, but it is also possible to reduce the network]  
+[remove links related to group 1]
+Network - Create new network - Transform - Remove - Lines with value - Lower than [2] [specify a value that is NOT included in the desired range]
+[delete the nodes related to the links included in group 1]
+Network - Create Partition - Centrality - Degree - All [look at the partition, see cluster\0] 
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, do not include cluster 0] 
+[we get a subnetwork without isolates - only nodes connected by a kink strength of 2 remains; we can recode it] 
 Network - Create New Network - Transform - Line values - Set all line values to 1
 ```
 
-**Node's degree**
-* Average degree 
-Is shown in the table of info about network by 
-```
-Info - Child Windows - Report Windows - Show 
-```
-* Degree distribution 
+### Degree distribution 
 ```
 Network - Create partition - Centrality - Degree - All | Indegree | Outdegree
 ```
 You can also make a vector in the similar way and draw its distribution in R. 
 
-** Network Centralization**   
-To get degree centrality: 
+### Network Centralization  
+At first, we need to get **degree centrality**: 
 ```
 Network> Create Partition> Degree> All
-or 
+[or]
 Network> Create New Network>Transform> Edges→Arcs [if the network contain edges, you count the edges as incoming and outgoing arcs] 
 Network> Create New Network>Transform> Remove> Multiple Lines
 Network>Create New Network>Transform> Remove> Loops 
 Network> Create Partition> Degree> All
 ```
-To get degree centralization - calculate the variation of degree scores. For such calculations, vectors should be used. Degree centralization of a network is not reported together with the degree partition. We must use the following submenu to obtain degree centralization in the Report screen (Network All Degree Centralization). This command stores degree centrality scores of vertices as a vector.    
+To get **degree centralization**, we need to calculate the variation of degree scores. For such calculations, **vectors** should be used. Degree centralization of a network is not reported together with the degree partition. We must use the following submenu to obtain degree centralization in the Report screen. This command also stores degree centrality scores of vertices as a vector.    
 ```
 Create Vector> Centrality> Degree 
+[Network - All Degree Centralization]
 ```
 
-**Степень узла и ассортативность**       
+### Assortativity and Homophily      
 
-Ассортативность по степени (количеству связей, degree) - это феномен в социальных сетях, согласно которому узлы с высокой степенью связей связаны с узлами с высокой степенью связей, тогда как узлы с низкой степенью связаны с узлами с низкой степенью связей (похоже на гомофилию - "Рыбак рыбака видит издалека", но для числовых (не категориальных, как при гомофилии) переменных). Можно сравнивать соответствие значений для "отправителя" и "получателя".
+**Degree assortativity** is a phenomenon in social networks when nodes with a high degree of links are associated with nodes with a high degree of links, while nodes with a low degree are associated with nodes with a low degree of links (similar to homophyly - "Birds of a feather flock together", but for numerical (not categorical, as in homophilia) variables). You can compare matching values for "sender" and "recipient".
 ```
-Network - Info - Degree Assortativity - Input/Output-Input/Output [для направленных сетей; для ненаправленных подходит любой вариант]
+Network - Info - Degree Assortativity - Input/Output-Input/Output [for directed networks; for undirected, any option is suitable]
 ```
-Возвращает коэффициент ассортативности - корреляцию Пирсона между числовыми значениями узлов (их степенями). Максимальное значение = 1, минимальное = -1 (дисассортативность). 
+It returns the **assortative coefficient** - the Pearson correlation between the numerical values of the nodes (their degrees). Maximum value = 1, minimum = -1 (**disassortativity**).
 
+### Network transitivity 
 
-**Network transitivity and Triadic census **        
-Напомним, какие типы (диад и) триад существуют (Triadic Census):        
+**Triadic census **        
+Let's recall what types of triads exist (Triadic Census):        
 ![image](https://user-images.githubusercontent.com/40298662/203658453-54c62628-ecba-4fef-b2d0-a321b54ca8a7.png)         
-Посчитать количество диад и триад в сети, определить их реципрокность, найти транзитивные триады:         
+Count the number of dyads and triads in the network, determine their reciprocity, find transitive triads:       
 ```
 Network - Info - Triadic Census - [Report with models?] - Yes / No 
 ```
-Пример выдачи [Yes]: 
+Example [Yes]: 
 ```
   Type    Number of triads (ni)            Expected (ei)             (ni-ei)/ei     Model
 ----------------------------------------------------------------------------------------------------------
-   3 - 102                   664                   63.64                    9.43     Balance [реципрокные отношения в диаде] 
-  16 - 300                    12                    0.01                  869.41     Balance [реципрокные отношения в триаде] 
+   3 - 102                   664                   63.64                    9.43     Balance [reciprocal ties in a dyad] 
+  16 - 300                    12                    0.01                  869.41     Balance [reciprocal ties in a trid] 
 ----------------------------------------------------------------------------------------------------------
    1 - 003                  1280                  832.18                    0.54     Clusterability
 ----------------------------------------------------------------------------------------------------------
-   4 - 021D                    0                   63.64                   -1.00     Ranked Clusters [ранжированные кластеры]
-   5 - 021U                    0                   63.64                   -1.00     Ranked Clusters [ранжированные кластеры]
+   4 - 021D                    0                   63.64                   -1.00     Ranked Clusters 
+   5 - 021U                    0                   63.64                   -1.00     Ranked Clusters 
 ```
-Пример выдачи [No]: 
+Example [No]: 
 ```
    Type    Number of triads (ni)            Expected (ei)             (ni-ei)/ei
 --------------------------------------------------------------------------------
-   1 - 003                  1280                  832.18                    0.54    [пустая триада]  
+   1 - 003                  1280                  832.18                    0.54    [null triad]  
    2 - 012                     0                  797.22                   -1.00     
-   3 - 102                   664                   63.64                    9.43    [реципрокная диада] 
+   3 - 102                   664                   63.64                    9.43    [reciprocal dyad] 
    4 - 021D                    0                   63.64                   -1.00     
    5 - 021U                    0                   63.64                   -1.00     
    6 - 021C                    0                  127.29                   -1.00     
@@ -171,12 +168,12 @@ Network - Info - Triadic Census - [Report with models?] - Yes / No
    8 - 111U                    0                   20.32                   -1.00     
    9 - 030T                    0                   20.32                   -1.00     
   10 - 030C                    0                    6.77                   -1.00     
-  11 - 201                    68                    1.62                   40.91     [запрещенные триады] 
+  11 - 201                    68                    1.62                   40.91     [forbidden triad] 
   12 - 120D                    0                    1.62                   -1.00     
   13 - 120U                    0                    1.62                   -1.00     
   14 - 120C                    0                    3.24                   -1.00     
   15 - 210                     0                    0.52                   -1.00     
-  16 - 300                    12                    0.01                  869.41     [реципрокная триада] 
+  16 - 300                    12                    0.01                  869.41     [reciprocal triad] 
 --------------------------------------------------------------------------------
  Transitive                   12                   23.58
  Intransitive                 68                  180.09
@@ -185,20 +182,21 @@ Network - Info - Triadic Census - [Report with models?] - Yes / No
  6 cells (37.50%) have expected frequencies less than 5.
  The minimum expected cell frequency is 0.01.
 ```
-Количество присутствующих триад в сети можно сравнить с расчетом их случайного распределения в данной сети (и увидеть, что какие-то типы триад встречаются в сети чаще, чем ожидается). 
+The number of triads present in the network can be compared with the calculation of their random distribution in this network (and see that some types of triads occur in the network more often than expected).
 
+**Transitivity**
 Transitivity is a clustering coefficient: 
 ```
 Network - Create Vector - Clustering - Coefficients - CC1
 ```
 
-### Network transformation 
+### Network ties transformation 
 
-- переведите взаимные связи из направленных в ненаправленные 
+Transfoms reciprocal links from directed to undirected
 ```
-Network - Create New Network - Transform - Arcs->Edges - Bidirected Only [только взаимно направленные]    
+Network - Create New Network - Transform - Arcs->Edges - Bidirected Only     
 ```
-Для сети `strike` этот пункт невыполним, т.к. сеть является ненаправленной (имеет только edges, видно из файла). С ней можно сделать обратную процедуру: 
+For the `strike` network, this item can't be implemented, because the network is undirected (has only edges). With it, you can do the reverse procedure:
 ```
 Network - Create New Network - Transform - Edges->Arcs    
 ```
