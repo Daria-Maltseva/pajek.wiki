@@ -1,4 +1,4 @@
-# Inderect approach: Roles and Positions - Equivalence
+# Indirect approach: Roles and Positions - Equivalence
 
 In social network analysis, we concentrate on the patterns of ties. We want to identify actors that have similar patterns of ties to find whether they are associated with a particular role or role set, or we want to check whether people with similar role sets are involved in characteristic patterns of ties.    
 
