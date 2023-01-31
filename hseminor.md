@@ -3,4 +3,5 @@
 [[Начало работы|start]]     
 [[Сетевой анализ с Pajek|minoranalysis]]    
 [[Визуализация с Pajek|visualization]]     
-[[Семинары|seminars]]    
+[[Семинары 1 модуль|seminars]]    
+[[Семинары 2 модуль|seminars2]] 
