@@ -7,5 +7,5 @@ For our blockmodeling analyses, we will use the following datasets - please down
 
 There are different ways of blockmodeling that you can implement in Pajek. Follow the links and see what we have:         
 * [[Matrices and Permutation|Matrices_Perm]]    
-* [[Roles and Positions: Equivalence|Equivalence]]    
-* [[Blocks: Blockmodeling on Structural and Regular Equivalence|Blockmodeling]]    
+* [[Indirect approach: Roles and Positions - Equivalence|Equivalence]]    
+* [[Direct approach: Blocks - Blockmodeling on Structural and Regular Equivalence|Blockmodeling]]    
