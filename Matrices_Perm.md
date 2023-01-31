@@ -1,6 +1,7 @@
 # Matrices and Permutation
+Sometimes, reordering of matrix can by itself bring us an understanding about the network structure. In this part, we will learn how to reorder the nodes in the matric according to some partition and save it as a matrix with borders of the groups.  
 
-Matricies:
+Matricies can be of two types:
 - adjacency matrix    
 - affiliation matrix  
 
@@ -9,10 +10,11 @@ A permutation of a network is a renumbering of its vertices.
 ## Application 
 
 [File](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm) `strike.paj `    
+```     
 info on network    
-info on partition     
-double click on network`s name - binary matrix    
-
+info on partition  
+```    
+double click on network`s name - binary matrix      
 save as a picture:   
 ```
 File> Network> Export as Matrix to EPS> Original [in PostScript format]
