@@ -98,7 +98,7 @@ Partition - Info
 We exchanged the numbers of vertices, but this does not affect the structure of the network: Networks 1 and 2 are **isomorphic**; that is, they
 have the same structure. In the matrix, we exchanged vertex numbers in the rows and the columns, and we reordered the matrix obtaining a different matrix for the same structure.       
 
-2.2. We can also save this matrix as a picture:     
+**2.2.** We can also save this matrix as a picture:     
 ```
 File> Network> Export as Matrix to EPS> Original [in PostScript format]
 ```
@@ -170,7 +170,7 @@ Compare the oroginal and reordered partition:
 ![image](https://user-images.githubusercontent.com/40298662/216042484-21e25f77-cfcb-4321-8f86-535f0adef363.png)     
   
 
-See also: Options for export network in a matrix format:      
+See also: Options to export network in a matrix format:      
 ```
 File> Network> Export as Matrix to EPS> Options 
 ```
