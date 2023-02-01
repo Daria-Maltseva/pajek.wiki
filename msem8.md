@@ -5,5 +5,5 @@
 
 Анализ:     
 [[Матрицы и перестановка узлов|Matrices_Perm_rus]]    
-[[Indirect approach: Roles and Positions - Equivalence|Equivalence_rus]]    
+[[Непрямой подход: роли и позиции — эквивалентность - Equivalence|Equivalence_rus]]    
 [[Direct approach: Blocks - Blockmodeling on Structural and Regular Equivalence|Blockmodeling_rus]]    
