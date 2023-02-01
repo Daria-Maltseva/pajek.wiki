@@ -114,12 +114,17 @@ Choose the network, the partition, and the permutation to draw a matrix:
 ```
 File> Network - Export as Matrix to EPS> Using Permutation + Partition
 ```
-Have a look at: 
-- Original network as a binary matrix 
-- Permutation (with magnifier) 
-You will see that the vertices have  different sequences. 
+You will get a **reordered matrix** with groups. 
 
-=> **2.4.** We can reorder the network itself      
+**2.4.** Change the original network and partition according to permutation: 
+
+Have a look at: 
+- Original network as a binary matrix    
+- Original partition (with magnifier)    
+- Permutation (with magnifier)    
+You will see that the vertices have different sequences. We need to reorder the network and partition (and vectors, if we had them) using the permutation we have. 
+
+* Reorder the network itself      
 Select the network and permutation: 
 ```
 Operations> Network + Permutation - Reorder Network
@@ -154,18 +159,18 @@ Display the reordered network as a "binary matrix" by double-clicking its name i
   23.  . . . . . . . . . . . . . . . . . . . . . # . #   Xavier
   24.  . . . . . . . . . . . . . . . . . . . . . # # .   Wendle
 ```
-Dont forget to reorder partitions (and vectors) when reordering network:
+
+* Reorder partitions (and vectors) when reordering network:
 ```    
 Operations> Partition + Permutation> Reorder Partition
 ```
-So that the sequences of all vertices will be the same.     
-   
-**2.5.** And now draw the matrix: 
-```
-File> Network - Export as Matrix to EPS> Using Permutation + Partition
-```
+So that the sequences of all vertices will be the same.   
+Compare the oroginal and reordered partition: 
+![image](https://user-images.githubusercontent.com/40298662/216042391-d51df1ac-29c5-4caa-853d-f480397f9a4b.png)     
+![image](https://user-images.githubusercontent.com/40298662/216042484-21e25f77-cfcb-4321-8f86-535f0adef363.png)     
+  
 
-See also: Options for export in a matrix form  
+See also: Options for export network in a matrix format:      
 ```
 File> Network> Export as Matrix to EPS> Options 
 ```
