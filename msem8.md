@@ -6,4 +6,4 @@
 Анализ:     
 [[Matrices and Permutation|Matrices_Perm]]    
 [[Indirect approach: Roles and Positions - Equivalence|Equivalence]]    
-[[Blocks: Blockmodeling on Structural and Regular Equivalence|Blockmodeling]]    
+[[Direct approach: Blocks - Blockmodeling on Structural and Regular Equivalence|Blockmodeling]]    
