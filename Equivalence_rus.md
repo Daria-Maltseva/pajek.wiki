@@ -61,10 +61,6 @@ Average Degree = 24.57692308
 Partition - Make permutation 
 File - Network - Export as Matrix - EPS - Using partition and permutation
 ```
-The network is directed, so the matrix is not symmetric although the values of imports are often in the same range as the values of exports.
-The matrix reveals some characteristics of a core-periphery structure that we have noted before: many and strong ties within the core and between
-the core and the semiperiphery, but few and weak ties within the semiperiphery and the periphery. 
-
 Сеть направлена, поэтому матрица несимметрична, хотя значения импорта часто находятся в том же диапазоне, что и значения экспорта.
 Матрица раскрывает некоторые характеристики структуры ядро-периферия: многочисленные и прочные связи внутри ядра и между ядром и полупериферией, но малочисленные и слабые связи внутри полупериферии и периферии.
 
