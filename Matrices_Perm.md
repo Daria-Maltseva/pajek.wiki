@@ -119,7 +119,7 @@ Have a look at:
 - Permutation (with magnifier) 
 You will see that the vertices have  different sequences. 
 
-=> **2.4.** We can reorder the network itself
+=> **2.4.** We can reorder the network itself      
 Select the network and permutation: 
 ```
 Operations> Network + Permutation - Reorder Network
