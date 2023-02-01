@@ -4,6 +4,6 @@
 [Student government discussion network](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/student.htm)    
 
 Анализ:     
-[[Matrices and Permutation|Matrices_Perm]]    
-[[Indirect approach: Roles and Positions - Equivalence|Equivalence]]    
-[[Direct approach: Blocks - Blockmodeling on Structural and Regular Equivalence|Blockmodeling]]    
+[[Matrices and Permutation|Matrices_Perm_rus]]    
+[[Indirect approach: Roles and Positions - Equivalence|Equivalence_rus]]    
+[[Direct approach: Blocks - Blockmodeling on Structural and Regular Equivalence|Blockmodeling_rus]]    
