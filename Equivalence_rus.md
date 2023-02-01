@@ -130,13 +130,12 @@ Partition - info
 
 ### Создаем матрицу  
 Выбираем:    
-Hierarchical Clustering Permutation [Ward]    
-Partition из Hierarchy    
-Original network [Обратите на это внимание, так как сеть меняется на другую, основанную на индексах несходства - dissimilarity]  
+* Hierarchical Clustering Permutation [Ward]    
+* Partition из Hierarchy    
+* Original network [Обратите на это внимание, так как сеть меняется на другую, основанную на индексах несходства - dissimilarity]  
 ```
 File> Network> Export as Matrix to EPS> Using Permutation + Partition
-```
-Matrix with blue lines indicating the splits that we made in the hierarchy of clusters - the number of cluster we observed above is the same.   
+```  
 Матрица с синими линиями, указывающими на разбиения, которые мы сделали в иерархии кластеров — количество кластеров, которые мы наблюдали выше, - является тем же самым. 
 
 ### Матрица изображения / Image matrix   
