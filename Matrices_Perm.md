@@ -49,7 +49,7 @@ Double click on Network`s name - choose the option "binary matrix". In the Netwo
 ```
 In this network, the nodes are represented randomly, without any partitioning by age and athnicity of the workers.     
 
-**2.** Now lets open the `Strike.paj` file, where the network is already reordered according to the age and ethnicity of workers (this information is stored in the pertiotion .clu file). 
+**2.** Now lets open the `Strike.paj` file, where the network is already reordered according to the age and ethnicity of workers (this information is stored in the partition `Strike_groups.clu` file). 
 ```     
 Partition - Info  
 ```    
@@ -125,11 +125,41 @@ Select the network and permutation:
 Operations> Network + Permutation - Reorder Network
 ```
 Display the reordered network as a "binary matrix" by double-clicking its name in the drop list. 
+```
+                       1 1 1 1 1 1 1 1 1 1 2 2 2 2 2
+       1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4   Label
+----------------------------------------------------------------
+   1.  . # # # . . . . . . . . # . . . . . . . . . . .   Alejandro
+   2.  # . # # . . . . . . . . . . . . . . . . . . . .   Carlos
+   3.  # # . # . . . . . . . . . . . . . . . . . . . .   Eduardo
+   4.  # # # . . . . . . . . . . . . . . . . . . . . .   Domingo
+   5.  . . . . . # . . . . . . . . . . . . . . . . . .   Frank
+   6.  . . . . # . # . # # . . . . . . . . . . . . . .   Gill
+   7.  . . . . . # . # . . . . # . . . . . . . . . . .   Ike
+   8.  . . . . . . # . . . . . # . . . . . . . . . . .   Mike
+   9.  . . . . . # . . . # . . # . . . . . . . . . . .   Hal
+  10.  . . . . . # . . # . # # # . . . . . . . . . . .   John
+  11.  . . . . . . . . . # . # . . # . . . . . . . . .   Karl
+  12.  . . . . . . . . . # # . # . . . . . . . . . . .   Lanny
+  13.  # . . . . . # # # # . # . # . . . . . . . . . .   Bob
+  14.  . . . . . . . . . . . . # . # # # . # . . # . .   Norm
+  15.  . . . . . . . . . . # . . # . . . . . . . . . .   Ozzie
+  16.  . . . . . . . . . . . . . # . . . . . . # . . .   Vern
+  17.  . . . . . . . . . . . . . # . . . # . . . . . .   Paul
+  18.  . . . . . . . . . . . . . . . . # . # # . . . .   Quint
+  19.  . . . . . . . . . . . . . # . . . # . # . # . .   Utrecht
+  20.  . . . . . . . . . . . . . . . . . # # . # . . .   Russ
+  21.  . . . . . . . . . . . . . . . # . . . # . . . .   Ted
+  22.  . . . . . . . . . . . . . # . . . . # . . . # #   Sam
+  23.  . . . . . . . . . . . . . . . . . . . . . # . #   Xavier
+  24.  . . . . . . . . . . . . . . . . . . . . . # # .   Wendle
+```
 Dont forget to reorder partitions (and vectors) when reordering network:
 ```    
 Operations> Partition + Permutation> Reorder Partition
 ```
-So that the sequences of all vertices will be the same.
+So that the sequences of all vertices will be the same.     
+   
 **2.5.** And now draw the matrix: 
 ```
 File> Network - Export as Matrix to EPS> Using Permutation + Partition
