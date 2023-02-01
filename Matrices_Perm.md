@@ -9,8 +9,8 @@ A permutation of a network is a renumbering of its vertices.
 
 ## Application 
 
-[Strike.net - not ordered](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/strike_NO.net)     
-[Strike.paj - network + clustering](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm) `strike.paj ` (ordered by age and ethnicity group)      
+[Strike.net - не упорядоченная сеть](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/strike_NO.net)     
+[Strike.paj - сеть и кластеринг](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm) `strike.paj ` (ordered by age and ethnicity group)      
 
 **1.** Open the file `Strike.net`
 ```
