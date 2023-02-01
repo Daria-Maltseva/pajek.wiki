@@ -34,7 +34,7 @@ Select clusters from 1 to 4:
 ```
 Opertaions - Network + Partition - Extract - Subnetwork Induced by the Union of Selected Clusters [1-4]  
 ```
-Change the Label to `World system_Reduced `(File - Network - ...) and look at the Info for this network: 
+Change the Label to `World system_Reduced ``(File - Network - ...)` and look at the Info for this network: 
 ```
 ==============================================================================
 2. World system_Reduced (52)
@@ -66,7 +66,7 @@ The matrix reveals some characteristics of a core-periphery structure that we ha
 the core and the semiperiphery, but few and weak ties within the semiperiphery and the periphery. 
 
 ### Calculate dissimilarity of the rows and columns: 
-**1.** The method requires that we indicate which vertices it should use. We must identify them in a special data object, which is called a **cluster**. We want to include all countries, so we create a *cluster containing all vertices* with:
+**1.** The method requires that we indicate which vertices it should use. We must identify them in a special data object, which is called a **cluster**. We want to include all countries, so we create a **cluster containing all vertices** with:
 ```
 Cluster> Create Complete Cluster   
 [it will propose the dimension of cluster of 52 - as many vertcies as we have in network
@@ -98,12 +98,13 @@ Open the `Hierarchy` (with Magnifier):
 ```
 Hierarchy - Edit - Show Subtree [open the Root] 
 ```
-* The figures in square brackets tell you the dissimilarity of the clusters or vertices that are joined; a larger value means that they are more dissimilar.    
+* The figures in square brackets tell you the dissimilarity of the clusters or vertices that are joined; a larger value means that they are more dissimilar.       
+
 First, we must close the clusters in the hierarchy that we want to split no further. Select a cluster by left-clicking it in the **Hierarchy Edit** screen and select:    
 ```
 Change Type [from the Edit menu of the Hierarchy Edit screen or press Ctrl-T]
 ```
-Which clusters represent structural equivalence classes and which do not? Under a strict approach to structural equivalence, vertices with **zero dissimilarity are structural equivalent**. In real social networks, however, such vertices are seldom found, so we consider clusters of vertices that are not very dissimilar to represent structural equivalence classes.     
+Which clusters represent structural equivalence classes and which do not? Under a strict approach to structural equivalence, vertices with **zero dissimilarity are structural equivalent**. In real social networks, however, such vertices are seldom found, so we consider clusters of vertices that are not very dissimilar to represent structural equivalence classes.        
 * ! Always cut it from “right to left”: Separate the most dissimilar clusters first.     
 
 ### Create a partition from the hierarchy that identifies the clusters   
