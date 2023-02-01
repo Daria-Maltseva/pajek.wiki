@@ -69,14 +69,12 @@ File - Network - Export as Matrix - EPS - Using partition and permutation
 ```
 Cluster> Create Complete Cluster   
 [он предложит размер кластера 52 - столько вершин, сколько у нас есть в сети]
-```
-! If you want to restrict your analysis to a part of the network, however, identify the vertices for which you want to compute dissimilarities in a partition and translate the desired class or classes from this partition into a cluster with:   
+```  
 ! Однако, если вы хотите ограничить свой анализ частью сети, определите вершины, для которых вы хотите вычислить различия в разделении на группы, и переведите нужный класс или классы из этого разделения в кластер с помощью:
 ```
 Partition> Make Cluster> Vertices from selected Clusters   
 ```
 **2.** Подсчитайте индекс сходства/различия    
-There are several dissimilarity indices, but we present and use only the **index d1**. The dissimilarity d1 of two vertices is simply the number of neighbors that they do not share (normalized to the interval 0–1). This index may be restricted to input neighbors (Input; the columns are compared) or output neighbors (Output; the rows are compared), or it may consider both input and output neighbors (All). Choose the **All** command unless you have good reasons for concentrating on either input or output neighbors.   
 
 Есть несколько индексов сходства/различия, но мы приводим и используем только **индекс d1**. Индекс d1 для двух вершин — это просто количество соседей, которых они не разделяют (нормализованное до интервала 0–1). Этот индекс может быть ограничен входящими соседями (Input; сравниваются столбцы) или исходящими соседями (Output; сравниваются строки), или он может учитывать как входящих, так и исходящих соседей (All). Выберите команду **All**, если у вас нет веских причин сосредоточиться либо на входящих, либо на исходящих соседях.
 ```
