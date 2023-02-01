@@ -9,36 +9,133 @@ A permutation of a network is a renumbering of its vertices.
 
 ## Application 
 
-[File](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm) `strike.paj `    
+[Strike.net - not ordered](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/strike_NO.net)     
+[Strike.paj - network + clustering](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm) `strike.paj ` (ordered by age and ethnicity group)      
+
+**1.** Open the file `Strike.net`
+```
+Network - Info
+```
+Double click on Network`s name - choose the option "binary matrix". In the Network Window, you will get the image of the current network: 
+```
+
+                         1 1 1 1 1 1 1 1 1 1 2 2 2 2 2
+       1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4   Label
+----------------------------------------------------------------
+   1.  . . . . . . . . . . # . . . # . . . . . . . . .   Xavier
+   2.  . . . . # . # . . # . . . . # . . . . . . . . .   Utrecht
+   3.  . . . . . . . . . . . . . . . . # . . . . . . .   Frank
+   4.  . . . . . . . . . . . . . . . . . . . # # . # .   Domingo
+   5.  . # . . . . . . # . . # . . # # . . . . . # . .   Norm
+   6.  . . . . . . . . # . . . . . . . # . . . . . . #   Hal
+   7.  . # . . . . . . . # . . . # . . . . . . . . . .   Russ
+   8.  . . . . . . . . . . . # . . . . . # . . . . . #   Karl
+   9.  . . . . # # . . . . . . # . . . . # # . # . . #   Bob
+  10.  . # . . . . # . . . . . . . . . . . . . . # . .   Quint
+  11.  # . . . . . . . . . . . . . # . . . . . . . . .   Wendle
+  12.  . . . . # . . # . . . . . . . . . . . . . . . .   Ozzie
+  13.  . . . . . . . . # . . . . . . . # . # . . . . .   Ike
+  14.  . . . . . . # . . . . . . . . # . . . . . . . .   Ted
+  15.  # # . . # . . . . . # . . . . . . . . . . . . .   Sam
+  16.  . . . . # . . . . . . . . # . . . . . . . . . .   Vern
+  17.  . . # . . # . . . . . . # . . . . . . . . . . #   Gill
+  18.  . . . . . . . # # . . . . . . . . . . . . . . #   Lanny
+  19.  . . . . . . . . # . . . # . . . . . . . . . . .   Mike
+  20.  . . . # . . . . . . . . . . . . . . . . # . # .   Carlos
+  21.  . . . # . . . . # . . . . . . . . . . # . . # .   Alejandro
+  22.  . . . . # . . . . # . . . . . . . . . . . . . .   Paul
+  23.  . . . # . . . . . . . . . . . . . . . # # . . .   Eduardo
+  24.  . . . . . # . # # . . . . . . . # # . . . . . .   John
+```
+In this network, the nodes are represented randomly, without any partitioning by age and athnicity of the workers.     
+
+**2.** Now lets open the `Strike.paj` file, where the network is already reordered according to the age and ethnicity of workers (this information is stored in the pertiotion .clu file). 
 ```     
-info on network    
-info on partition  
+Partition - Info  
 ```    
-double click on network`s name - binary matrix      
-save as a picture:   
+```
+==============================================================================
+1. Strike_groups.clu (24)
+==============================================================================
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1         4   16.6667         4   16.6667 Alejandro
+         2         9   37.5000        13   54.1667 Frank
+         3        11   45.8333        24  100.0000 Norm
+ ----------------------------------------------------------------
+       Sum        24  100.0000
+```
+**2.1.** Double click on network`s name - and choose the option "binary matrix". It is already looks much better.      
+```
+                         1 1 1 1 1 1 1 1 1 1 2 2 2 2 2
+       1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4   Label
+----------------------------------------------------------------
+   1.  . # . . . . . . . . . . . . . . . . . . . . . .   Frank
+   2.  # . # . # # . . . . . . . . . . . . . . . . . .   Gill
+   3.  . # . # . . . . # . . . . . . . . . . . . . . .   Ike
+   4.  . . # . . . . . # . . . . . . . . . . . . . . .   Mike
+   5.  . # . . . # . . # . . . . . . . . . . . . . . .   Hal
+   6.  . # . . # . # # # . . . . . . . . . . . . . . .   John
+   7.  . . . . . # . # . . . . . . # . . . . . . . . .   Karl
+   8.  . . . . . # # . # . . . . . . . . . . . . . . .   Lanny
+   9.  . . # # # # . # . # . . . # . . . . . . . . . .   Bob
+  10.  . . . . . . . . # . # # # . . . . . . . . . . .   Alejandro
+  11.  . . . . . . . . . # . # # . . . . . . . . . . .   Carlos
+  12.  . . . . . . . . . # # . # . . . . . . . . . . .   Eduardo
+  13.  . . . . . . . . . # # # . . . . . . . . . . . .   Domingo
+  14.  . . . . . . . . # . . . . . # # # . # . . # . .   Norm
+  15.  . . . . . . # . . . . . . # . . . . . . . . . .   Ozzie
+  16.  . . . . . . . . . . . . . # . . . . . . # . . .   Vern
+  17.  . . . . . . . . . . . . . # . . . # . . . . . .   Paul
+  18.  . . . . . . . . . . . . . . . . # . # # . . . .   Quint
+  19.  . . . . . . . . . . . . . # . . . # . # . # . .   Utrecht
+  20.  . . . . . . . . . . . . . . . . . # # . # . . .   Russ
+  21.  . . . . . . . . . . . . . . . # . . . # . . . .   Ted
+  22.  . . . . . . . . . . . . . # . . . . # . . . # #   Sam
+  23.  . . . . . . . . . . . . . . . . . . . . . # . #   Xavier
+  24.  . . . . . . . . . . . . . . . . . . . . . # # .   Wendle
+```
+We exchanged the numbers of vertices, but this does not affect the structure of the network: Networks 1 and 2 are **isomorphic**; that is, they
+have the same structure. In the matrix, we exchanged vertex numbers in the rows and the columns, and we reordered the matrix obtaining a different matrix for the same structure.       
+
+2.2. We can also save this matrix as a picture:     
 ```
 File> Network> Export as Matrix to EPS> Original [in PostScript format]
 ```
-with permutation and partition: 
+
+**2.3.** We can use permutation and partition to make it looks even more structured:      
+
+We must reorder the vertices according to their membership of the ethnic and age groups, which is available to us as a partition `strike_groups.clu` (in the project file `strike.paj`). When we derive a permutation from a partition, the vertices in the same class receive consecutive numbers.     
 ```
-[choose partition - .clu]
+[Choose partition  `strike_groups.clu`]
 Partition - Make Permutation
+```
+Choose the network, the partition, and the permutation to draw a matrix: 
+```
 File> Network - Export as Matrix to EPS> Using Permutation + Partition
 ```
-Reorder network and double click on its name: 
+Have a look at: 
+- Original network as a binary matrix 
+- Permutation (with magnifier) 
+You will see that the vertices have  different sequences. 
+
+=> **2.4.** We can reorder the network itself
+Select the network and permutation: 
 ```
 Operations> Network + Permutation - Reorder Network
 ```
-! Dont forget to reorder partitions (and vectors) when reordering network:
+Display the reordered network as a "binary matrix" by double-clicking its name in the drop list. 
+Dont forget to reorder partitions (and vectors) when reordering network:
 ```    
 Operations> Partition + Permutation> Reorder Partition
 ```
-Draw:
+So that the sequences of all vertices will be the same.
+**2.5.** And now draw the matrix: 
 ```
 File> Network - Export as Matrix to EPS> Using Permutation + Partition
 ```
 
-see also: options 
+See also: Options for export in a matrix form  
 ```
 File> Network> Export as Matrix to EPS> Options 
 ```
