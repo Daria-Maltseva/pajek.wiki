@@ -2,22 +2,23 @@
 
 From Pajek [datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:index) choose any one-mode network of a size less then 1000 nodes and do the following: 
 
-0) Sign in [here](https://disk.yandex.ru/i/OreOWjd6kguDXw) which network you have chosen. Be sure it has not already been chosen by someone else. 
+**0. Sign in [here](https://disk.yandex.ru/i/OreOWjd6kguDXw) which network you have chosen**. Be sure it has not already been chosen by someone else. 
 
-1) Conduct an analysis: 
+**I. Conduct an analysis**: 
 1. Compute basic network information (description) about this network (number of nodes, links (arcs, edges), multiple lines, loops), make the needed transformation of this network (remove loops, multiple lines, reverse arcs to edges - if needed). 
 2. Compute global network properties that make sense for this network (at least 2 that we studied in class) 
 3. Compute local network properties that make sense for this network (at least 2 types of centrality we studied in class) 
-4. Extract important parts of the network (via link cut, islands approach and at least one other approach we studied in class) 
+Extract important parts of the network (via link cut, islands approach and at least one other approach we studied in class) 
 > For 1-4: Expalain your choice of properties that you computed. 
-5. Vizualize network in a nice way 
-6. Describe the results you got (with not less than 500 words) 
+Vizualize network in a nice way 
+ Describe the results you got (with not less than 500 words) 
 
-2) Prepare the report in Word or pdf format. Be sure that you wrote explicitly which network you have chosen and include a link to it into your report. 
+**II. Prepare the report in Word or pdf format.** 
+Be sure that you wrote explicitly which network you have chosen and include a link to it into your report. 
 
-3) Send the file via mail to [dmaltseva@hse.ru](dmaltseva@hse.ru) till February 16, 23.59.    
+**III. Send the file via email** to [dmaltseva@hse.ru](dmaltseva@hse.ru) till February 16, 23.59.    
 
-Conditions: 
+**Conditions:** 
 1) This is an individual work. Please be sure you are not using the same network as someone else. 
 2) Grading: 
 * For the tasks 1-4, you are getting 1.5 points (6 in total);
