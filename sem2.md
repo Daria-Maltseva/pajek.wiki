@@ -144,6 +144,9 @@ Count the number of dyads and triads in the network, determine their reciprocity
 ```
 Network - Info - Triadic Census - [Report with models?] - Yes / No 
 ```
+> The column headed “Number of Triads” shows the triad counts in the example network, and the column “Expected” lists the numbers of triads that are expected by chance in a network of this size containing this number of arcs. If the actual frequencies are close to the expected frequencies, the network conforms to none of the balance theoretic models, and we may conclude that its structure is random from the point of view of balance theory.
+
+
 Example [Yes]: 
 ```
   Type    Number of triads (ni)            Expected (ei)             (ni-ei)/ei     Model
