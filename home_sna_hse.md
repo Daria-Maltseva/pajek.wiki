@@ -14,7 +14,7 @@ Vizualize network in a nice way
  Describe the results you got (with not less than 500 words) 
 
 **II. Prepare the report in word or pdf format.** 
-Be sure that you wrote explicitly which network you have chosen and include a link to it into your report. 
+Be sure that you wrote explicitly which network you have chosen and included a link to it into your report. 
 
 **III. Send the file via email** to [dmaltseva@hse.ru](dmaltseva@hse.ru) till February 16, 23.59.    
 
