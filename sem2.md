@@ -62,7 +62,7 @@ For `trade.paj`:
  The most distant vertices: Turkey (76) and Czech Rep. (17). Distance is 12.
 ```
 What we get:
-* geodesic, or distance (shortest path between 2 vertices) between the vertcies in the network (Distribution of Distances),     
+* geodesic, or distance (shortest path between 2 vertices) between the vertcies in the network (Distribution of Distances - open as vector and see the distances in the network - in strike.net we have them from 1 to 6),     
 * average distance,     
 * graph diameter (marked as "The most distant vertices are ... Distance is")   
 
