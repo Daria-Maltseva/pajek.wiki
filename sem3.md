@@ -4,9 +4,9 @@ Let's work with the following network objects:
 [World trade in miscellaneous manufactures of metal, 1994.](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)        
 [Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)   
 
-### Важные узлы в сети       
-**Степень центральности**     
-В семинаре 2 мы уже рассчитывали центральность. В Pajek есть различные меры центральности:        
+### Important nodes in the network       
+**Centrality**     
+Different measures of centrality:        
 ```
 Network - Create vector - Centrality - Degree - Input \ Output \ All 
 Network - Create vector - Centrality - Weighted Degree - Input \ Output \ All [для взвешенных (с разным весом связей) сетей] 
@@ -15,12 +15,12 @@ Network - Create vector - Centrality - Betweenness
 ...
 ```
 
-### Подгруппы в сети      
-**Выделение групп по атрибутам**        
-Посмотрим на сеть `strike.paj` и выделим группу испаноговорящих работников (Strike_groups.clu: classification of the (24) employees according to age and ethnic group: 1 - Spanish-speaking employees, 2 - young (30 or younger) English-speaking employees, 3 - old (over 30) English- speaking employees). 
+### Subgroups in networks       
+**Extraction of groups by attributes**        
+Let's look at the network `strike.paj` and select a group of Spanish-speaking workers (Strike_groups.clu: classification of the (24) employees according to age and ethnic group: 1 - Spanish-speaking employees, 2 - young (30 or younger) English-speaking employees, 3 - old (over 30) English- speaking employees). 
 ```
 Partition - Info
-[получаем] 
+[we get] 
 1. Strike_groups.clu (24)
 ==============================================================================
 Dimension: 24
@@ -35,26 +35,26 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        24  100.0000
 ```
-Выделяем группу 1: 
+Select group 1: 
 ```
 Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1]     
 ```
 ![Spanish2](https://user-images.githubusercontent.com/40298662/203666545-4461eef2-89d7-4346-bf02-a33159fecccf.jpg)
 
-**Выделение групп по сетевым характеристикам**     
-* **Компоненты**         
+**Extraction of groups by network charasteristics**     
+* **Components**         
 ```
 Network - Create Partition - Components [Weak/ Strong] 
 ```
-Вспомните - в чем разница между слабыми и сильными компонентами? 
+What is the difference between weak and strong components?  
 
 * **k-Core**    
-k-Ядро - подграф, в котором каждый узел примыкает по крайней мере к минимальному числу k других узлов в подгруппе (in-, out-, all). 
-Если из графа рекурсивно удалить все узлы и связи, инцидентные им, степени меньше чем k, оставшийся граф является k-ядром.      
+k-core - subgraph where each node is adjacent to at least the minimum number k of other nodes in the subgroup (in-, out-, all). 
+If we recursively remove from the graph all nodes and links incident to them, of degree less than k, the remaining graph is a k-core.      
 ```
 Network - Create Partition - k-Core 
 ```
-Результат для сети `strike.paj`: 
+Result for network `strike.paj`: 
 ```
 9. All core partition of N1 (24, core=3)
 ==============================================================================
@@ -70,12 +70,12 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        24  100.000
 ```
-* **Подход островов / Islands Approach**
+* **Islands Approach**
 ```
-Network - Create Partition - Islands - Generate Networks with Islands [нужно нажать эту опцию]
-Network - Create Partition - Islands - Line Weights [указать минимальный и максимальный размеры подгрупп; рекомендуется минимальный делать >=2]
+Network - Create Partition - Islands - Generate Networks with Islands [choose this option]
+Network - Create Partition - Islands - Line Weights [specify the minimum and maximum sizes of subgroups; it is recommended to do the minimum >=2]
 ```
-Сеть `trade.paj` - размер [2, 10]     
+Network `trade.paj` - size [2, 10]     
 ```
 15. Islands [Line Weights] in N2 [2,10] (80, Islands=3)
 ==============================================================================
@@ -92,31 +92,31 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        80  100.000
 ```
-Выделяем подгруппы: 
+Extract subgroups: 
 ```
 Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*]    
 ```
 ![Islands](https://user-images.githubusercontent.com/40298662/203669540-b87f3a16-ede7-483e-acc7-0d4b4cd4d4b9.jpg)
 
-* **Клики и полные подграфы в сети**       
-Максимально связанная подгруппа в сети, состоящая их 3+ узлов. Клики размера 3 могут быть найдены с помощью процедуры поиска Triadic Census. 
+* **Cliques and complete subgraphs in network**       
+Clique is the most connected subgroup in network, consisting of 3+ nodes. Cliques of size 3 can be found using the Triadic Census procedure.
 
-* **Выделение сообществ / Community detection**       
+* **Community detection**       
 ```
 Network - Create Partition - Communities [Louvain Method / VOS Clustering] 
 ```
 
 ### Line cut 
 
-- сделайте line cut для сети, удалите узлы-изолянты (node cut)     
+Make a line cut for network, and remobve the isolated nodes (node cut)     
 ```
-[смотрим на line values]
+[Look at the line values]
 Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
-[выбираем пороговое значение]
+[Choose the threshold]
 Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold]
-[чтобы удалить узлы-изолянты]
-Network - Create Partition - Centrality - Degree - All [смотрим на partition, видим кластер 0] 
-Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, т.е. не включаем кластер 0] 
-получаем подсеть без изолянтов
+[To remove isolates]
+Network - Create Partition - Centrality - Degree - All [look at partition, see cluster 0] 
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, i.e. don't include cluster 0] 
+We get the network without isolates. 
 ```
-Для сети `strike` этот пункт невыполним, т.к. сеть является невзвешенной (сила всех связей = 1, что видно из файла). 
+For the network `strike` this option is not possible to implement, as the network is not weighted (strength of ties  = 1, as can be seen from the file). 
