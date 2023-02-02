@@ -9,7 +9,7 @@
 
 ## Применение 
 
-[Strike.net - не ](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/strike_NO.net)     
+[Strike.net - не упорядоченная](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/strike_NO.net)     
 [Strike.paj - network + clustering](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm) `strike.paj ` (ordered by age and ethnicity group)      
 
 **1.** Open the file `Strike.net`
