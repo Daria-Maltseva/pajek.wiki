@@ -1,13 +1,13 @@
 # Seminar 4. Two-mode networks
-## Семинар 4   
-На этом семинаре рассмотрим, как работать с двумодальными сетями в Pajek - создавать, анализировать, и перемножать, создавая на их основе стандартные одномодальные сети. Теперь нам понадобится новая сеть.    
+Let us look how to work with two-mode networks in Pajek - create, analyze, and multiply, making standard one-mode networks based out of them. We will need a new network:       
 [Data](http://mrvar.fdv.uni-lj.si/sola/info4/uvod/net/data.zip)     
-Скачайте файл (примеры разных сетей могут пригодиться вам в дальнейшем) и найдите сеть `DAVIS.net`. 
-### Двумодальные сети - формат ввода 
-Обратите внимание, как мы фиксируем информацию о том, что сеть является двумодальной: 
+Download the file (you can further need the examples of other networks) and find network `DAVIS.net`. 
+
+## Two-mode networks: data input format 
+Notice how we capture the information that the network is a two-mode network:
 ```
-*Vertices 32 18 [первое число - общее количество узлов, второе - количество узлов в первом наборе данных] 
-1 "EVELYN" [отсюда и до 18 представлены женщины] 
+*Vertices 32 18 [the first number is the total number of nodes, the second is the number of nodes in the first dataset] 
+1 "EVELYN" [from here to 18 women are represented] 
 2 "LAURA"
 3 "THERESA"
 4 "BRENDA"
@@ -25,7 +25,7 @@
 16 "DOROTHY"
 17 "OLIVIA"
 18 "FLORA"
-19 "E1" [отсюда начинаются events] 
+19 "E1" [from here, the events are listed] 
 20 "E2"
 21 "E3"
 22 "E4"
@@ -40,7 +40,7 @@
 31 "E13"
 32 "E14"
 ```
-Основная информация о сети: получаем стандартным образом через `Info` (сказано, что сеть двумодальная, и показано строк (rows) и столбцов (cols) - сеть представляется как матрица):
+Basic information about the network: we get it in the standard way through `Info` (it is said that the network is a two-mode, and rows (rows) and columns (cols) are shown - the network is represented as a matrix):
 ```
 Info on 2-Mode Network 1. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Майнор\Рабочие файлы\Майнор год 2\Майнор_Семинары_2022\Seminar 10 - Pajek\data\DAVIS.NET [2-Mode] (32)
 ==============================================================================
@@ -58,20 +58,20 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.36904762
 Average Degree = 5.81250000
 ```
-### Анализ двумодальных сетей 
-Обычно подход к анализу двумодальных сетей заключается в том, что мы строим на их основе одномодальные сети и анализируем их стандартными методами. Однако есть и алгоритмы, специально разработанные для анализа 2-mode networks. Рассмотрим некоторые из них.    
+## Two-mode network analysis
+Usually, the approach to the analysis of two-mode networks is that we build one-mode networks based on them and analyze them using standard methods. However, there are also algorithms specially designed for the analysis of 2-mode networks. Let's consider some of them. 
 
-**Eigen-vector approach**     
-Вариант анализа 2-модальных сетей, основанный на идее hubs and authorities, предложенной Клейнбергом для изучения сайтов в интернете:  
+**Eigen-vector approach**    
+A variant of the analysis of 2-mode networks based on the idea of hubs and authorities proposed by Kleinberg for studying sites on the Internet:
 ```
-Согласно этому подходу, есть два основных типа веб-страниц, полезных для поиска информации. Авторитетные источники информации по теме называются авторитетами (authorities) (например, если мы хотим знать о лейкемии, это страница Национального института рака, посвященная лейкемии). С другой стороны, в Интернете есть много страниц, которые представляют собой составленные вручную списки ссылок на авторитетные веб-страницы по определенной теме. Эти страницы сами по себе не являются авторитетными источниками информации по конкретной теме, а представляют собой сборники, которые кто-то, интересующийся этой темой, потратил на их создание (хабы, hubs). Предложенный подход заключается в использовании страниц-хабов для обнаружения авторитетных страниц.
-Хороший хаб указывает на множество хороших авторитетов, хороший авторитет — тот, на которую указывает множество хабов. Таким образом, определение хабов и авторитетов осуществляется итеративно. 
+According to this approach, there are two main types of web pages useful for finding information. Authoritative sources of information on a topic are called **authorities** (for example, if we want to know about leukemia, this is the National Cancer Institute's leukemia page). On the other hand, there are many pages on the Internet that are hand-crafted lists of links to authoritative web pages on a particular topic. These pages are not themselves authoritative sources of information on a particular topic, but are collections that someone interested in this topic created and can be defined as **hubs**. The proposed approach is to use **hub pages** to discover **authoritative pages**.
+A good hub points to many good authorities, a good authority is the one that is pointed by many hubs. Thus, the definition of hubs and authorities is carried out iteratively.
 ```
-Для двумодальной сети, значение вектора (х,у) определяется связями `у` со всеми `x`, и `x` со всеми `y`. Для расчета используем: 
+For a two-mode network, the value of the vector (x, y) is determined by the links of `y` to all `x`, and of `x` to all `y`. For calculation we use:
 ```
 Network/2-Mode Network/Important Vertices
 ```
-Указываем 5 и 5 для нашей сети, получаем: 
+We specify 5 and 5 for our network, and get:
 ```
 1. Important vertices of N1 (32, R=5, C=5)
 ==============================================================================
@@ -89,17 +89,17 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        32  100.0000
 ```
-Дальше можем посчитать Indegree для узлов и визуализировать через `Draw - Network + First Partition + First Vector` - видим, что попавшие в отдельные группы узлы действительно отличаются по силе связи. 
+Then we can calculate `Indegree` for the nodes and visualize through `Draw - Network + First Partition + First Vector` - we see that the nodes that fell into separate groups really differ in the strength of the connection.
 
 <img width="957" alt="2022-12-01" src="https://user-images.githubusercontent.com/40298662/204919400-0ea49f2b-bfca-4e45-8bec-4a4ee827af44.png">      
  
 **2-mode cores**     
-Двумодальные ядра `(p,q)-core`- максимальный подграф в двумодальной сети, где значение степени (degree) для узлов одного набора (mode) меньше порогового значения `p`, а значение степени (degree) для узлов другого набора (mode) меньше порогового значения `q`. Процедура расчета (p,q)-ядра аналогична обычной процедуре поиска ядер: мы итеративно удаляем из первого множества все вершины степени меньше p, а из второго множества все вершины степени меньше q до тех пор, пока ни один узел не может быть удален. Можно использовать следующие команды: 
+2-mode cores `(p,q)-core`is a maximum subgraph in a 2-mode network, where the `degree` value for the nodes in one mode is less than the threshold value `p`, and the `degree` value for nodes in the other mode is less than the threshold value `q`. The procedure for calculating the (p,q)-core is similar to the usual procedure for finding cores: we iteratively remove all vertices of degree less than `p` from the first set, and all vertices of degree less than `q` from the second set, until no node can be removed. You can use the following commands:
 ```
 Network/2-Mode Network/Core/2-Mode/Core Review [min degree - 2 в каждом множестве / наборе узлов] 
 Network/2-Mode Network/Core/2-Mode/2-Mode Border
 ```
-Результат: 
+Result: 
 ```
 2-Mode Core Review 
 ==============================================================================
@@ -171,12 +171,12 @@ Network/2-Mode Network/Core/2-Mode/2-Mode Border
 ---------------------------------
  Time spent:  12:00:00 am
 ```
-`k` показывает границы для каждого множества, а Rows и Cols показывает количество узлов в получившихся первом и втором множествах (например, при трешхолдах в 8 и 1 будет 3 узла в первом множестве и 14 узлов во втором).     
-Посмотрев на эти распределения, можем выбрать нужный нам вариант. В команде ниже указываем min degree in the First Mode и in the Second Mode. 
+`k` shows the bounds for each mode, and Rows and Cols show the number of nodes in the resulting first and second modes (for example, with 8 and 1 tresholds, there will be 3 nodes in the first set and 14 nodes in the second).
+After looking at these distributions, we can choose the option we need. In the command below we specify `min degree` in the First Mode and in the Second Mode. 
 ```
 Network/2-Mode Network/Core/2-Mode/2-Mode 
 ```
-Например, указываем вариант 7 и 3, получаем partition: 
+For example, we choose 7 and 3, and get partition: 
 ```
 7. 2-Mode Core Partition [7,3] of N1 (32)
 ==============================================================================
@@ -193,15 +193,15 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        32  100.0000
 ```
-Если экстрагировать сеть по кластеру 1 (`Operations - Network + Partition - Extract - Subnetwork induced by the Union of Selected Clusters`), получим сеть из 12 узлов с 4 и 8 узлами в первом и втором множествах.      
+If we extract network according to clister 1 (`Operations - Network + Partition - Extract - Subnetwork induced by the Union of Selected Clusters`), we get network of 12 nodes with 4 and 8 nodes in 1st and 2nd modes.      
 
 <img width="824" alt="2022-12-01 (2)" src="https://user-images.githubusercontent.com/40298662/204926367-a5be63ed-5402-413b-b2bb-c4114cc8ee31.png">
 
-Поскольку в новой сети нет разделения на множества, полезно сделать:      
+Since there is no mode division in the new network, it is useful to make:      
 ```
 Network - 2-mode Network - Partition into 2 modes 
 ```
-Результат:     
+Result:     
 ```9. 2-Mode partition of N7 (12)
 ==============================================================================
 Dimension: 12
@@ -218,33 +218,35 @@ Frequency distribution of cluster values:
        Sum        12  100.0000
 ```
 
-**k-rings**      
-k-кольцо — это простая замкнутая цепь длины k. Используя подход k-rings, мы можем определить вес связей как количество разных k-rings, содержащих связь e ∈ E. Более высокие веса отображают более плотно связанные участки сети. В двумодальной сети нет 3-х колец. Самые плотные подструктуры — это полные двумодальные подграфы, содержащие 4-кольца.      
-* Ненаправленные: 
+**k-rings**  
+
+A **k-ring** is a simple closed chain of length k. Using the k-rings approach, we can define link weights as the number of different k-rings containing a link e ∈ E. Higher weights represent more densely connected parts of the network. There are no 3-rings in a two-mode network. The densest substructures are complete 2-mode subgraphs containing 4-rings.    
+* Undirected: 
 ```
 Network/Create New Network/with Ring Counts stored as line values / 4-Rings/Undirected
 ```
-Результат: 
+Result: 
 ```
  389 Undirected 4-rings found.
  Time spent:  12:00:00 
 ```
-Также обратите внимание на силу связи (в оригинальной сети все связи = 1) - она распределяется от 2 до 35. 
+Also pay attention to the line weights (in the original network, all links = 1) - they are distributed from 2 to 35.
 
-* Направленные: 
+* Directed: 
 ```
-Network/Create New Network/with Ring Counts stored as line values /4-Rings/Directed` [здесь может понадобиться перевести edges в arcs] 
+Network/Create New Network/with Ring Counts stored as line values /4-Rings/Directed` [here we may need to transform edges to arcs] 
 ```
-Типы направленных 4-колец:    
+Types of directed 4-rings:    
 <img width="308" alt="2022-12-01 (3)" src="https://user-images.githubusercontent.com/40298662/204929510-64953f0f-c05c-4816-b710-a50efdf902ce.png">      
-Можно использовать line cut или Islands approach, чтобы вытащить компоненты, основанные на рассчитанном весе связи.  
+We can use `line cut` or `Islands approach`, to extract components based on the calculated line weight.
 
-### 2-mode to 1-mode через перемножение сетей
-Для того, что получить одномодальную сеть, нужно перемножить сеть на саму себя. Для этого оригинальную сеть нужно транспонировать: 
+### 2-mode to 1-mode trough network multiplication
+
+In order to get a single-modal network, you need to multiply the network by itself. To do this, the original network needs to be transposed:
 ```
 Network - 2-mode Network - Transpose 2-mode
 ```
-Информация по транспонированной сети зеркальна информации по сети оригинальной:     
+Information on the transposed network is mirror information on the original network:     
 ```
 Info on 2-Mode Network 2. Transpose of N1 [2-Mode] (32)
 ==============================================================================
@@ -262,15 +264,16 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.36904762
 Average Degree = 5.81250000
 ```
-Оригинальная сети - женщины х события (W x E), транспонированная - события х женщины (E x W). Соответственно, чтобы получить одномодальную сеть связанных событий EE, мы перемножаем EW x WE, а чтобы получить одномодальную сеть связанных женщин WW = WE x EW.      
 
-**Сеть событий EE**: 
+Original network - Women x Events (W x E), transposed - Events x Women (E x W). Accordingly, to get a 1-mode network of connected events EE, we multiply EW x WE, and to get a 1-mode network of connected women WW = WE x EW.   
+
+**Events network EE**: 
 ```
-Выбираем Transpose of N1 [2-Mode] как 1ую 
-Выбираем DAVIS.net как 2ую 
+ChooseTranspose of N1 [2-Mode] as 1st
+Choose DAVIS.net as 2nd 
 Networks - Multiply Networks - [Result is a 1-mode network? - Yes] 
 ```
-Получившаяся сеть:
+Resulting network:
 ```
 Multiplying N2 * N1 [1-Mode] (14)
 ==============================================================================
@@ -290,13 +293,13 @@ Density [loops allowed] = 0.74489796
 Average Degree = 20.85714286
 ```
 
-**Сеть женщин WW**: 
+**Women network WW**: 
 ```
-Выбираем DAVIS.net как 1ую 
-Выбираем Transpose of N1 [2-Mode] как 2ую 
+Choose DAVIS.net as 1st
+Choose Transpose of N1 [2-Mode] as 2nd
 Networks - Multiply Networks - [Result is a 1-mode network? - Yes] 
 ```
-Получившаяся сеть:
+Resulting network:
 ```
 ==============================================================================
 4. Multiplying N1 * N2 [1-Mode] (18)
