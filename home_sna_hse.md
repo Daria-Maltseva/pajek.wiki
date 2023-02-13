@@ -10,8 +10,8 @@ From Pajek [datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:inde
 3. Compute local network properties that make sense for this network (at least 2 types of centrality we studied in class) 
 4. Extract important parts of the network (via link cut, islands approach and at least one other approach we studied in class) 
 > For 1-4: Expalain your choice of properties that you computed. 
-Vizualize network in a nice way 
- Describe the results you got (with not less than 500 words) 
+5. Vizualize network in a nice way 
+6. Describe the results you got (with not less than 500 words) 
 
 **II. Prepare the report in word or pdf format.** 
 Be sure that you wrote explicitly which network you have chosen and included a link to it into your report. 
