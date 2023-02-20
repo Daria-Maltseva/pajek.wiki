@@ -24,3 +24,24 @@ Be sure that you wrote explicitly which network you have chosen and included a l
 * For the tasks 1-4, you are getting 1.5 points (6 in total);
 * For the tasks 5-6, you are getting 2 points (4 in total); 
 * The total grade is equal to 10. 
+
+# Homework 2. Blockmodeling with Pajek 
+
+Use the same network that you have chosen for your HW#1. Use the three possible approaches for the blocks identification in your network, as we have done in class: 
+1. Visualize yor network as a matrix
+2. Use indirect approach to find clusters in your network and create a blockmodel, vizualize it 
+3. Use direct approach to find clusters in your network and create a blockmodel, vizualize it 
+4. Make a report explaining what you did and what results you got. Be sure to include the blockmodels visualizations to the report. 
+
+**Conditions:** 
+1) This is an individual work. Please be sure you are not using the same network as someone else. 
+2) Grading: 
+* For the tasks 1, you are getting 2 points;
+* For the tasks 2-3, you are getting 3 points (6 in total); 
+* For the written report and detailed explanations, you are getting 2 points; 
+* The total grade is equal to 10. 
+
+**Hints:**
+* You might want to reduce your network to the subnetwork of the "doable" size.    
+* You might want to binarize and transform your network (remember, we use different indices for (in)direct / (un)weighted networks in inderct approach).
+* You can choose another network if you have some problems with the one from HW#1.     
