@@ -223,8 +223,6 @@ Final error = 281.000
 * Регулярный (regular) блок содержит не менее одной связи в каждой строке и в каждом столбце.
 * Структурная эквивалентность — это особый вид регулярной эквивалентности; регулярная эквивалентность является более общей, чем структурная эквивалентность.
 
-Instead of using a particular type of equivalence to define the block types that are allowed, we may use **any combination of permitted block types** to characterize a network by specifying the type(s) allowed for each individual block. This is known as **generalized blockmodeling**. 
-
 Вместо использования определенного типа эквивалентности для определения разрешенных типов блоков мы можем использовать **любую комбинацию разрешенных типов блоков** для характеристики сети, указав тип(ы), разрешенные для каждого отдельного блока. Этот метод называется **обобщенным блокмоделингом**.
 
 ### Применение
