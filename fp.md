@@ -9,16 +9,19 @@ In your folder, you will find the data - descriptions of articles ifron journals
 `= 16 303 `     
 
 Then the most cited papers were added manually.       
-The total amount of papers is 18 169 full descriptions (hits).        
+The total amount of papers is **48 141 full descriptions (hits)**. We will work with the networks consisted of hits publications (only for Citation network, there are _cited only_ pepers included, which are cut accourding to some threshold level -- only papers with 3 and more citations are included).           
 
 ### The files 
-* File `clean.txt` - all descriptions 
-* File `Processing.txt` - the output of WoS2Pajek program 
-* Excel file `titles.xls` for hits 
-* 1-mode network on citations between works `Cite.net`
-* 2-mode networks of works and keywords `WK.net`, works and authors `WA.net`, and works and journals `WJ.net`
-* Partition `DC.clu` for hits (full description) and cited only papers (only mentioned in reference lists) 
-* Partition `Year.clu` for all works 
+* Excel file `titles.xls` for hits (you can search for the full description of the titles there)     
+
+**Use the following network for citation network analysis (main path, key routes):**     
+* 1-mode network on citations between works `CiteB.net`       
+`B` in this network title means "bounded", i.e. only the hits and the pepers cited 3 times and more are left.      
+
+**Use the following networks for multiplication (co-authorship, co-occuerence, journals citation networks):**      
+* 1-mode network on citations between works `CiteR.net`       
+* 2-mode networks of works and keywords `WKr.net`, works and authors `WAr.net`, and works and journals `WJr.net`       
+`R` and `r` in network titles mean "reduced", i.e. only the hits are left.       
 
 ### Your task 
 1. Make a group up to 6 people (I expect to have 4 groups) 
