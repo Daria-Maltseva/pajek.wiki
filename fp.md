@@ -6,9 +6,9 @@ In your folder, you will find the data - descriptions of articles ifron journals
 `You searched for: TOPIC: ("mixed methods") OR TOPIC: ("mixed-methods") OR TOPIC: ("mixed research") OR TOPIC: ("mixed methodology") OR TOPIC: ("mixed-methodology")`
 `Refined by: [excluding] WEB OF SCIENCE CATEGORIES: ( COMPUTER SCIENCE ARTIFICIAL INTELLIGENCE OR COMPUTER SCIENCE CYBERNETICS OR COMPUTER SCIENCE INFORMATION SYSTEMS OR COMPUTER SCIENCE INTERDISCIPLINARY APPLICATIONS OR COMPUTER SCIENCE SOFTWARE ENGINEERING OR COMPUTER SCIENCE THEORY METHODS OR MATHEMATICS OR MATHEMATICS APPLIED OR MATHEMATICS INTERDISCIPLINARY APPLICATIONS OR ENGINEERING CIVIL OR ENGINEERING ELECTRICAL ELECTRONIC OR ENGINEERING ENVIRONMENTAL OR ENGINEERING INDUSTRIAL OR ENGINEERING MULTIDISCIPLINARY )`
 `Timespan: All years. Indexes: SCI-EXPANDED, SSCI, A&HCI, CPCI-S, CPCI-SSH, BKCI-S, BKCI-SSH, ESCI. `
-`= 16 303 `     
 
-Then the most cited papers were added manually.       
+Then the most cited papers were added manually.    
+The data is up to August, 2022.       
 The total amount of papers is **48 141 full descriptions (hits)**. We will work with the networks consisted of hits publications (only for Citation network, there are _cited only_ pepers included, which are cut accourding to some threshold level -- only papers with 3 and more citations are included).           
 
 ### The files 
