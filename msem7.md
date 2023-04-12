@@ -1,10 +1,22 @@
-# Направленные сети 
+# Направленные ациклические сети 
+
+## Нумерация в ациклических сетях 
+Откройте файл [acyclic.paj](http://vlado.fmf.uni-lj.si/vlado/podstat/AO/net/acyclic.paj).    
+```
+Network - Acyclic Natwork - Depth Partition - Acyclic
+```
+Визуализируйте сеть. Используйте макро LAYERS для визуализации: 
+```
+Macro - Play - [найдите папку с Pajek, там есть папка macro] - draw - [выберите LAYERS / LAYERS1 / LAYERS2]
+```
+
 ## Сеть цитирований 
 Будем использовать данные одного из наших проектов:
 `Maltseva D., Batagelj V. Social network analysis as a field of invasions: bibliographic approach to study SNA development // Scientometrics. 2019. Vol. 121. No. 2. P. 1085-1128. [DOI](https://link.springer.com/article/10.1007/s11192-019-03193-x)`   
 * [CiteNet](https://github.com/Daria-Maltseva/pajek/blob/master/CiteB.rar)    
 
-#### Шаг 1. Открываем сеть.       
+## Предобработка сети 
+### Шаг 1. Открываем сеть.       
 Это уже ограниченная по количеству узлов сеть **Boundary network - CiteB**. В начале посмотрим на основную информацию по ней:        
 ```
 ==============================================================================
@@ -23,7 +35,7 @@ Density1 [loops allowed]    = 0.00003085
 Density2 [no loops allowed] = 0.00003085
 Average Degree = 13.70130490
 ```
-#### Шаг 2. Проверяем наличие сильных компонентов 
+### Шаг 2. Проверяем наличие сильных компонентов 
 Зачем, кстати?   
 ```
 Network - Create Partition - Components - Strong [minimum size - 2] 
@@ -82,7 +94,7 @@ Partition - Canonical Partition - With Decreasing Frequences
        Sum       103  100.0000
 ```
 
-#### Шаг 3. Используем функцию Preprint transformation   
+### Шаг 3. Используем функцию Preprint transformation   
 ```
 Network - Acyclic Network - Transform - Preprint transformation 
 ```
@@ -104,31 +116,88 @@ Density1 [loops allowed]    = 0.00003082
 Density2 [no loops allowed] = 0.00003082
 Average Degree = 13.69696970
 ```
-#### Шаг 4. Рассчитываем метрику SPC - Search path count   
+## Выделение основных путей 
+К оригинальной или трансформированной сети применяются разные алгоритмы, позволяющие выделять основные пути - т.е. важные подструктуры в общей структуре сети. 
+
+### Метод критического пути (Critical Path Method) 
+Сначала попробуем выделить основной путь на полученной трансформированной сети с помощью алгоритма, пришедшего из организационных исследований:  
+```
+Network - Acyclic Network - Create (Sub)Network - Critical Path Method - CPM 
+```
+Получаем подсеть из 121 узла. 
+
+### Методы, основанные на расчете весов переходов (traversal weights)  
+#### Расчет метрики веса переходов 
+Сначала для полученной трансформированной сети рассчитываем метрику весов переходов (traversal weights). Для этого Hummon & Doreian разработали три алгоритма. Посмотрим на них по порядку, но вначале скажем несколько слов о нормализации весов. 
+
+**Нормализация весов**      
+В случае больших сетей веса переходов могут быть очень большими целыми числами. В этом случае веса могут быть нормализованы с помощью: 
+```
+Network - Acyclic Network - Create weighted network + Vector - Traversal weights - Normalization of weights: -Without Normalization | -Normalize-Flow | -Normalize-Max | -Logarithmic Weights
+```
+Выбираем вариант `Normalize-Flow`. 
+
+**1. Search path count (SPC)**    
 ```
 Network - Acyclic Network - Create weighted network + Vector - Traversal weights - Search Path Count (SPC)
 ```
-Посмотрите на `Network - Info - Line weights` - что изменилось?
+Посмотрите на `Network - Info - Line weights`. Что изменилось? У нас появились веса связей, которые мы теперь можем использовать для дальнейшего поиска основных (main path) и ключевых (key routes) путей.  
 
-#### Шаг 5. Находим основные пути 
+**2. Search path link count (SPLC)**  
+Вернитесь к сети, трансформированной с помощью Preprint Transformation.      
 ```
-Create (Sub)Network - Main Paths - Global search - Standart 
+Network - Acyclic Network - Create weighted network + Vector - Traversal weights - Search Path Link Count (SPLC)
 ```
-Мы находит основной путь размеров в 59 узлов - выделите его и визуализируйте.     
+Проверьте изменившиеся веса. 
 
-Посмотрите также на различные вариации основного пути - например, Key Routes 
+**3. Search path node pair (SPNP) для расчета веса связей**  
+Вернитесь к сети, трансформированной с помощью Preprint Transformation.           
 ```
-Create (Sub)Network - Main Paths - Global search - Key-Route 
+Network - Acyclic Network - Create weighted network + Vector - Traversal weights - Search Path Node Pair (SPNP)
+```
+Проверьте изменившиеся веса. 
+
+
+#### Выделение подгрупп 
+После расчета весов для связей или узлов используем различные алгоритмы для выделения значимых подгрупп. Вернемся к сети, где веса рассчитаны с помощью SPC, и используем следующие алгоритмы:      
+
+**Main Path** 
+```
+Network - Acyclic Network - Create (Sub)Network - Main Paths - Global search - Standard 
+```
+`Global` означает, что мы ищем путь с самой большой суммой весов связей. 
+Мы находим основной путь размеров в 59 узлов - выделите его и визуализируйте (можно использовать макрос LAYERS).       
+
+**Key Routes**
+Поиск всех основных путей, содержащих выбранные ключевые маршруты с наибольшей общей суммой весов. Вариация основного пути Key Routes, которая подразумевает включение в подсеть нескольких наиболее важных путей, идущих параллельно друг с другом.  
+```
+Network - Acyclic Network - Create (Sub)Network - Main Paths - Global search - Key-Route 
 ```
 Укажем Key Routes [1-100] и получим 127 узлов - выделите их и визуализируйте.     
 
-Попробуйте другие варианты нахождения основного (main path) и ключевых (key-routes) путей (local, global search). 
+**Вариации: глобальный и локальный поиск** 
+Попробуйте другие варианты нахождения основного и ключевых путей: 
+- Global search: Through Vertices in Cluste
+(Поиск основных путей с наибольшей общей суммой весов, проходящих через вершины, выбранные в кластере; т.е., мы можем выбрать определенные интересующие нас узлы / работы, поместить их в отдельный кластер и посмотреть, какие основные пути [найденные глобальным поиском] проходят через них). 
+- Local search: На каждом шаге поиска выбирается арка(арки) с наибольшим весом, инцидентные текущей арке. Можно использовать допустимое отклонение (число от 0 до 1). Допустимое отклонение 0 означает, что на каждом шаге учитываются только арки с наибольшим весом, а большее отклонение означает, что учитываются и чуть меньшие веса.
+-- Forward (от узла-источника к узлу-приемнику) 
+-- Backward (от узла-приемника к узлу-источнику) 
+-- Key-Route — выберите некоторые (наиболее важные) арки (называемые ключевыми маршрутами) и найдите основные пути с обоих концов ключевых маршрутов.
+-- Through Vertices in Cluster -- Через вершины в кластере — поиск локальных основных путей, проходящих через вершины, выбранные в кластере.
+     
+Задание: Используйте другие алгоритмы для расчета весов (SPLC и SPNP) и выделите в этих сетях основной и ключевые пути.      
 
-Также можем попытаться извлечь подгруппы с помощью `line cut / islands approach` (это тоже вы знаете, как делать).   
+**"Традиционные" методы выделения подгрупп 
+Также можем попытаться извлечь важные подгруппы в сети с помощью привычных методов, применяемых не только в ациклических направленных сетях - например, **line cut** или **islands approach**.  
 
-Для визуализации основных путей можно использовать макрос LAYERS: 
+### Методы, основанные на расчете вероятности (Probabilistic flow)     
+Еще один способ измерить важность узлов и дуг в ациклических сетях, который заключается в расчете:
+* потенциала узла p(v) - вероятность того, что случайное блуждание (walk), начавшееся в источнике s, пройдет через узел v, 
+* потенциала арки (u, v) – вероятности того, что случайное блуждание, начавшееся в источнике s, пройдет через дугу (u, v).
 ```
-Macro - Play - [найдите папку с Pajek, там есть папка macro] - draw - [выберите LAYERS / LAYERS1 / LAYERS2]
+Network - Acyclic Network - Create weighted network + Vector - Traversal weights - Search Path Node Pair (SPNP)
 ```
-Сохраните картинки. 
-
+Выделяем основные пути с помощью методов, описанных для Traversal weights (Main path, Key Routes, etc.) 
+```
+Network - Acyclic Network - Create (Sub)Network - ...
+```
