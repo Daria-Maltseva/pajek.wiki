@@ -203,3 +203,31 @@ Network - Acyclic Network - Create weighted network + Vector - Traversal weights
 ```
 Network - Acyclic Network - Create (Sub)Network - ...
 ```
+
+## Генеалогические сети 
+
+> Изучите [презентацию](http://mrvar.fdv.uni-lj.si/sola/info4/genea/genea.pdf) по работе с сетями в генеалогии.
+
+Прочитаем генеалогию как `p-graph`
+```
+Options/ReadWrite/GEDCOM-Pgraph [checked]
+File/Network/Read/Ragusa.ged (Second)
+```
+Прочитаем Pajek project file с 16 выделенными фрагментами:
+```
+File/Pajek Project File/Read/frag16.paj (First)
+```
+Выбираем первый фрагмент как первую сеть и генеалогию как вторую, и
+```
+Networks/Fragment(First in Second)/Find
+```
+Повторяем команду для 15 фрагментов для той же самой сети, используя макро: 
+```
+Macro/Repeat Last Command/Fix Second Network
+Macro/Repeat Last Command [15]
+```
+Выбираем один из фрагментов:
+```
+Macro/Play Layers1.mcr
+Layout/Tile Components
+```
