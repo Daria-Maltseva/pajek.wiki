@@ -231,3 +231,4 @@ Macro/Repeat Last Command [15]
 Macro/Play Layers1.mcr
 Layout/Tile Components
 ```
+Вы можете скачать информацию о своих генеалогических сетях (деревьях) с таких сайтов как [MyHeritage](https://www.myheritage.com/). 
