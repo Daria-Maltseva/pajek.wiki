@@ -213,7 +213,7 @@ Network - Acyclic Network - Create (Sub)Network - ...
 Options/ReadWrite/GEDCOM-Pgraph [checked]
 File/Network/Read/Ragusa.ged (Second)
 ```
-Прочитаем Pajek project file с 16 выделенными фрагментами:
+Прочитаем Pajek project file с 16 выделенными фрагментами, которые в целом могут встречаться в сетях такого типа: 
 ```
 File/Pajek Project File/Read/frag16.paj (First)
 ```
