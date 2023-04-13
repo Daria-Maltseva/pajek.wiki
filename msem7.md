@@ -197,7 +197,7 @@ Network - Acyclic Network - Create (Sub)Network - Main Paths - Global search - K
 * потенциала узла p(v) - вероятность того, что случайное блуждание (walk), начавшееся в источнике s, пройдет через узел v, 
 * потенциала арки (u, v) – вероятности того, что случайное блуждание, начавшееся в источнике s, пройдет через дугу (u, v).
 ```
-Network - Acyclic Network - Create weighted network + Vector - Traversal weights - Search Path Node Pair (SPNP)
+Network - Acyclic Network - Create weighted network + Vector - Probabilistic flow
 ```
 Выделяем основные пути с помощью методов, описанных для Traversal weights (Main path, Key Routes, etc.) 
 ```
