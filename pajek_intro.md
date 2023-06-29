@@ -230,3 +230,33 @@ For the `strike` network, this item can't be implemented, because the network is
 ```
 Network - Create New Network - Transform - Edges->Arcs    
 ```
+# Seminar 3. Important nodes and subnetworks
+
+Let's work with the following network objects:      
+[World trade in miscellaneous manufactures of metal, 1994.](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)        
+[Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)   
+
+### Important nodes in the network       
+**Centrality**     
+Different measures of centrality:        
+```
+Network - Create vector - Centrality - Degree - Input \ Output \ All 
+Network - Create vector - Centrality - Weighted Degree - Input \ Output \ All [для взвешенных (с разным весом связей) сетей] 
+Network - Create vector - Centrality - Closenness
+Network - Create vector - Centrality - Betweenness 
+...
+```
+### Line cut 
+
+Make a line cut for network, and remobve the isolated nodes (node cut)     
+```
+[Look at the line values]
+Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
+[Choose the threshold]
+Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold]
+[To remove isolates]
+Network - Create Partition - Centrality - Degree - All [look at partition, see cluster 0] 
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, i.e. don't include cluster 0] 
+We get the network without isolates. 
+```
+For the network `strike` this option is not possible to implement, as the network is not weighted (strength of ties  = 1, as can be seen from the file). 
