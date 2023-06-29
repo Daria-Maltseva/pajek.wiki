@@ -1,0 +1,109 @@
+# Data input and basic visualization
+
+## Drawing network from the picture 
+
+For the network below, create a `net` format file, open it in Pajek and draw.     
+Use the `vec` and `clu` format files to display the node size and partition color.     
+![sem11](https://user-images.githubusercontent.com/40298662/200954914-39bedd2e-2d38-49e0-bd3e-c58e2c9cb960.png)    
+
+Network:    
+```
+% HSE seminar 1; 2022
+*Vertices 6
+1 "a" 
+2 "b" 
+3 "c" 
+4 "d" 
+5 "e" 
+6 "f" 
+*Arcs
+1 2
+2 1
+1 4
+1 6
+2 6
+3 3
+5 3
+5 6
+*Edges
+2 5
+3 4
+```
+[File net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/sem1.net)    
+
+Vector:     
+```
+*Vertices 6
+1
+2
+3
+2
+1
+3
+```
+[File vec](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/sem1.vec)    
+Note that degree centrality for node C = 3, because it has a loop (so it is larger than the structurally similar to node D).    
+
+Partition:     
+```
+*Vertices 6
+1
+2
+1
+2
+1
+2
+```
+[File clu](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/sem1.clu)    
+
+**Vizualization**     
+Look what changes when you draw different components and their combinations:
+```
+Draw -- Network
+Draw -- Network + First Partition
+Draw -- Network + First Partition + First Vector 
+```  
+In the `Draw` window, go to the `Options` menu and change the colors and sizes of nodes, links and labels.
+```
+Options -- Size -- of Vertices / Lines / Arrows etc. 
+Options -- Colors -- Edges / Arcs / Vertcies -- Select [выбираем цвет в палитре] 
+```
+After applying the partition, the color of the nodes is determined through
+```
+Partition Colors -- for Vertices
+```
+You need to open the palette and select a color for clusters 1 and 2 (as there are 2 in the file).
+To display different line colors, check if the checkbox is unchecked in the item:   
+```
+Lines - Grey Scale
+```
+(otherwise this is a good option for visualizing large networks, showing the strength of the link with a gray gradient).
+Save the picture:
+```
+Export -- 2D -- JPEG -- RUN [the picture will be as close as possible to what you see on the screen] 
+Export -- 2D -- SVG -- General [the picture will differ from the image on the screen and will be mediated by the parameters in:] 
+Export -- Options
+```
+To read and save the network, vector, partition, OR all at once (`paj` project file):    
+```
+File - Network / Vector / Partition - Read / Save 
+[`paj` - project file; `ini` - file with parameters for visualization]
+File - Pajek project file - Load / Save
+File - ini file - Load / Save
+```
+## Other network file formats
+
+### Without coordinates:       
+[example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1.net)       
+[example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2.net)     
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3.mat)   
+
+### With coordinates:     
+[example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1c.net)    
+[example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2c.net)     
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3c.mat)   
+
+To save coordinates of the vertices: 
+```
+Pajek main window - Options - Read-Write - Save coordinates of vertices
+```
