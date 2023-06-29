@@ -4,4 +4,5 @@ Below you will find the materials on how to work in Pajek - program for the anal
 
 [Get started](https://github.com/Daria-Maltseva/pajek/wiki/Start): how to install Pajek on your computer     
 [[Workshop materials|pajek_intro]]: basic procedures in Pajek      
+[[Hints for visualization|Visual]]: how to create castomized pictures in Pajek  
 [All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki): find more information about Pajek in my wiki       
