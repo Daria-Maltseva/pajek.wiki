@@ -3,5 +3,5 @@ Welcome to the page for the workshop **"Pajek program for analysis and visualiza
 Below you will find the materials on how to work in Pajek - program for the analysis and visualization of (very) large networks.
 
 [Get started](https://github.com/Daria-Maltseva/pajek/wiki/Start): how to install Pajek on your computer     
-[[Workshop materials|pajek_intro]]     
+[[Workshop materials|pajek_intro]]: basic procedures in Pajek      
 [All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki): find more information about Pajek in my wiki       
