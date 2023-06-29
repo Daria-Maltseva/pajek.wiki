@@ -1,4 +1,4 @@
-Welcome to the page for the workshop "Pajek program for analysis and visualization of complex networks" by Daria Maltseva at the MASNA online program Open House Day (June, 29, 2023). 
+Welcome to the page for the workshop **"Pajek program for analysis and visualization of complex networks"** by Daria Maltseva at the MASNA online program Open House Day (June, 29, 2023). 
 
 Below you will find the materials on how to work in Pajek - program for the analysis and visualization of (very) large networks.
 
