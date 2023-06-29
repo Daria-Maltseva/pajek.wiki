@@ -12,7 +12,8 @@ Here I share some features of network analysis with Pajek - program for the anal
 [[Worskshop HSE 2021|hse]]    
 [[Seminar HSE 2021|hsesna]]    
 [[Seminar Minor HSE 2022/2023|hseminor]]  
-[[Seminars Bachelors HSE 2023|sna2023]]           
+[[Seminars Bachelors HSE 2023|sna2023]]  
+[[Workshop MASNA - June, 29, 2023|workshop_masna2023]]                  
 [[Semiars video|video]]     
 
 ## Summer schools
