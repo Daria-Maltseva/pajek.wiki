@@ -146,8 +146,7 @@ What we get:
 Network - Create Vector - Distribution of Distances* [an asterisk means that the execution requires processing power and is best used for small networks]
 ```
 What we get:
-* geodesic, or distance (shortest path between 2 vertices) between the vertcies in the network 
-> Distribution of Distances - open as vector and see the distances in the network - in strike.net we have them from 1 to 6     
+* geodesic, or distance (shortest path between 2 vertices) between the vertcies in the network    
 * average distance,     
 * graph diameter (marked as "The most distant vertices are ... Distance is")   
 
