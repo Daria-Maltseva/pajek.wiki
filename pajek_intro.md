@@ -66,7 +66,7 @@ Draw -- Network + First Partition + First Vector
 In the `Draw` window, go to the `Options` menu and change the colors and sizes of nodes, links and labels.
 ```
 Options -- Size -- of Vertices / Lines / Arrows etc. 
-Options -- Colors -- Edges / Arcs / Vertcies -- Select [выбираем цвет в палитре] 
+Options -- Colors -- Edges / Arcs / Vertcies -- Select [choose the color] 
 ```
 After applying the partition, the color of the nodes is determined through
 ```
@@ -108,11 +108,19 @@ To save coordinates of the vertices:
 Pajek main window - Options - Read-Write - Save coordinates of vertices
 ```
 
-# Basic network statistics
+## Open already prepared files from the folder 
 
-Let's work with the following network objects:      
-[World trade in miscellaneous manufactures of metal, 1994.](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)        
-[Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)      
+[Students dataset](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:pajek:students)      
+Networks     
+[Borrowing materials](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as11.net)        
+` Sometimes you cannot be present at the lectures. From whom would you like to borrow the teaching material? Choose no more than 3 students`      
+[Inform about news](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as10.net)      
+`Whom would you select to inform you about important news in school, if you were out of school because of illness? Choose no more than 3 students`     
+[Birthday party](http://vlado.fmf.uni-lj.si/pub/networks/doc/ECPR/assign.1/as8.net)     
+`Suppose you have a birthday next week and you organize a party. Whom would you like to invite to the party? Choose no more than 3 students`     
+[Partition](https://github.com/Daria-Maltseva/pajek/blob/master/as.clu)          
+
+# Basic network statistics
 
 ## Basic Network Concepts: Global Properties 
 ### Basic network description 
@@ -127,24 +135,6 @@ Network - Info - General
 ```
 Info - Child Windows - Report Windows - Show 
 ```
-**Network information**
-```
-==============================================================================
-1. Strike.net (24)
-==============================================================================
-Number of vertices (n): 24
-----------------------------------------------------------
-                                       Arcs          Edges
-----------------------------------------------------------
-Total number of lines                     0             38
-----------------------------------------------------------
-Number of loops                           0              0
-Number of multiple lines                  0              0
-----------------------------------------------------------
-Density1 [loops allowed]    = 0.13194444
-Density2 [no loops allowed] = 0.13768116
-Average Degree = 3.16666667
-```
 What we get:      
 * network size (number of vertices)    
 * number of arcs, edges, loops, multiple lines    
@@ -155,22 +145,6 @@ What we get:
 ```
 Network - Create Vector - Distribution of Distances* [an asterisk means that the execution requires processing power and is best used for small networks]
 ```
-For `strike.paj`: 
-```
-Distribution of Distances
-==============================================================================
- Number of unreachable pairs: 0
- Average distance among reachable pairs: 2.99275
- The most distant vertices: Frank (1) and Russ (20). Distance is 6.
-```
-For `trade.paj`: 
-```
-  Distribution of Distances
-==============================================================================
- Number of unreachable pairs: 2574
- Average distance among reachable pairs: 2.93833
- The most distant vertices: Turkey (76) and Czech Rep. (17). Distance is 12.
-```
 What we get:
 * geodesic, or distance (shortest path between 2 vertices) between the vertcies in the network 
 > Distribution of Distances - open as vector and see the distances in the network - in strike.net we have them from 1 to 6     
@@ -180,22 +154,6 @@ What we get:
 **Strenght of ties**       
 ```
 Network - Info - Line values [select the number of clusters on which we distribute the weights of connections]
-```
-For `trade.paj`: 
-```
-2. Imports_manufactures (80)
-==============================================================================
-Lowest value of line:             144.00000000
-Highest value of line:        3059235.00000000
-
-         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
----------------------------------------------------------------------------------------------------
- (                       ...              144.0000]            1      0.1000            1    0.1000
- (              144.0000 ...          1019841.0000]          991     99.1000          992   99.2000
- (          1019841.0000 ...          2039538.0000]            6      0.6000          998   99.8000
- (          2039538.0000 ...          3059235.0000]            2      0.2000         1000  100.0000
----------------------------------------------------------------------------------------------------
-  Total                                                     1000    100.0000
 ```
 
 ### Degree distribution 
@@ -209,7 +167,7 @@ At first, we need to get **degree centrality**:
 ```
 Network> Create Partition> Degree> All
 [or]
-Network> Create New Network>Transform> Edges→Arcs [if the network contain edges, you count the edges as incoming and outgoing arcs] 
+Network> Create New Network>Transform> Edges → Arcs [if the network contain edges, you count the edges as incoming and outgoing arcs] 
 Network> Create New Network>Transform> Remove> Multiple Lines
 Network>Create New Network>Transform> Remove> Loops 
 Network> Create Partition> Degree> All
@@ -225,19 +183,10 @@ Create Vector> Centrality> Degree
 Transfoms reciprocal links from directed to undirected
 ```
 Network - Create New Network - Transform - Arcs-> Edges - Bidirected Only     
-```
-For the `strike` network, this item can't be implemented, because the network is undirected (has only edges). With it, you can do the reverse procedure:
-```
 Network - Create New Network - Transform - Edges->Arcs    
 ```
-# Seminar 3. Important nodes and subnetworks
-
-Let's work with the following network objects:      
-[World trade in miscellaneous manufactures of metal, 1994.](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)        
-[Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)   
-
-### Important nodes in the network       
-**Centrality**     
+# Important nodes
+## Centrality       
 Different measures of centrality:        
 ```
 Network - Create vector - Centrality - Degree - Input \ Output \ All 
@@ -247,7 +196,6 @@ Network - Create vector - Centrality - Betweenness
 ...
 ```
 ### Line cut 
-
 Make a line cut for network, and remobve the isolated nodes (node cut)     
 ```
 [Look at the line values]
@@ -259,4 +207,3 @@ Network - Create Partition - Centrality - Degree - All [look at partition, see c
 Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, i.e. don't include cluster 0] 
 We get the network without isolates. 
 ```
-For the network `strike` this option is not possible to implement, as the network is not weighted (strength of ties  = 1, as can be seen from the file). 
