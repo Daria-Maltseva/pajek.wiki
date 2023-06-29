@@ -107,3 +107,126 @@ To save coordinates of the vertices:
 ```
 Pajek main window - Options - Read-Write - Save coordinates of vertices
 ```
+
+# Basic network statistics
+
+Let's work with the following network objects:      
+[World trade in miscellaneous manufactures of metal, 1994.](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)        
+[Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)      
+
+## Basic Network Concepts: Global Properties 
+### Basic network description 
+| Size | Dencity | Average Degree | Distancies | Strength of ties |
+
+**Size | Density | Average Degree**
+```
+Network - Info - General 
+```
+(or use the I button next to the window `Networks`)  
+(!) if you have lost the `Report` window, open it via (yes, sometimes you have to open it this way):
+```
+Info - Child Windows - Report Windows - Show 
+```
+**Network information**
+```
+==============================================================================
+1. Strike.net (24)
+==============================================================================
+Number of vertices (n): 24
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                     0             38
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+Density1 [loops allowed]    = 0.13194444
+Density2 [no loops allowed] = 0.13768116
+Average Degree = 3.16666667
+```
+What we get:      
+* network size (number of vertices)    
+* number of arcs, edges, loops, multiple lines    
+* network dencity (with and without loops)   
+* average degree
+
+**Distances**     
+```
+Network - Create Vector - Distribution of Distances* [an asterisk means that the execution requires processing power and is best used for small networks]
+```
+For `strike.paj`: 
+```
+Distribution of Distances
+==============================================================================
+ Number of unreachable pairs: 0
+ Average distance among reachable pairs: 2.99275
+ The most distant vertices: Frank (1) and Russ (20). Distance is 6.
+```
+For `trade.paj`: 
+```
+  Distribution of Distances
+==============================================================================
+ Number of unreachable pairs: 2574
+ Average distance among reachable pairs: 2.93833
+ The most distant vertices: Turkey (76) and Czech Rep. (17). Distance is 12.
+```
+What we get:
+* geodesic, or distance (shortest path between 2 vertices) between the vertcies in the network 
+> Distribution of Distances - open as vector and see the distances in the network - in strike.net we have them from 1 to 6     
+* average distance,     
+* graph diameter (marked as "The most distant vertices are ... Distance is")   
+
+**Strenght of ties**       
+```
+Network - Info - Line values [select the number of clusters on which we distribute the weights of connections]
+```
+For `trade.paj`: 
+```
+2. Imports_manufactures (80)
+==============================================================================
+Lowest value of line:             144.00000000
+Highest value of line:        3059235.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...              144.0000]            1      0.1000            1    0.1000
+ (              144.0000 ...          1019841.0000]          991     99.1000          992   99.2000
+ (          1019841.0000 ...          2039538.0000]            6      0.6000          998   99.8000
+ (          2039538.0000 ...          3059235.0000]            2      0.2000         1000  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                     1000    100.0000
+```
+
+### Degree distribution 
+```
+Network - Create partition - Centrality - Degree - All | Indegree | Outdegree
+```
+You can also make a vector in the similar way and draw its distribution in R. 
+
+### Network Centralization  
+At first, we need to get **degree centrality**: 
+```
+Network> Create Partition> Degree> All
+[or]
+Network> Create New Network>Transform> Edges→Arcs [if the network contain edges, you count the edges as incoming and outgoing arcs] 
+Network> Create New Network>Transform> Remove> Multiple Lines
+Network>Create New Network>Transform> Remove> Loops 
+Network> Create Partition> Degree> All
+```
+To get **degree centralization**, we need to calculate the variation of degree scores. For such calculations, **vectors** should be used. Degree centralization of a network is not reported together with the degree partition. We must use the following submenu to obtain degree centralization in the Report screen. This command also stores degree centrality scores of vertices as a vector.    
+```
+Create Vector> Centrality> Degree 
+[Network - All Degree Centralization]
+```
+
+### Network ties transformation 
+
+Transfoms reciprocal links from directed to undirected
+```
+Network - Create New Network - Transform - Arcs-> Edges - Bidirected Only     
+```
+For the `strike` network, this item can't be implemented, because the network is undirected (has only edges). With it, you can do the reverse procedure:
+```
+Network - Create New Network - Transform - Edges->Arcs    
+```
