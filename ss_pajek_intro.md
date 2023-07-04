@@ -1,6 +1,8 @@
-# Data input and basic visualization
+# Basic operations in Pajek 
 
-## Drawing network from the picture 
+## Creation of networks 
+
+### Create your network by hands 
 
 For the network below, create a `net` format file, open it in Pajek and draw.     
 Use the `vec` and `clu` format files to display the node size and partition color.     
@@ -56,7 +58,7 @@ Partition:
 ```
 [File clu](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/sem1.clu)    
 
-**Vizualization**     
+### Basic network vizualization          
 Look what changes when you draw different components and their combinations:
 ```
 Draw -- Network
@@ -91,14 +93,13 @@ File - Network / Vector / Partition - Read / Save
 File - Pajek project file - Load / Save
 File - ini file - Load / Save
 ```
-## Other network file formats
-
-### Without coordinates:       
+### Coordinates 
+**Without coordinates:**             
 [example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1.net)       
 [example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2.net)     
 [example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3.mat)   
 
-### With coordinates:     
+**With coordinates:**       
 [example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1c.net)    
 [example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2c.net)     
 [example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3c.mat)   
@@ -108,7 +109,7 @@ To save coordinates of the vertices:
 Pajek main window - Options - Read-Write - Save coordinates of vertices
 ```
 
-## Open already prepared files from the folder 
+## Using prepared network files 
 
 [Students dataset](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:pajek:students)      
 Networks     
@@ -120,7 +121,7 @@ Networks
 `Suppose you have a birthday next week and you organize a party. Whom would you like to invite to the party? Choose no more than 3 students`     
 [Partition](https://github.com/Daria-Maltseva/pajek/blob/master/as.clu)          
 
-# Basic network statistics
+## Basic network statistics
 
 ## Basic Network Concepts: Global Properties 
 ### Basic network description 
@@ -182,10 +183,10 @@ Create Vector> Centrality> Degree
 Transfoms reciprocal links from directed to undirected
 ```
 Network - Create New Network - Transform - Arcs-> Edges - Bidirected Only     
-Network - Create New Network - Transform - Edges->Arcs    
+Network - Create New Network - Transform - Edges-> Arcs    
 ```
-# Important nodes
-## Centrality       
+## Important nodes
+### Centrality       
 Different measures of centrality:        
 ```
 Network - Create vector - Centrality - Degree - Input \ Output \ All 
@@ -206,3 +207,27 @@ Network - Create Partition - Centrality - Degree - All [look at partition, see c
 Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, i.e. don't include cluster 0] 
 We get the network without isolates. 
 ```
+
+### Assortativity and Homophily      
+
+**Degree assortativity** is a phenomenon in social networks when nodes with a high degree of links are associated with nodes with a high degree of links, while nodes with a low degree are associated with nodes with a low degree of links (similar to homophyly - "Birds of a feather flock together", but for numerical (not categorical, as in homophilia) variables). You can compare matching values for "sender" and "recipient".
+> The suboptions Input–Input, Input–Output, Output–Input, Output–Output are relevant only for directed networks. Input–Output, for example, calculates the correlation between the indegree of the sending vertex and the outdegree of the receiving vertex. 
+```
+Network - Info - Degree Assortativity - Input/Output-Input/Output [for directed networks; for undirected, any option is suitable]
+```
+It returns the **assortative coefficient** - the Pearson correlation between the numerical values of the nodes (their degrees). Maximum value = 1, minimum = -1 (**disassortativity**).
+
+### Network transitivity 
+
+**Triadic census **        
+Let's recall what types of triads exist (Triadic Census):           
+![image](https://user-images.githubusercontent.com/40298662/203658453-54c62628-ecba-4fef-b2d0-a321b54ca8a7.png)         
+Count the number of dyads and triads in the network, determine their reciprocity, find transitive triads:       
+```
+Network - Info - Triadic Census - [Report with models?] - Yes / No 
+```
+> The column headed “Number of Triads” shows the triad counts in the example network, and the column “Expected” lists the numbers of triads that are expected by chance in a network of this size containing this number of arcs. If the actual frequencies are close to the expected frequencies, the network conforms to none of the balance theoretic models, and we may conclude that its structure is random from the point of view of balance theory.
+
+# Advanced analysis 
+
+## Other types of networks 
