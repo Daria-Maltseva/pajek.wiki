@@ -317,25 +317,8 @@ In order to get a single-modal network, you need to multiply the network by itse
 ```
 Network - 2-mode Network - Transpose 2-mode
 ```
-Information on the transposed network is mirror information on the original network:     
-```
-Info on 2-Mode Network 2. Transpose of N1 [2-Mode] (32)
-==============================================================================
-2-Mode Network.
-Number of vertices (n): 32
-----------------------------------------------------------
-                                       Arcs          Edges
-----------------------------------------------------------
-Total number of lines                     0             93
-----------------------------------------------------------
-Number of loops                           0              0
-Number of multiple lines                  0              0
-----------------------------------------------------------
-2-Mode Network: Rows=14, Cols=18 [здесь видим изменившееся количество узлов в обоих наборах] 
-Density [2-Mode] = 0.36904762
-Average Degree = 5.81250000
-```
-
+Information on the transposed network is mirror information on the original network.     
+         
 Original network - Women x Events (W x E), transposed - Events x Women (E x W). Accordingly, to get a 1-mode network of connected events EE, we multiply EW x WE, and to get a 1-mode network of connected women WW = WE x EW.   
 
 **Events network EE**: 
