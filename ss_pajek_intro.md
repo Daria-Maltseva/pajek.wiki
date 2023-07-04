@@ -229,5 +229,164 @@ Network - Info - Triadic Census - [Report with models?] - Yes / No
 > The column headed “Number of Triads” shows the triad counts in the example network, and the column “Expected” lists the numbers of triads that are expected by chance in a network of this size containing this number of arcs. If the actual frequencies are close to the expected frequencies, the network conforms to none of the balance theoretic models, and we may conclude that its structure is random from the point of view of balance theory.
 
 # Advanced analysis 
+Network analysis of other types of networks 
 
-## Other types of networks 
+## Two-mode networks
+Let us look how to work with two-mode networks in Pajek - create, analyze, and multiply, making standard one-mode networks based out of them. 
+[Data](http://mrvar.fdv.uni-lj.si/sola/info4/uvod/net/data.zip)     
+Download the file (you can further need the examples of other networks) and find network `DAVIS.net`. 
+
+### Two-mode networks: data input format 
+Notice how we capture the information that the network is a two-mode network:
+```
+*Vertices 32 18 [the first number is the total number of nodes, the second is the number of nodes in the first dataset] 
+1 "EVELYN" [from here to 18 women are represented] 
+2 "LAURA"
+3 "THERESA"
+4 "BRENDA"
+5 "CHARLOTTE"
+6 "FRANCES"
+7 "ELEANOR"
+8 "PEARL"
+9 "RUTH"
+10 "VERNE"
+11 "MYRNA"
+12 "KATHERINE"
+13 "SYLVIA"
+14 "NORA"
+15 "HELEN"
+16 "DOROTHY"
+17 "OLIVIA"
+18 "FLORA"
+19 "E1" [from here, the events are listed] 
+20 "E2"
+21 "E3"
+22 "E4"
+23 "E5"
+24 "E6"
+25 "E7"
+26 "E8"
+27 "E9"
+28 "E10"
+29 "E11"
+30 "E12"
+31 "E13"
+32 "E14"
+```
+Basic information about the network: we get it in the standard way through `Info` (it is said that the network is a two-mode, and rows (rows) and columns (cols) are shown - the network is represented as a matrix):
+
+### Two-mode network analysis
+Usually, the approach to the analysis of two-mode networks is that we build one-mode networks based on them and analyze them using standard methods. However, there are also algorithms specially designed for the analysis of 2-mode networks. Let's consider some of them. 
+
+**Eigen-vector approach**    
+A variant of the analysis of 2-mode networks based on the idea of hubs and authorities proposed by Kleinberg for studying sites on the Internet:
+```
+According to this approach, there are two main types of web pages useful for finding information. Authoritative sources of information on a topic are called **authorities** (for example, if we want to know about leukemia, this is the National Cancer Institute's leukemia page). On the other hand, there are many pages on the Internet that are hand-crafted lists of links to authoritative web pages on a particular topic. These pages are not themselves authoritative sources of information on a particular topic, but are collections that someone interested in this topic created and can be defined as **hubs**. The proposed approach is to use **hub pages** to discover **authoritative pages**.
+A good hub points to many good authorities, a good authority is the one that is pointed by many hubs. Thus, the definition of hubs and authorities is carried out iteratively.
+```
+For a two-mode network, the value of the vector (x, y) is determined by the links of `y` to all `x`, and of `x` to all `y`. For calculation we use:
+```
+Network/2-Mode Network/Important Vertices
+```
+We specify 5 and 5 for our network, and get:
+```
+1. Important vertices of N1 (32, R=5, C=5)
+==============================================================================
+Dimension: 32
+The lowest value:  0
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        22   68.7500        22   68.7500 CHARLOTTE
+         1         5   15.6250        27   84.3750 EVELYN
+         2         5   15.6250        32  100.0000 E5
+ ----------------------------------------------------------------
+       Sum        32  100.0000
+```
+Then we can calculate `Indegree` for the nodes and visualize through `Draw - Network + First Partition + First Vector` - we see that the nodes that fell into separate groups really differ in the strength of the connection.
+
+<img width="957" alt="2022-12-01" src="https://user-images.githubusercontent.com/40298662/204919400-0ea49f2b-bfca-4e45-8bec-4a4ee827af44.png">      
+
+
+### 2-mode to 1-mode trough network multiplication
+
+In order to get a single-modal network, you need to multiply the network by itself. To do this, the original network needs to be transposed:
+```
+Network - 2-mode Network - Transpose 2-mode
+```
+Information on the transposed network is mirror information on the original network:     
+```
+Info on 2-Mode Network 2. Transpose of N1 [2-Mode] (32)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 32
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                     0             93
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+2-Mode Network: Rows=14, Cols=18 [здесь видим изменившееся количество узлов в обоих наборах] 
+Density [2-Mode] = 0.36904762
+Average Degree = 5.81250000
+```
+
+Original network - Women x Events (W x E), transposed - Events x Women (E x W). Accordingly, to get a 1-mode network of connected events EE, we multiply EW x WE, and to get a 1-mode network of connected women WW = WE x EW.   
+
+**Events network EE**: 
+```
+ChooseTranspose of N1 [2-Mode] as 1st
+Choose DAVIS.net as 2nd 
+Networks - Multiply Networks - [Result is a 1-mode network? - Yes] 
+```
+Resulting network:
+```
+Multiplying N2 * N1 [1-Mode] (14)
+==============================================================================
+Number of vertices (n): 14
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1             14              0
+Number of lines with value#1            132              0
+----------------------------------------------------------
+Total number of lines                   146              0
+----------------------------------------------------------
+Number of loops                          14              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+Density [loops allowed] = 0.74489796
+Average Degree = 20.85714286
+```
+
+**Women network WW**: 
+```
+Choose DAVIS.net as 1st
+Choose Transpose of N1 [2-Mode] as 2nd
+Networks - Multiply Networks - [Result is a 1-mode network? - Yes] 
+```
+Resulting network:
+```
+==============================================================================
+4. Multiplying N1 * N2 [1-Mode] (18)
+==============================================================================
+Number of vertices (n): 18
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1             84              0
+Number of lines with value#1            212              0
+----------------------------------------------------------
+Total number of lines                   296              0
+----------------------------------------------------------
+Number of loops                          18              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+Density [loops allowed] = 0.91358025
+Average Degree = 32.88888889
+```
