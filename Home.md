@@ -18,4 +18,5 @@ Here I share some features of network analysis with Pajek - program for the anal
 
 ## Summer schools
 [Summer school bibliometrics 2019](https://github.com/bavla/biblio/wiki/SS19)    
-[[Summer school CSR 2022|sscsr22]]
+[[Summer school CSR 2022|sscsr22]]       
+[[Summer school ANR-Lab 2022|14ss2023]]          
