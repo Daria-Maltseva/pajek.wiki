@@ -15,6 +15,7 @@ Here I share some features of network analysis with Pajek - program for the anal
 [[Seminars Bachelors HSE 2023|sna2023]]  
 [[Workshop MASNA - June, 29, 2023|workshop_masna2023]]                  
 [[Semiars video|video]]     
+[[Texts and networks - HSE Fall 2023|hse_sna_2023]]  
 
 ## Summer schools
 [Summer school bibliometrics 2019](https://github.com/bavla/biblio/wiki/SS19)    
