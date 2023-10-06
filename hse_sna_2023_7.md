@@ -1,6 +1,16 @@
-## Line cut 
+# Подгруппы в сети 
+## Компоненты 
+```
+Network - Create partition - Components - Weak / Strong [min 2]
+```
+Смотрим на получившиеся группы в partitions. **Основной компонент** - самый большой компонент в сети. Экстрагируем: 
+```
+Operations - Network + Partitions - Extract - Subnetwork induced by the union of selected clusters [select cluster]
+```
 
-Make a line cut for network, and remobve the isolated nodes (node cut)     
+## Тесно связанные подгруппы в сетях
+### Обрезка по узлам и связям 
+Обрежьте сеть (line cut) и удалите изолированные узлы (node cut):  
 ```
 [Look at the line values]
 Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
@@ -11,11 +21,9 @@ Network - Create Partition - Centrality - Degree - All [look at partition, see c
 Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, i.e. don't include cluster 0] 
 We get the network without isolates. 
 ```
-For the network `strike` this option is not possible to implement, as the network is not weighted (strength of ties  = 1, as can be seen from the file). 
+Для сети `strike` невозможно сделать, т.к. сеть не взвешенная (сила связей  = 1). 
 
-## Подгруппы в сети      
-
-**Выделение групп по атрибутам**        
+### Выделение групп по атрибутам узлов         
 Посмотрим на сеть `strike.paj` и выделим группу испаноговорящих работников (Strike_groups.clu: classification of the (24) employees according to age and ethnic group: 1 - Spanish-speaking employees, 2 - young (30 or younger) English-speaking employees, 3 - old (over 30) English- speaking employees). 
 ```
 Partition - Info
@@ -40,14 +48,9 @@ Operations - Network + Partition - Extract - SubNetwork Induced by Union of Sele
 ```
 ![Spanish2](https://user-images.githubusercontent.com/40298662/203666545-4461eef2-89d7-4346-bf02-a33159fecccf.jpg)
 
-**Выделение групп по сетевым характеристикам**     
-* **Компоненты**         
-```
-Network - Create Partition - Components [Weak/ Strong] 
-```
-Вспомните - в чем разница между слабыми и сильными компонентами? 
+### Выделение подгрупп по разным основаниям    
 
-* **k-Core**    
+* по степени узла -- **k-Core**    
 k-Ядро - подграф, в котором каждый узел примыкает по крайней мере к минимальному числу k других узлов в подгруппе (in-, out-, all). 
 Если из графа рекурсивно удалить все узлы и связи, инцидентные им, степени меньше чем k, оставшийся граф является k-ядром.      
 ```
@@ -69,7 +72,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        24  100.000
 ```
-* **Подход островов / Islands Approach**
+* по внутренним и внешним связям -- **Подход островов / Islands Approach**
 ```
 Network - Create Partition - Islands - Generate Networks with Islands [нужно нажать эту опцию]
 Network - Create Partition - Islands - Line Weights [указать минимальный и максимальный размеры подгрупп; рекомендуется минимальный делать >=2]
@@ -97,10 +100,12 @@ Operations - Network + Partition - Extract - SubNetwork Induced by Union of Sele
 ```
 ![Islands](https://user-images.githubusercontent.com/40298662/203669540-b87f3a16-ede7-483e-acc7-0d4b4cd4d4b9.jpg)
 
-* **Клики и полные подграфы в сети**       
+* по взаимности связей -- **Клики и полные подграфы в сети**       
 Максимально связанная подгруппа в сети, состоящая их 3+ узлов. Клики размера 3 могут быть найдены с помощью процедуры поиска Triadic Census. 
 
-* **Выделение сообществ / Community detection**       
+### Выделение сообществ / Community detection       
 ```
 Network - Create Partition - Communities [Louvain Method / VOS Clustering] 
 ```
+### Кластеризация сетевых данных     
+[ссылка](https://github.com/Daria-Maltseva/pajek/wiki/sem5)    
