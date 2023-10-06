@@ -1,4 +1,20 @@
+## Line cut 
+
+Make a line cut for network, and remobve the isolated nodes (node cut)     
+```
+[Look at the line values]
+Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
+[Choose the threshold]
+Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold]
+[To remove isolates]
+Network - Create Partition - Centrality - Degree - All [look at partition, see cluster 0] 
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, i.e. don't include cluster 0] 
+We get the network without isolates. 
+```
+For the network `strike` this option is not possible to implement, as the network is not weighted (strength of ties  = 1, as can be seen from the file). 
+
 ## Подгруппы в сети      
+
 **Выделение групп по атрибутам**        
 Посмотрим на сеть `strike.paj` и выделим группу испаноговорящих работников (Strike_groups.clu: classification of the (24) employees according to age and ethnic group: 1 - Spanish-speaking employees, 2 - young (30 or younger) English-speaking employees, 3 - old (over 30) English- speaking employees). 
 ```
