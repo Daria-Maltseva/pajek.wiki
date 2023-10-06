@@ -48,9 +48,9 @@ Operations - Network + Partition - Extract - SubNetwork Induced by Union of Sele
 ```
 ![Spanish2](https://user-images.githubusercontent.com/40298662/203666545-4461eef2-89d7-4346-bf02-a33159fecccf.jpg)
 
-### Выделение подгрупп по разным основаниям    
+## Выделение подгрупп по разным основаниям    
 
-* по степени узла -- **k-Core**    
+### по степени узла -- **k-Core**    
 k-Ядро - подграф, в котором каждый узел примыкает по крайней мере к минимальному числу k других узлов в подгруппе (in-, out-, all). 
 Если из графа рекурсивно удалить все узлы и связи, инцидентные им, степени меньше чем k, оставшийся граф является k-ядром.      
 ```
@@ -72,7 +72,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        24  100.000
 ```
-* по внутренним и внешним связям -- **Подход островов / Islands Approach**
+### по внутренним и внешним связям -- **Подход островов / Islands Approach**
 ```
 Network - Create Partition - Islands - Generate Networks with Islands [нужно нажать эту опцию]
 Network - Create Partition - Islands - Line Weights [указать минимальный и максимальный размеры подгрупп; рекомендуется минимальный делать >=2]
@@ -100,12 +100,12 @@ Operations - Network + Partition - Extract - SubNetwork Induced by Union of Sele
 ```
 ![Islands](https://user-images.githubusercontent.com/40298662/203669540-b87f3a16-ede7-483e-acc7-0d4b4cd4d4b9.jpg)
 
-* по взаимности связей -- **Клики и полные подграфы в сети**       
+### по взаимности связей -- **Клики и полные подграфы в сети**       
 Максимально связанная подгруппа в сети, состоящая их 3+ узлов. Клики размера 3 могут быть найдены с помощью процедуры поиска Triadic Census. 
 
-### Выделение сообществ / Community detection       
+## Выделение сообществ / Community detection       
 ```
 Network - Create Partition - Communities [Louvain Method / VOS Clustering] 
 ```
-### Кластеризация сетевых данных     
+## Кластеризация сетевых данных     
 [ссылка](https://github.com/Daria-Maltseva/pajek/wiki/sem5)    
