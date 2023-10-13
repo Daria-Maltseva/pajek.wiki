@@ -8,5 +8,5 @@
 
 Дополнительные материалы:            
 [[Подсказки для визуализаии|Visual]]: как создавать кастомизированные (не = красивые :D) картинки в Pajek          
-[[Воркшоп по Gephi на русском языке]](https://youtu.be/ofPQevNXrms?si=FOGv-WOUUUxJgaRN)          
-[[Воркшоп по Gephi на английском]](https://youtu.be/1E4wPcfM1mQ?si=7XcJ7fSAGawN6FtT)          
+[Воркшоп по Gephi на русском языке](https://youtu.be/ofPQevNXrms?si=FOGv-WOUUUxJgaRN)          
+[Воркшоп по Gephi на английском](https://youtu.be/1E4wPcfM1mQ?si=7XcJ7fSAGawN6FtT)          
