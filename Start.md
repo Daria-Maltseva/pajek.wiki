@@ -16,7 +16,7 @@
 * [[Python 2 and 3|https://www.python.org/]] - transforming data to networks
 * [[MontyLingua|http://alumni.media.mit.edu/~hugo/montylingua/]], [[Pypi|https://pypi.org/project/MontyLingua/]] - lemmatization
 * [[Inkscape|https://inkscape.org/]] - enhancing and converting pictures
-* [[Zip|]], [[7-zip|https://sourceforge.net/projects/sevenzip/]], [[ALZip|https://alzip.en.downloadastro.com/]] - archiving and compressing files
+* [[7-zip|https://sourceforge.net/projects/sevenzip/]], [[ALZip|https://alzip.en.downloadastro.com/]] - archiving and compressing files
 * [[txt2Pajek|http://www.pfeffer.at/txt2pajek/]] - converting text data into networks
 * [[Ghostscript|http://pages.cs.wisc.edu/~ghost/]], [[Artifex|https://www.ghostscript.com/]] and [[Gsview|http://www.ghostgum.com.au/software/gsview.htm]] - browsing and converting Postscript files
 * Excel - maintaining small data sets 
