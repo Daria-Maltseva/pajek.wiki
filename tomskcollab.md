@@ -57,7 +57,7 @@ Macro -- Play
 Networks - Multiply Networks 
 ```
 Получаем сеть **Cn**. Дальше следует анализ этой сети: 
-```
+
 **Индекс коллаборативности / Collaborativeness index** считается как:        
 Total contribution (in sense of fractional approach) –  the diagonal of Cn to a vector (get loops) = 
 self-sufficiency [v] = total [v] (total contribution) / indegree [v] (author`s N of works).      
@@ -94,17 +94,17 @@ Operations/Network+Permutation/Reorder Network - по этому permutation и�
 File/Network/Change Label: Reordered Collaboration 2 [Cn]]
 Operations/Vector+Permutation/Reorder Vector - изменили порядок вектора self-contribution 
 File/Vector/Change Label [Ordered self-contribution]
-...
+```
 Выбираем the author's total vector 
 ```
 Operations/Vector+Permutation/Reorder Vector - то же самое с вектором  author's total N of works 
 File/Vector/Change Label [Ordered total N]
-...
+```
 Выбираем collaborativeness vector
 ```
 Operations/Vector+Permutation/Reorder Vector
 File/Vector/Change Label [Ordered collaborativeness]
-...
+```
 Результатом будет таблица с рассчитанными показателями: 
 - ordered total contribution 
 - ordered total N of works 
