@@ -11,7 +11,6 @@
 
 ### Supplementary programs:    
 * [[TextPad|https://www.textpad.com/]] - editing blocks of text
-* [EmEditor|https://www.emeditor.com/?__c=1]] - editing very large text files
 * [[R|https://www.r-project.org/]] - data analysis
 * [[Python 2 and 3|https://www.python.org/]] - transforming data to networks
 * [[MontyLingua|http://alumni.media.mit.edu/~hugo/montylingua/]], [[Pypi|https://pypi.org/project/MontyLingua/]] - lemmatization
