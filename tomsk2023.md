@@ -12,3 +12,5 @@
 ## Содержание      
 [[Начало работы с Pajek|start]]     
 [[Подсказки для визуализации|Visual]]     
+[[Библиометрический анализ|tonskbib]]     
+[Программа Bib-eLib](https://github.com/Daria-Maltseva/Collaboration)       
