@@ -50,3 +50,4 @@ Get Loops
 Arcs to Edges - Bidirected - SUM
 ```
 
+См. пример [здесь](https://github.com/Daria-Maltseva/pajek/wiki/sem7). 
