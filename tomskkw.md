@@ -52,5 +52,9 @@ Arcs to Edges - Bidirected - SUM
 
 См. пример [здесь](https://github.com/Daria-Maltseva/pajek/wiki/sem7). 
 
-### Выделение ключевых слов для авторов   
-См. например [здесь](https://github.com/bavla/SocNet/wiki/CoauthKeys) 
+### Выделение ключевых слов для групп: 
+[авторов](https://github.com/bavla/SocNet/wiki/CoauthKeys)    
+[журналов](https://github.com/bavla/SocNet/wiki/KeywordsJournals)     
+
+Сначала стандартно через перемножение строим извлекаемые сети **AK** и **JK**. Потом выбираем узел или группу, на которую хотим посмотреть, и выбираем ключевые слова, которые с ними встречаются (последовательность действий - в файле выше). 
+``` 
