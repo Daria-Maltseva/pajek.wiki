@@ -89,3 +89,4 @@ Network - Acyclic network - Create Subnetwork - Main path - Global search - Thro
 ```
 Network - Acyclic - Created Weighted Network + Vector - Probabilistic Flow Info (+100)`
 ```
+См. пример [здесь](https://github.com/Daria-Maltseva/pajek/wiki/sem6). 
