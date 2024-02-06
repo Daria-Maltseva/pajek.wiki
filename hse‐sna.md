@@ -1,4 +1,4 @@
-Welcome to the seminars on the course **"Introduction to Network Analytics"**, implemented by **Daria Maltseva** in Higher School of Economics in the 3rd module of 2023.     
+Welcome to the seminars on the course **"Introduction to Network Analytics"**, implemented by **Daria Maltseva** in Higher School of Economics at the Bachelor's program in Sociology at the Faculty of Social Sciences (February 2024).     
 Below you will find the materials on how to work in **Pajek** - program for the analysis and visualization of very large networks.    
 
 [[Get started|start]]: how to install Pajek on your computer       
