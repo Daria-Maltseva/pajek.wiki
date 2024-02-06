@@ -103,7 +103,8 @@ File - ini file - Load / Save
 [example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2c.net)     
 [example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3c.mat)  
 
-### With different relations 
+### With different relations     
+[example](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.paj)      
 
 To save coordinates of the vertices: 
 ```
