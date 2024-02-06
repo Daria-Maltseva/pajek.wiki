@@ -107,3 +107,7 @@ To save coordinates of the vertices:
 ```
 Pajek main window - Options - Read-Write - Save coordinates of vertices
 ```
+## Home task to train:  
+Create the network similar to the following one: 
+![image](https://github.com/Daria-Maltseva/pajek/assets/40298662/68c0529b-c308-4ce2-ad64-17068e2ecf1b)
+
