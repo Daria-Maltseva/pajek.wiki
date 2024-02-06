@@ -101,12 +101,15 @@ File - ini file - Load / Save
 ### With coordinates:     
 [example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1c.net)    
 [example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2c.net)     
-[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3c.mat)   
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3c.mat)  
+
+### With different relations 
 
 To save coordinates of the vertices: 
 ```
 Pajek main window - Options - Read-Write - Save coordinates of vertices
 ```
+
 ## Home task to train:  
 Create the network similar to the following one:     
 
