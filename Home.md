@@ -9,7 +9,7 @@ Here I share some features of network analysis with Pajek - program for the anal
 
 ## Courses in SNA and Pajek 
 [[Seminar Minor HSE 2022/2023|hseminor]]  
-[[Seminars Bachelors HSE|hse-sna]]     
+[[Seminars Bachelors HSE|hse‐sna]]     
 [[Seminars Bachelors HSE 2023|sna2023]]      
 [[Texts and networks - HSE Fall 2023|hse_sna_2023]]      
 
