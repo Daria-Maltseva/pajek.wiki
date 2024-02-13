@@ -199,3 +199,5 @@ But with some more manipulations, you can get something very similar to the firs
 ![HWfin](https://github.com/Daria-Maltseva/pajek/assets/40298662/5f11fff2-354b-4917-b315-bc3e96e0c58d)
 
 ![image](https://github.com/Daria-Maltseva/pajek/assets/40298662/68c0529b-c308-4ce2-ad64-17068e2ecf1b) 
+
+Learn how to do it in [Seminar 2. Advanced visualization](https://github.com/Daria-Maltseva/pajek/wiki/Visual)     
