@@ -162,6 +162,8 @@ To differentiate the types of nodes, add partition:
 2 
 2 
 ```
+And draw: 
+```
 Draw Network + First Partition 
 ```
 ![HW1_col](https://github.com/Daria-Maltseva/pajek/assets/40298662/560b69d1-b350-475a-8b39-2233850faf02)
