@@ -149,5 +149,6 @@ Draw Network
 Options - Colors - Arcs / Edges - Relation number 
 ```
 It will result with something similar: 
-![HW1](https://github.com/Daria-Maltseva/pajek/assets/40298662/bb737870-96af-4df2-b5f8-c3f97e96d8ee)
+![HW1](https://github.com/Daria-Maltseva/pajek/assets/40298662/c3332402-8e21-4f53-8100-569bfe22e8ab)
+
 
