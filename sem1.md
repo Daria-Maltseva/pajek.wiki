@@ -178,11 +178,11 @@ Save network with coordinates:
  5 "Bob"                                    0.6371    0.7308    0.5000
  6 "Synthia"                                0.3352    0.5485    0.5000
  7 "Lynn"                                   0.6918    0.4023    0.5000
-*Arcs :1 "Mutual Rejection"
+*Arcs :1 "Rejection"
  3  6 1
  6  2 1
  5  2 1
-*Arcs :2 "Mutual Attraction"
+*Arcs :2 "Attraction"
  3  1 1
  6  1 1
  7  1 1
