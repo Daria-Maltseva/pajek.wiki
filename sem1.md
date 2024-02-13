@@ -167,3 +167,31 @@ And draw:
 Draw Network + First Partition 
 ```
 ![HW1_col](https://github.com/Daria-Maltseva/pajek/assets/40298662/560b69d1-b350-475a-8b39-2233850faf02)
+
+Save network with coordinates: 
+```
+*Vertices 7
+ 1 "Joel"                                   0.5087    0.4023    0.5000
+ 2 "Sue"                                    0.6371    0.1447    0.5000
+ 3 "Diane"                                  0.3352    0.2041    0.5000
+ 4 "Mark"                                   0.4723    0.7033    0.5000
+ 5 "Bob"                                    0.6371    0.7308    0.5000
+ 6 "Synthia"                                0.3352    0.5485    0.5000
+ 7 "Lynn"                                   0.6918    0.4023    0.5000
+*Arcs :1 "Mutual Rejection"
+ 3  6 1
+ 6  2 1
+ 5  2 1
+*Arcs :2 "Mutual Attraction"
+ 3  1 1
+ 6  1 1
+ 7  1 1
+ 7  4 1
+ 5  3 1
+*Edges :1 "Mutual Rejection"
+ 2  3 1
+*Edges :2 "Mutual Attraction"
+ 1  2 1
+ 2  4 1
+ 3  4 1
+```
