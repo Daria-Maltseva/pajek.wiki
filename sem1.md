@@ -116,3 +116,38 @@ Create the network similar to the following one:
 
 ![image](https://github.com/Daria-Maltseva/pajek/assets/40298662/68c0529b-c308-4ce2-ad64-17068e2ecf1b)
 
+### How to make it 
+```
+*Vertices 7 
+1 "Joel" 
+2 "Sue"
+3 "Diane"
+4 "Mark"
+5 "Bob"
+6 "Synthia"
+7 "Lynn"
+*Arcs :1 "Rejection"
+3 6 
+6 2
+5 2 
+*Arcs :2 "Attraction"
+3 1
+6 1 
+7 1 
+7 4 
+5 3 
+*Edges :1 "Mutual Rejection"
+3 2 
+*Edges :2 "Mutual Attraction"
+1 2 
+4 2 
+4 3 
+```
+To differentiate the types of arcs and edges: 
+```
+Draw Network 
+Options - Colors - Arcs / Edges - Relation number 
+```
+It will result with something similar: 
+![HW1](https://github.com/Daria-Maltseva/pajek/assets/40298662/bb737870-96af-4df2-b5f8-c3f97e96d8ee)
+
