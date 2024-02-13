@@ -205,3 +205,5 @@ For the `strike` network, this item can't be implemented, because the network is
 ```
 Network - Create New Network - Transform - Edges->Arcs    
 ```
+## HW2 
+Use another dataset [Graph and Digraph Glossary](http://vlado.fmf.uni-lj.si/pub/networks/data/DIC/TG/glossTG.htm) and reproduce everything we have done in class -- describe the network with all possible measures.  
