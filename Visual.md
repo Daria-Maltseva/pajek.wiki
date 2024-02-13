@@ -108,3 +108,32 @@ Add: Options -- Mark Vertices Using -- Cluster Symbols of Second Partition
 Select Symbols: Options -- Symbols for Partition Clusters     
 Size: Options -- Size of Symbols -- Select (window opens: 0.75 = 75% of vertex size; negative value -20 = absolute size in pixels, 20 is a recommended value)     
 ** to make vertices invisible: draw the network without partition, set vertices border = 0, and vertices color = white; there should not be any specification on the colors of the nodes inside the net file.  
+
+### HW 
+For the task from the [Seminar 1. Data input and basic visualization](https://github.com/Daria-Maltseva/pajek/wiki/sem1) to reproduce the proposed  picture you should get the following network description: 
+```
+*Vertices 7
+ 1 "1\nJoel"                                   0.5087    0.4023    0.5000	triangle bw 2 bc Black
+ 2 "2\nSue"                                    0.6371    0.1447    0.5000	ellipse bw 2 bc Black
+ 3 "3\nDiane"                                  0.3352    0.2041    0.5000	
+ 4 "4\nMark"                                   0.4723    0.7033    0.5000	triangle bw 2 bc Black
+ 5 "5\nBob"                                    0.6371    0.7308    0.5000	
+ 6 "6\nCynthia"                                0.3352    0.5485    0.5000	ellipse bw 2 bc Black
+ 7 "7\nLynn"                                   0.6918    0.4023    0.5000
+*Arcs :1 "Rejection"
+ 3  6 1	c Gray75 p Dots
+ 6  2 1 c Gray75 p Dots
+ 5  2 1 c Gray75 p Dots
+*Arcs :2 "Attraction"
+ 3  1 1 c Black p solid
+ 6  1 1 c Black p solid
+ 7  1 1 c Black p solid
+ 7  4 1 c Black p solid
+ 5  3 1 c Black p solid
+*Edges :3 "Mutual Rejection"
+ 2  3 1	c Gray75 p Dots
+*Edges :4 "Mutual Attraction"
+ 1  2 1 c Black p solid 
+ 2  4 1 c Black p solid
+ 3  4 1 c Black p solid
+```
