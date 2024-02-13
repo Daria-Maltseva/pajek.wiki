@@ -196,7 +196,6 @@ Save network with coordinates:
  3  4 1
 ```
 But with some more manipulations, you can get something very similar to the first one: 
-
-![HWfinal](https://github.com/Daria-Maltseva/pajek/assets/40298662/abede06f-299d-4bc0-89b0-66bf5cbb244b)
+![HWfin](https://github.com/Daria-Maltseva/pajek/assets/40298662/5f11fff2-354b-4917-b315-bc3e96e0c58d)
 
 ![image](https://github.com/Daria-Maltseva/pajek/assets/40298662/68c0529b-c308-4ce2-ad64-17068e2ecf1b) 
