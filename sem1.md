@@ -151,4 +151,18 @@ Options - Colors - Arcs / Edges - Relation number
 It will result with something similar: 
 ![HW1](https://github.com/Daria-Maltseva/pajek/assets/40298662/c3332402-8e21-4f53-8100-569bfe22e8ab)
 
+To differentiate the types of nodes, add partition:  
+```
+*Vertices 7 
+1
+2
+2
+1 
+1 
+2 
+2 
+```
+Draw Network + First Partition 
+```
+![HW1_col](https://github.com/Daria-Maltseva/pajek/assets/40298662/560b69d1-b350-475a-8b39-2233850faf02)
 
