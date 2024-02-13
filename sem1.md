@@ -124,7 +124,7 @@ Create the network similar to the following one:
 3 "Diane"
 4 "Mark"
 5 "Bob"
-6 "Synthia"
+6 "Cynthia"
 7 "Lynn"
 *Arcs :1 "Rejection"
 3 6 
@@ -136,9 +136,9 @@ Create the network similar to the following one:
 7 1 
 7 4 
 5 3 
-*Edges :1 "Mutual Rejection"
+*Edges :3 "Mutual Rejection"
 3 2 
-*Edges :2 "Mutual Attraction"
+*Edges :4 "Mutual Attraction"
 1 2 
 4 2 
 4 3 
@@ -176,7 +176,7 @@ Save network with coordinates:
  3 "Diane"                                  0.3352    0.2041    0.5000
  4 "Mark"                                   0.4723    0.7033    0.5000
  5 "Bob"                                    0.6371    0.7308    0.5000
- 6 "Synthia"                                0.3352    0.5485    0.5000
+ 6 "Cynthia"                                0.3352    0.5485    0.5000
  7 "Lynn"                                   0.6918    0.4023    0.5000
 *Arcs :1 "Rejection"
  3  6 1
@@ -188,9 +188,9 @@ Save network with coordinates:
  7  1 1
  7  4 1
  5  3 1
-*Edges :1 "Mutual Rejection"
+*Edges :3 "Mutual Rejection"
  2  3 1
-*Edges :2 "Mutual Attraction"
+*Edges :4 "Mutual Attraction"
  1  2 1
  2  4 1
  3  4 1
