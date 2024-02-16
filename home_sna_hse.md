@@ -1,7 +1,7 @@
 # Homeworks
 
 ##  1. Basic network analysis of one-mode networks 
-From [Pajek datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:index) choose any one-mode network for your further work. 
+From [Pajek datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:index) choose any **one-mode network** for your further work. 
 
 **0. Sign in [here](https://docs.google.com/spreadsheets/d/1lfjEJepv1-wvOALngewNTF_JVgFVPGp4aZwZXGLD2mU/edit?usp=sharing) which network you have chosen**. Be sure it has not already been chosen by someone else. 
 
@@ -27,7 +27,7 @@ Be sure that you wrote explicitly which network you have chosen and included a l
 
 # Homework 2. Advanced analysis of two-mode networks  
 
-From [Pajek datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:index) choose any two-mode network for your further work. 
+From [Pajek datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:index) choose any **two-mode network** for your further work. 
 
 **0. Sign in [here](https://docs.google.com/spreadsheets/d/1lfjEJepv1-wvOALngewNTF_JVgFVPGp4aZwZXGLD2mU/edit?usp=sharing) which network you have chosen**. Be sure it has not already been chosen by someone else. 
 
