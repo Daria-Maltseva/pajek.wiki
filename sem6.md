@@ -1,4 +1,4 @@
-# Blockmodeling in Pajek 
+# Seminar 6. Blockmodeling in Pajek 
 
 For our blockmodeling analyses, we will use the following datasets - please download them in advance and put to the folder where you work:    
 * [World trade in miscellaneous manufactures of metal, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)   
