@@ -1,4 +1,4 @@
-# Seminar 4. Two-mode networks
+# Seminar 5. Two-mode networks
 Let us look how to work with two-mode networks in Pajek - create, analyze, and multiply, making standard one-mode networks based out of them. We will need a new network:       
 [Data](http://mrvar.fdv.uni-lj.si/sola/info4/uvod/net/data.zip)     
 Download the file (you can further need the examples of other networks) and find network `DAVIS.net`. 
