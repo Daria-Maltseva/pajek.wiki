@@ -3,7 +3,7 @@
 ##  1. Basic network analysis of one-mode networks 
 From Pajek [datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:index) choose any one-mode network for your further work. 
 
-**0. Sign in [here](https://disk.yandex.ru/i/OreOWjd6kguDXw) which network you have chosen**. Be sure it has not already been chosen by someone else. 
+**0. Sign in [here](https://docs.google.com/spreadsheets/d/1lfjEJepv1-wvOALngewNTF_JVgFVPGp4aZwZXGLD2mU/edit?usp=sharing) which network you have chosen**. Be sure it has not already been chosen by someone else. 
 
 **I. Conduct an analysis**: 
 1. Compute basic network characteristics (description) of this network (number of nodes, links (arcs, edges), multiple lines, loops, make the needed transformation of this network (remove loops, multiple lines, reverse arcs to edges - if needed). 
@@ -29,7 +29,7 @@ Be sure that you wrote explicitly which network you have chosen and included a l
 
 From Pajek [datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:index) choose any two-mode network for your further work. 
 
-**0. Sign in [here](https://disk.yandex.ru/i/OreOWjd6kguDXw) which network you have chosen**. Be sure it has not already been chosen by someone else. 
+**0. Sign in [here](https://docs.google.com/spreadsheets/d/1lfjEJepv1-wvOALngewNTF_JVgFVPGp4aZwZXGLD2mU/edit?usp=sharing) which network you have chosen**. Be sure it has not already been chosen by someone else. 
 
 1. Compute basic network characteristics (description) of this network (number of nodes in both modes, links (arcs, edges), multiple lines, loops), make the needed transformation of this network (remove loops, multiple lines, reverse arcs to edges - if needed). 
 2. Create a one-mode network out of this two-mode network, justify the choice of this network (one out of two possible), look at its basic network characteristics. 
