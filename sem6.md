@@ -1,3 +1,6 @@
+  * [[Seminar 7. Acyclic networks and Main path|sem6]]
+  * [[Seminar 7. Co-occurrence networks|sem7]]
+
 # Seminar 6. Acyclic networks and Main path
 На этом и следующем семинарах мы познакомимся с анализом библиографических сетей в Pajek.   
 ### Библиографическая сеть 
