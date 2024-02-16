@@ -1,6 +1,6 @@
   * [[Seminar 1. Data input and basic visualization|sem1]]
-  * [[Seminar 2. Basic network statistics|sem2]]
   * [[Seminar 2. Advanced visualization|Visual]]
+  * [[Seminar 2. Basic network statistics|sem2]]
   * [[Seminars 3. Important nodes|sem3]]
   * [[Seminars 4. Important subnetworks|sem4]]
   * [[Seminar 5. Two-mode networks|sem5]]
