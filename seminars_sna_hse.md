@@ -5,5 +5,5 @@
   * [[Seminars 4. Important subnetworks|sem4]]
   * [[Seminar 5. Two-mode networks|sem5]]
   * [[Seminar 6. Blockmodeling|sem6]]
-  * [[Seminar 7. Bibliometric network analysis|sem7a]]
+  * [[Seminar 7. Bibliometric network analysis|sem7]]
  
