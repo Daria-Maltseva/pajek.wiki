@@ -1,4 +1,4 @@
-# Seminar 4. Subnetworks
+# Seminar 4. Important nodes  
 
 Let's work with the following network objects:      
 [World trade in miscellaneous manufactures of metal, 1994.](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)        
