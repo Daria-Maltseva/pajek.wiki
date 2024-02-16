@@ -28,3 +28,4 @@ Substantively, the data include families who were locked in a struggle for polit
 * Kent D. (1978). The rise of the Medici: Faction in Florence, 1426-1434. Oxford: Oxford University Press.
 
 ### Network 
+[Padgett's Florentine Families](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Padgett.paj)      
