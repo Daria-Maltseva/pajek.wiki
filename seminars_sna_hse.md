@@ -1,7 +1,7 @@
   * [[Seminar 1. Data input and basic visualization|sem1]]
   * [[Seminar 2. Basic network statistics|sem2]]
   * [[Seminar 2. Advanced visualization|Visual]]
-  * [[Seminar 3-4. Important nodes and subnetworks|sem3]]
+  * [[Seminars 3-4. Important nodes and subnetworks|sem3]]
   * [[Seminar 5. Two-mode networks|sem4]]
   * [[Seminar 6. Blockmodeling|sem5]]
   * [[Seminar 7. Acyclic networks and Main path|sem6]]
