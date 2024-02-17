@@ -7,4 +7,4 @@ Below you will find the materials on how to work in **Pajek** - program for the 
 [[Seminars materials|seminars_sna_hse]]: materials for and from our seminars         
 [All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki): find more information about Pajek in my wiki   
 [[Homework|home_sna_hse]]: homeworks      
-[[Final project|fp]]: description of you final project     
+[[Final project|fp2024]]: description of you final project     
