@@ -2,8 +2,7 @@ Welcome to the seminars on the course **"Introduction to Network Analytics"**, i
    
 Below you will find the materials on how to work in **Pajek** - program for the analysis and visualization of very large networks.    
 
-[[Get started|start]]: how to install Pajek on your computer       
-[[Hints for visualization|Visual]]: how to create castomized pictures in Pajek       
+[[Get started|start]]: how to install Pajek on your computer        
 [[Seminars materials|seminars_sna_hse]]: materials for and from our seminars         
 [All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki): find more information about Pajek in my wiki   
 [[Homeworks|home_sna_hse]]: homeworks      
