@@ -25,7 +25,7 @@ Be sure that you wrote explicitly which network you have chosen and included a l
 * The total grade is equal to 10. 
 * Every day you miss a deadline you get a -1 point until you accumulate 10. 
 
-# Homework 2. Advanced analysis of two-mode networks  
+## Homework 2. Advanced analysis of two-mode networks  
 
 From [Pajek datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:index) choose any **two-mode network** for your further work. 
 
