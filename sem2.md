@@ -303,7 +303,7 @@ Network All Degree Centralization = 7.57142857
 
 |Degree Assortativity |
 ```
-nput-Input Degree Assortativity = 0.11368
+Input-Input Degree Assortativity = 0.11368
 Input-Output Degree Assortativity of 1. GlossTG (72)
 Input-Output Degree Assortativity = -0.13566
 Output-Input Degree Assortativity = 0.18711
