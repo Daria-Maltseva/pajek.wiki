@@ -97,7 +97,7 @@ Network - Create Partition - Communities [Louvain Method / VOS Clustering]
 
 ### Line cut 
 
-Make a line cut for network, and remobve the isolated nodes (node cut)     
+Make a line cut for network, and remove the isolated nodes (node cut)     
 ```
 [Look at the line values]
 Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
@@ -109,3 +109,197 @@ Operations - Network + Partition - Extract - SubNetwork Induced by Union of Sele
 We get the network without isolates. 
 ```
 For the network `strike` this option is not possible to implement, as the network is not weighted (strength of ties  = 1, as can be seen from the file). 
+
+## HW 4
+
+Let's do all the procedures above with another network [GlossTG](https://vlado.fmf.uni-lj.si/pub/networks/data/DIC/TG/glossTG.paj). 
+
+Information on network: 
+```
+1. GlossTG (72)
+==============================================================================
+Number of vertices (n): 72
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                   114              4
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.02353395
+Density2 [no loops allowed] = 0.02386541
+Average Degree = 3.27777778
+```
+It is directed network of 72 nodes with 114 arcs, and 4 edges. Alli line values are equal to 1. 
+
+### Components
+```
+1. Weak Components of N1 [>=2] (72, comp.=4)
+==============================================================================
+Dimension: 72
+The lowest value:  0
+The highest value: 4
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0         5    6.9444         5    6.9444 Ancestor
+         1        60   83.3333        65   90.2778 Acyclic Graph
+         2         2    2.7778        67   93.0556 Binary Code
+         3         3    4.1667        70   97.2222 Matching
+         4         2    2.7778        72  100.0000 Parent
+ ----------------------------------------------------------------
+       Sum        72  100.0000
+```
+Extract them through "Operations -- Network + Partition -- Extract subnetwork -- Induced by the union of selected clusters"
+<img width="929" alt="image" src="https://github.com/Daria-Maltseva/pajek/assets/40298662/d229b454-833a-4461-adb5-3a2f76841c22">
+
+All small isolated subgroups are forming separate components. For further analysis, we might want to take only the largest (weak) component of the size 60 nodes. 
+If we ask for the strong component, we would have the following: 
+```
+3. Strong Components of N1 [>=2] (72, comp.=4)
+==============================================================================
+Dimension: 72
+The lowest value:  0
+The highest value: 4
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        64   88.8889        64   88.8889 Acyclic Graph
+         1         2    2.7778        66   91.6667 Arc
+         2         2    2.7778        68   94.4444 Connected Component
+         3         2    2.7778        70   97.2222 Leaf
+         4         2    2.7778        72  100.0000 Node
+ ----------------------------------------------------------------
+       Sum        72  100.0000
+```
+### k-core
+```
+6. Output core partition of N1 (72, core=1)
+==============================================================================
+Dimension: 72
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        22   30.5556        22   30.5556 Acyclic Graph
+         1        50   69.4444        72  100.0000 Adjacency Matrix
+ ----------------------------------------------------------------
+       Sum        72  100.0000
+```
+Core of 1: 
+<img width="925" alt="image" src="https://github.com/Daria-Maltseva/pajek/assets/40298662/03d2f1e1-0bae-4eb3-ab45-c5fca1879a07">
+
+```
+5. Input core partition of N1 (72, core=1)
+==============================================================================
+Dimension: 72
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        60   83.3333        60   83.3333 Acyclic Graph
+         1        12   16.6667        72  100.0000 Arc
+ ----------------------------------------------------------------
+       Sum        72  100.0000
+```
+Also core of 1. 
+
+It looks like it is better with All option: 
+```
+9. All core partition of N1 (72, core=3)
+==============================================================================
+Dimension: 72
+The lowest value:  0
+The highest value: 3
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0         5    6.9444         5    6.9444 Ancestor
+         1        18   25.0000        23   31.9444 Adjacency Structure
+         2        21   29.1667        44   61.1111 Acyclic Graph
+         3        28   38.8889        72  100.0000 Adjacent
+ ----------------------------------------------------------------
+       Sum        72  100.0000
+```
+If we select the core of 3, we will have the following: 
+<img width="937" alt="image" src="https://github.com/Daria-Maltseva/pajek/assets/40298662/552cd81a-a003-4153-9733-16934537780e">
+
+### Islands 
+```
+13. Islands [Line Weights] in N1 [2,20] (72, Islands=3)
+==============================================================================
+Dimension: 72
+The lowest value:  0
+The highest value: 3
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        65   90.2778        65   90.2778 Acyclic Graph
+         1         2    2.7778        67   93.0556 Parent
+         2         3    4.1667        70   97.2222 Matching
+         3         2    2.7778        72  100.0000 Binary Code
+ ----------------------------------------------------------------
+       Sum        72  100.0000
+```
+### Cliques and clustering coefficient 
+```
+Triadic Census 1. GlossTG (72)
+==============================================================================
+ Working...
+----------------------------------------------------------------------------------------------------------
+   Type    Number of triads (ni)            Expected (ei)             (ni-ei)/ei     Model
+----------------------------------------------------------------------------------------------------------
+   3 - 102                   239                   92.52                    1.58     Balance
+  16 - 300                     0                    0.00                   -1.00     Balance
+----------------------------------------------------------------------------------------------------------
+   1 - 003                 51977                51593.60                    0.01     Clusterability
+----------------------------------------------------------------------------------------------------------
+   4 - 021D                   47                   92.52                   -0.49     Ranked Clusters
+   5 - 021U                  349                   92.52                    2.77     Ranked Clusters
+   9 - 030T                   35                    4.52                    6.74     Ranked Clusters
+  12 - 120D                    2                    0.06                   35.16     Ranked Clusters
+  13 - 120U                    2                    0.06                   35.16     Ranked Clusters
+----------------------------------------------------------------------------------------------------------
+   2 - 012                  6866                 7568.44                   -0.09     Transitivity
+----------------------------------------------------------------------------------------------------------
+  14 - 120C                    0                    0.11                   -1.00     Hierarchical Clusters
+  15 - 210                     0                    0.00                   -1.00     Hierarchical Clusters
+----------------------------------------------------------------------------------------------------------
+   6 - 021C                   86                  185.04                   -0.54     Forbidden
+   7 - 111D                   33                    4.52                    6.29     Forbidden
+   8 - 111U                    4                    4.52                   -0.12     Forbidden
+  10 - 030C                    0                    1.51                   -1.00     Forbidden
+  11 - 201                     0                    0.06                   -1.00     Forbidden
+----------------------------------------------------------------------------------------------------------
+ Transitive                   39                    4.63
+ Intransitive                123                  195.76
+----------------------------------------------------------------------------------------------------------
+ Chi-Square: 1609.4063***
+ 10 cells (62.50%) have expected frequencies less than 5.
+ The minimum expected cell frequency is 0.00.
+```
+Clustering Coefficients CC1
+```
+Computing Clustering Coefficients
+==============================================================================
+ Working...
+ Watts-Strogatz Clustering Coefficient: 0.17327281
+ Network Clustering Coefficient (Transitivity): 0.09512579
+ Time spent:  0:00:00
+```
