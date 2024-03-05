@@ -319,3 +319,6 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.91358025
 Average Degree = 32.88888889
 ```
+
+## HW 5 
+Use data on [Cities and services](http://vlado.fmf.uni-lj.si/pub/networks/data/2mode/cities.zip) to construct 1-mode networks out of 2-mode networks. 
