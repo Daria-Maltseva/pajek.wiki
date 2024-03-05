@@ -321,4 +321,66 @@ Average Degree = 32.88888889
 ```
 
 ## HW 5 
-Use data on [Cities and services](http://vlado.fmf.uni-lj.si/pub/networks/data/2mode/cities.zip) to construct 1-mode networks out of 2-mode networks. 
+Use data on [Cities and services](http://vlado.fmf.uni-lj.si/pub/networks/data/2mode/cities.zip) to construct 1-mode networks out of 2-mode networks. Some information about these data:
+```
+These data consist of the distribution of offices for 46 'global' advanced producer service firms over 55 world cities. Global firms are defined by having offices in at least 15 different cities. World cities are from the GaWC inventory of world cities (see [GaWC Research Bulletin 6](https://github.com/Daria-Maltseva/pajek/wiki/rb/rb6.html)). Service values for a firm in a city are given as 3, 2, 1 or 0 as defined in [Data Set 4](https://github.com/Daria-Maltseva/pajek/wiki/sem5/da4.html).
+The data used is from Data Set 6 from the GaWC Research Group and Network (http://www.lboro.ac.uk/gawc/). It was created by P.J. Taylor and D.R.F. Walker as part of their project "[World City Network: Data Matrix Construction and Analysis](https://github.com/Daria-Maltseva/pajek/wiki/projects/project7.html)" and is based on primary data collected by J.V. Beaverstock, R.G. Smith and P.J. Taylor (ESRC project "[The Geographical Scope of London as a World City](https://github.com/Daria-Maltseva/pajek/wiki/projects/project2.html)" (R000222050))
+```
+First, look at the information: 
+```
+==============================================================================
+Info on 2-Mode Network 1. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Курсы Сетевой анализ\2024_Сетевой анализ Бакалавриат 4 курс\SNA Bachelors_2024\Seminars\Seminar 5\cities\da6+.net [2-Mode] (101)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 101
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0            752
+Number of lines with value#1              0            590
+----------------------------------------------------------
+Total number of lines                     0           1342
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=55, Cols=46
+Density [2-Mode] = 0.53043478
+Average Degree = 26.57425743
+```
+Number of cities is 55, and number of service companies is 46. 
+
+### Network of cities 
+For clarification, let's call this network CS, where C is the cities as rows and S is the services. 
+To make a network of CC, we need: 
+CS x (CS)T (T means transposed) = CS x SC = CC 
+
+```
+Network - Transpose
+Choose original network as 1st 
+Choose transposed network as 2nd
+Networks - Multiply networks 
+```
+For better visualization: 
+```
+Size of lines / arrows - make smaller 
+Network - Create new network - Transform - Sort lines - Line values - Ascending 
+```
+But we still have a highly connected network:
+<img width="945" alt="image" src="https://github.com/Daria-Maltseva/pajek/assets/40298662/98b4019a-50ec-47b2-b4f5-d6839b17d3ab">
+
+We should use some procedures to reduce the network, such as line cut, islands approach, etc.      
+Making line cut at the level 100 produces the following network of 23 nodes: 
+<img width="944" alt="image" src="https://github.com/Daria-Maltseva/pajek/assets/40298662/294d0d9e-310b-4393-acca-ecc3c36f9361">
+
+
+### Network of service companies 
+The procedure of multiplication is the same, but the order is different: 
+```
+Choose transposed network as 1st
+Choose original network as 2nd 
+Networks - Multiply networks 
+```
+Again, it will result in a highly connected network with the density = 1, and we need to reduce it. I removed loops and removed all line values less than 100. It resulted in a network of 22 nodes. 
+<img width="945" alt="image" src="https://github.com/Daria-Maltseva/pajek/assets/40298662/5495c2fd-f473-45e8-9289-cc12c2610bce">
