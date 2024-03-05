@@ -108,7 +108,94 @@ Network - Create Partition - Centrality - Degree - All [look at partition, see c
 Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, i.e. don't include cluster 0] 
 We get the network without isolates. 
 ```
-For the network `strike` this option is not possible to implement, as the network is not weighted (strength of ties  = 1, as can be seen from the file). 
+For the network `strike` this option is not possible to implement, as the network is not weighted (strength of ties  = 1, as can be seen from the file).
+
+## Communities 
+Community detection is a significant research issue with respect to complex networks, and the goal of community detection is to discover the communities in networks. A community in a network is a group of cohesive nodes having dense connections within the group and sparse connections with other groups. Generally, nodes of the same community have the same or similar features due to their strong cohesiveness. Therefore, community detection plays a very important role in the analysis of complex networks. [Read more.](https://www.hindawi.com/journals/mpe/2021/1485592/)        
+
+The **Louvain method for community detection** is a method to extract non-overlapping communities from large networks created by Blondel et al. from the University of Louvain. The inspiration for this method of community detection is the optimization of modularity as the algorithm progresses. Modularity is a scale value between −0.5 (non-modular clustering) and 1 (fully modular clustering) that measures the relative density of edges inside communities with respect to edges outside communities. Optimizing this value theoretically results in the best possible grouping of the nodes of a given network. [Read more](https://en.wikipedia.org/wiki/Louvain_method).       
+
+In Pajek, the Louvain Method is available via: 
+```
+Network - Create Partition - Communities - Louvain Method
+```
+Line values are taken into account. Algorithm runs in several levels. If network is signed (at least one line has a negative value) a special version of algorithm is called. Resolution as additional parameter can be entered (resolution 1 means standard Louvain method, higher resolutions produce larger number of clusters, lower resolutions produce lower number of clusters). There are two algorithms available:      
+* Multi-Level Coarsening + Single Refinement - which performs only refinement of the partition obtained in the last level (the coarsest partition).
+* Multi-Level Coarsening + Multi-Level Refinement - which iteratively performs coarsening and later refinement phases for each obtained level. Modularities obtained by this algorithm are usually higher. For details of this algorithm see [here](http://dl.acm.org/citation.cfm?id=1970376).     
+
+**VOS Clustering** is similar to Louvain method: both methods have resolution parameter, but in Louvain method modularity is optimized while in VOS Clustering VOS quality function is optimized. For details see [VOSviewer page](http://www.vosviewer.com/).     
+Line values are always taken as positive, therefore this algorithm is not suitable for signed networks. Two algorithms are available as well:
+* Multi-Level Coarsening + Single Refinement - which performs only refinement of the partition obtained in the last level (the coarsest partition).
+* Multi-Level Coarsening + Multi-Level Refinement - which iteratively performs coarsening and later refinement phases for each obtained level. VOS qualities obtained by this algorithm are usually higher.  
+
+For the network `strike` with the option "Multi-Level Coarsening + Single Refinement" we got the following results and partition: 
+```
+==============================================================================
+ Final partition after additional refinement
+==============================================================================
+ Number of Clusters: 4
+ Modularity: 0.561981
+
+ Maximum Number of Levels in each Iteration reached:     3
+ Maximum Number of Repetitions in each Level reached:    5
+```
+```
+4. Louvain Communities in N3 (24, Res=1.000000, Q=0.561981, NC=4)
+==============================================================================
+Dimension: 24
+The lowest value:  1
+The highest value: 4
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1         4   16.6667         4   16.6667 Alejandro
+         2         9   37.5000        13   54.1667 Frank
+         3         8   33.3333        21   87.5000 Norm
+         4         3   12.5000        24  100.0000 Sam
+ ----------------------------------------------------------------
+       Sum        24  100.0000
+```
+<img width="934" alt="image" src="https://github.com/Daria-Maltseva/pajek/assets/40298662/3fb19f2a-bf83-41ac-9aea-16b270398847">
+
+We see that one of the groups forms two groups (with Sam, Wendie, and Xavier).       
+
+With the option option "Multi-Level Coarsening + Single Refinement" we get the following results and partition:    
+```
+Final partition after additional refinement
+==============================================================================
+ Number of Clusters: 5
+ VOS Quality: 0.7040485616
+
+ Maximum Number of Levels in each Iteration reached:     3
+ Maximum Number of Repetitions in each Level reached:    4
+```
+```
+5. VOS Clustering in N3 (24, Res=1.000000, VOS=0.7040485616, NC=5)
+==============================================================================
+Dimension: 24
+The lowest value:  1
+The highest value: 5
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1         4   16.6667         4   16.6667 Alejandro
+         2         6   25.0000        10   41.6667 Frank
+         3         4   16.6667        14   58.3333 John
+         4         7   29.1667        21   87.5000 Norm
+         5         3   12.5000        24  100.0000 Sam
+ ----------------------------------------------------------------
+       Sum        24  100.0000
+```
+<img width="932" alt="image" src="https://github.com/Daria-Maltseva/pajek/assets/40298662/037c4dc8-d954-43e0-a895-adf6773a7abe">
+
+We see 5 groups here.    
+
+  
+
 
 ## HW 4
 
