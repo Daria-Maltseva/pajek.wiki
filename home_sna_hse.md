@@ -32,12 +32,14 @@ From [Pajek datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:inde
 **0. Sign in [here](https://docs.google.com/spreadsheets/d/1lfjEJepv1-wvOALngewNTF_JVgFVPGp4aZwZXGLD2mU/edit?usp=sharing) which network you have chosen**. Be sure it has not already been chosen by someone else. 
 
 1. Compute basic network characteristics (description) of this network (number of nodes in both modes, links (arcs, edges), multiple lines, loops), make the needed transformation of this network (remove loops, multiple lines, reverse arcs to edges - if needed). 
+UPD: You can also look at the indegrees and outdegrees for this network to see the top units in both sets (modes). 
 2. Create a one-mode network out of this two-mode network, justify the choice of this network (one out of two possible), look at its basic network characteristics. 
-3. Extract important parts of the network (via link cut, islands approach, components, clusters, or other approach we studied in class - not less than two).
-4. Use indirect or direct approach to find clusters in your network and create a blockmodel, vizualize and explain the results.  
+3. Extract important parts of this one-mode network (via link cut, islands approach, components, clusters, or other approach we studied in class - not less than two). 
+UPD: You can also make some subgroups extraction from an original 2-mode network (via hubs and authorities approach, 4-rings, k-core).      
+4. Use indirect approach to find clusters in your network and create a blockmodel, vizualize and explain the results.  
 
 **II. Prepare the report in word or pdf format.** 
-Be sure that you wrote explicitly which network you have chosen and included a link to it into your report, and included visualizations and blockmodels. 
+Be sure that you wrote explicitly which network you have chosen and included a link to it into your report, and included visualizations and blockmodels. Please make separate part with conclusions on the analysis done. 
 
 **III. Send the file via email** to [dmaltseva@hse.ru](dmaltseva@hse.ru) till March 13, 23.59.
 Be sure to include visualizations and blockmodels to the report. 
