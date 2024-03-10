@@ -35,7 +35,7 @@ From [Pajek datasets](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:inde
 UPD: You can also look at the indegrees and outdegrees for this network to see the top units in both sets (modes). 
 2. Create a one-mode network out of this two-mode network, justify the choice of this network (one out of two possible), look at its basic network characteristics. 
 3. Extract important parts of this one-mode network (via link cut, islands approach, components, clusters, or other approach we studied in class - not less than two). 
-UPD: You can also make some subgroups extraction from an original 2-mode network (via hubs and authorities approach, 4-rings, k-core).      
+UPD: You can also make some subgroups extraction from an original 2-mode network (via hubs and authorities approach, 4-rings, 2-mode cores).      
 4. Use indirect approach to find clusters in your network and create a blockmodel, vizualize and explain the results.  
 
 **II. Prepare the report in word or pdf format.** 
