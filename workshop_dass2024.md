@@ -106,13 +106,13 @@ Network - Create Vector - Distribution of Distances* [звездочка озн�
 * среднюю дистанцию (average distance),     
 * диаметр - наибольшее геодезическое расстояние в сети между любой парой узлов (помеченный как "The most distant vertices are ... Distance is")   
 
-**Сила связей**   
+**Сила связей**       
 Посмотреть на распределение весов связей можно через: 
 ```
 Network - Info - Line values [выбираем количество кластеров, на которые мы распределяем веса связей]
 ```
 
-**Центральность узлов и централизация в сети** 
+**Центральность узлов и централизация в сети**         
 Эта функция позволит рассчитать центральность узлов 
 ```
 Create Vector - Centrality - Degree / Weighted degree / Closeness [Input, Output, All] / Betweenness 
