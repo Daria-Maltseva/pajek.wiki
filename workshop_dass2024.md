@@ -81,7 +81,7 @@ Draw - Network + First Partition
 ```
 5. Расчет основных метрик сети    
 
-**Size | Density | Average Degree**
+**Размер и плотность. Средняя степень центральности**
 ```
 Network - Info - General 
 ```
