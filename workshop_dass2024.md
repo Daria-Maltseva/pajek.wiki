@@ -15,7 +15,9 @@
 5 "Elen" 
 6 "Fedor" 
 ```
-2. Вносим информацию о связях в матрицу по ссылке. 
+[Скачать файл](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Network1.net) 
+
+2. Вносим информацию о связях в матрицу [по ссылке](https://disk.yandex.ru/i/KXZvj9D9uuIMlw). 
 
 3. Объединяем узлы и связи: дописываем `*Matrix` после списка узлов и вставляем матрицу.     
 Сохраняем в разрешении `mat`. 
