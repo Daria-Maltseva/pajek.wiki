@@ -1,0 +1,7 @@
+Добро пожаловать в вики курса "Сетевой анализ в социологии" на социологическом факультете РГГУ! 
+Курс проводится Дарьей Мальцевой (dmaltseva@hse.ru) с 8 октября по 12 декабря 2024 г.
+
+[[Get started|start]]: как установить Pajek         
+[[Seminars materials|seminars]]: материалы семинаров        
+[All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki): основная страница wiki   
+[[Final project|project]]: описание финального проекта (tbd)   
