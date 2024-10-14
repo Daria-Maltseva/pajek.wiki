@@ -1,4 +1,26 @@
+# Семинар 1. Ввод данных и визуализация 
+
 [Установка программы Pajek ](https://github.com/Daria-Maltseva/pajek/wiki/Start)
+
+## Практика: разные форматы сетевых данных 
+
+### Без координат:       
+[example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1.net)       
+[example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2.net)     
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3.mat)   
+
+### С координатами:     
+[example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1c.net)    
+[example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2c.net)     
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3c.mat)  
+
+### С разными типами отношений     
+[example](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.paj)      
+
+Чтобы сохранить координаты: 
+```
+Pajek main window - Options - Read-Write - Save coordinates of vertices
+```
 
 ## Упражнение 1 
 `Вручную внесем данные о коммуникациях между 6 студентами, создадим сетевой файл, откроем и визуализируем его в программе Pajek. При этом взаимные связи переведем из арок (arcs) в ребра (edges), а размер узлов сделаем соотносимым с популярностью студентов (количеством входящих связей).`
@@ -42,6 +64,7 @@ Network - Create vector - Centrality - Degree - Input
 ```
 Draw - Network + First vector 
 ```
+
 ## Упражнение 2
 `Рассмотрим работу с готовыми сетевыми файлами. На примере набора данных про забастовки посмотрим, какой информацией мы обладаем и попробуем представить ее на визуализации. Затем рассчитаем базовые сетевые характеристики.`        
 
@@ -81,9 +104,35 @@ File - Pajek project file - Read
 ```
 Draw - Network + First Partition
 ```
+Посмотрите, какие будут изменения, если использовать комбинации ниже: 
+```
+Draw -- Network
+Draw -- Network + First Partition + First Vector 
+```  
+В окне `Draw` пройдите в меню `Options` и измените цвета и размеры узлов, связей и лейблов. 
+```
+Options -- Size -- of Vertices / Lines / Arrows etc. 
+Options -- Colors -- Edges / Arcs / Vertcies -- Select [выбираем цвет в палитре] 
+```
+После применения разделения на группы (partition), цвет узлов определяется через
+```
+Partition Colors -- for Vertices
+```
+Нужно открыть палитру и выбрать цвет для трех кластеров. 
+Чтобы отобразить разные цвета линий проверьте, не поставлена ли галочка в опции:   
+```
+Lines - Grey Scale
+```
+(иначе это хорошая опция при визуализации больших сетей, показывающая силу связи градиентом серого цвета).
+Сохраните картинку:
+```
+Export -- 2D -- JPEG -- RUN [the picture will be as close as possible to what you see on the screen] 
+Export -- 2D -- SVG -- General [the picture will differ from the image on the screen and will be mediated by the parameters in:] 
+Export -- Options
+```
 
 ## Упражнение 3 
-`Вернемся к набору данных про забастовкам. Постараемся использовать продвинутые алгоритмы для улучшения визуализации сети (узлы в виде символов или человечков).`
+`Вернемся к набору данных про забастовкам. Постараемся использовать продвинутые способы для улучшения визуализации сети (узлы в виде символов или человечков).`
 1. Подробнее ознакомимся с правилами введения информации для визуализации [по ссылке](https://github.com/Daria-Maltseva/pajek/wiki/Visual). 
 
 2. Поменяем информацию в файле - например, пробуем задать новые цвета для узлов, помеченных как ellipse и box в исходном файле:        
@@ -97,7 +146,6 @@ box ic Emerald bc ProcessBlue
 ```
 Options - Colors - Vertices - As Defined on Input File
 ```
-
 3. Используем возможности Pajek   
 **Вариант с символами**      
 
