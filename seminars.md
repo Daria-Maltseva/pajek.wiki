@@ -1,1 +1,2 @@
-[[Seminar 1. Network data and visualization|rsuh_data]]       
+[[Семинар 1. Сетевые данные и визуализация|rsuh_data]]       
+[[Семинар 2. Сетевая статистика|rsuh_stat]]     
