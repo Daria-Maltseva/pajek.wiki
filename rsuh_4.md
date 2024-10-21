@@ -160,5 +160,3 @@ Operations - Network + Partition - Extract - SubNetwork Induced by Union of Sele
 ```
 Network - Create Partition - Communities [Louvain Method / VOS Clustering] 
 ```
-## Кластеризация сетевых данных     
-[ссылка](https://github.com/Daria-Maltseva/pajek/wiki/sem5)    
