@@ -1,1 +1,1 @@
-[[Seminar 1. Network data|rsuh_data]]       
+[[Seminar 1. Network data and visualization|rsuh_data]]       
