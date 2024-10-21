@@ -2,6 +2,7 @@
 Курс проводится Дарьей Мальцевой (dmaltseva@hse.ru) с 8 октября по 12 декабря 2024 г.
 
 [[Get started|start]]: как установить Pajek         
-[[Seminars materials|rsuh_seminars]]: материалы семинаров        
+[[Seminars materials|rsuh_seminars]]: материалы семинаров  
+[[Homeworks|rsuh_hw]]: домашние задания              
 [All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki): основная страница wiki   
 [[Final project|project]]: описание финального проекта (tbd)   
