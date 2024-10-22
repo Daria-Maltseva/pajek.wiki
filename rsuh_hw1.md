@@ -1,6 +1,15 @@
 # Домашняя работа 1 
-`Выберите одну из картинок ниже и постарайтесь визуализировать ее в Pajek максимально приближенно к реальности. Используйте разные возможности для визуализации узлов и связей (форма, цвет) и подписей (лейблов узлов). Сделайте картинку и опишите логику ее воссоздания.`
+## Задание 
+`Выберите одну из картинок ниже и постарайтесь визуализировать ее в Pajek максимально приближенно к реальности. Используйте разные возможности для визуализации узлов и связей (форма, цвет) и подписей (лейблов узлов). Сделайте картинку и опишите логику ее воссоздания.`     
 
+Решение этого задания состоит из подготовки трех файлов: 
+1. Файл с сетью в формате `.net` или файл с сетью и векторами и разделениями на группы (partitions) в формате `.paj`. 
+2. Файл-отчет с описанием логики преобразований (пример см. ниже). 
+3. Файл-визуализация в формате `.jpg`, `.svg` или `.png`. 
+
+Объедините эти три файла в папку-архив (`.zip` или `.rar`) и загрузите [по ссылке](https://forms.yandex.ru/u/6717969650569012fc9051ed/). 
+
+## Сети для визуализации 
 1. 
 ![image](https://github.com/user-attachments/assets/2ac910ac-2c77-402f-94d3-d2a9bbe1e4f7)
 
@@ -14,11 +23,14 @@
 
 ## Пример выполнения задания 
 
-Create the network similar to the following one:     
+Создайте в Pajek сеть, аналогичную следующей визуализации:     
 
 ![image](https://github.com/Daria-Maltseva/pajek/assets/40298662/68c0529b-c308-4ce2-ad64-17068e2ecf1b)
 
-### How to make it 
+### Пример логики выполнения задания 
+
+Обратите внимание, в примере сети ниже есть несколько типов сетевых связей (это мультиреляционная сеть). 
+
 ```
 *Vertices 7 
 1 "Joel" 
@@ -45,15 +57,15 @@ Create the network similar to the following one:
 4 2 
 4 3 
 ```
-To differentiate the types of arcs and edges: 
+Чтобы отобразились разные типы связей: 
 ```
 Draw Network 
 Options - Colors - Arcs / Edges - Relation number 
 ```
-It will result with something similar: 
+Получится что-то типа такого рисунка: 
 ![HW1](https://github.com/Daria-Maltseva/pajek/assets/40298662/c3332402-8e21-4f53-8100-569bfe22e8ab)
 
-To differentiate the types of nodes, add partition:  
+Чтобы разделить узлы на группы, добавьте partition:  
 ```
 *Vertices 7 
 1
@@ -64,13 +76,13 @@ To differentiate the types of nodes, add partition:
 2 
 2 
 ```
-And draw: 
+Визуализируем: 
 ```
 Draw Network + First Partition 
 ```
 ![HW1_col](https://github.com/Daria-Maltseva/pajek/assets/40298662/560b69d1-b350-475a-8b39-2233850faf02)
 
-Save network with coordinates: 
+Сохраняем сеть **с координатами**: 
 ```
 *Vertices 7
  1 "Joel"                                   0.5087    0.4023    0.5000
@@ -97,9 +109,9 @@ Save network with coordinates:
  2  4 1
  3  4 1
 ```
-But with some more manipulations, you can get something very similar to the first one: 
+С определенным количеством доработок в Pajek, можно получить что-то похожее на эту визуализацию: 
 ![HWfin](https://github.com/Daria-Maltseva/pajek/assets/40298662/5f11fff2-354b-4917-b315-bc3e96e0c58d)
 
 ![image](https://github.com/Daria-Maltseva/pajek/assets/40298662/68c0529b-c308-4ce2-ad64-17068e2ecf1b) 
 
-Learn how to do it in [Seminar 2. Advanced visualization](https://github.com/Daria-Maltseva/pajek/wiki/Visual)    
+Посмотрите детали продвинутой визуализации в [Seminar 2. Advanced visualization](https://github.com/Daria-Maltseva/pajek/wiki/Visual)    
