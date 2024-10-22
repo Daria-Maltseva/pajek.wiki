@@ -39,9 +39,8 @@ Pajek main window - Options - Read-Write - Save coordinates of vertices
 5 "Elen" 
 6 "Fedor" 
 ```
-[Скачать файл](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/Network1.net)
+[Скачать файл](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/Students.net)
  
-
 2. Вносим информацию о связях в матрицу [по ссылке](https://disk.yandex.ru/i/KXZvj9D9uuIMlw). 
 
 3. Объединяем узлы и связи: дописываем `*Matrix` после списка узлов и вставляем матрицу.     
