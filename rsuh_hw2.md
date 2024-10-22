@@ -1,6 +1,6 @@
 # Домашнее задание 2
 
-Выберите набор сетевых данных [Graph and Digraph Glossary](http://vlado.fmf.uni-lj.si/pub/networks/data/DIC/TG/glossTG.htm), опишите вашу сеть и посчитайте все метрики, которые мы считали в классе (основная информаци о сети + все возможные статистики). Опишите словами полученные результаты и проинтерпретируйте ("среднее расстояние между парами узлов составляет ..., что значит ..."). 
+Выберите набор сетевых данных из [Students networks](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:data:pajek:students) (при этом отметьте выбранную вами сеть в файле [по ссылке](https://docs.google.com/spreadsheets/d/17CdJ1XkvaoQyfLLSIUG8Hv5ggA3P-MPPz7P_0tNhw54/edit?usp=sharing); одну сеть можно выбрать только один раз), опишите вашу сеть и посчитайте все метрики, которые мы считали в классе (основная информаци о сети + все возможные статистики). Опишите словами полученные результаты и проинтерпретируйте ("среднее расстояние между парами узлов составляет ..., что значит ...").
 
 Критерии оценивания: 
 - Указана и описана выбранная сеть (приведена ссылка на сайт) - 1 балл 
@@ -10,8 +10,7 @@
 
 ## Пример описания сети и подсчета метрик 
 
-## HW2 
-Use another dataset [Graph and Digraph Glossary](http://vlado.fmf.uni-lj.si/pub/networks/data/DIC/TG/glossTG.htm) and reproduce everything we have done in class -- describe the network with all possible measures.    
+Use dataset [Graph and Digraph Glossary](http://vlado.fmf.uni-lj.si/pub/networks/data/DIC/TG/glossTG.htm) and reproduce everything we have done in class -- describe the network with all possible measures.    
 
 Network [GlossTG](https://vlado.fmf.uni-lj.si/pub/networks/data/DIC/TG/glossTG.paj)     
 
