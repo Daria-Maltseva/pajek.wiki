@@ -116,8 +116,7 @@ Draw Network + First Partition
 
 Посмотрите детали продвинутой визуализации в [Seminar 2. Advanced visualization](https://github.com/Daria-Maltseva/pajek/wiki/Visual)    
 
-### Финальный ответ на задание 
-For the task from the [Seminar 1. Data input and basic visualization](https://github.com/Daria-Maltseva/pajek/wiki/sem1) to reproduce the proposed picture you should get the following network description:
+### Финальный сетевой файл
 ```
 *Vertices 7
  1 "1\nJoel"                                   0.5087    0.4023    0.5000	triangle bw 2 bc Black
