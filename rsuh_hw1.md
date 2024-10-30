@@ -118,7 +118,7 @@ Draw Network + First Partition
 
 ### Финальный ответ на задание 
 For the task from the [Seminar 1. Data input and basic visualization](https://github.com/Daria-Maltseva/pajek/wiki/sem1) to reproduce the proposed picture you should get the following network description:
-
+```
 *Vertices 7
  1 "1\nJoel"                                   0.5087    0.4023    0.5000	triangle bw 2 bc Black
  2 "2\nSue"                                    0.6371    0.1447    0.5000	ellipse bw 2 bc Black
@@ -143,3 +143,4 @@ For the task from the [Seminar 1. Data input and basic visualization](https://gi
  1  2 1 c Black p solid 
  2  4 1 c Black p solid
  3  4 1 c Black p solid
+```
