@@ -1,7 +1,8 @@
-# Расчет базовых статистик: важные узлы и подгруппы
-## Важные узлы в сети       
+# Важные узлы в сети 
+## Центральность узлов    
+
 **Степень центральности**     
-В Pajek есть различные меры центральности:        
+Pajek предлагает для расчета различные меры центральности:        
 ```
 Network - Create vector - Centrality - Degree - Input \ Output \ All 
 Network - Create vector - Centrality - Weighted Degree - Input \ Output \ All [для взвешенных (с разным весом связей) сетей] 
@@ -10,14 +11,12 @@ Network - Create vector - Centrality - Betweenness
 ...
 ```
 
-## Глобальные сетевые характеристики, основанные на центральности 
-
-### Сетевая централизация
-Сначала нам нужно получить **степень центральности**:       
+## Сетевая централизация
+Сначала нам нужно получить partition по **степени центральности**:       
 ```
 Network> Create Partition> Degree> All
 [or]
-Network> Create New Network>Transform> Edges→ Arcs [if the network contain edges, you count the edges as incoming and outgoing arcs] 
+Network> Create New Network>Transform> Edges→ Arcs [если в сети есть ненаправленные связи (edges), мы считаем их как входящие и исходящие арки (arcs)] 
 Network> Create New Network>Transform> Remove> Multiple Lines
 Network>Create New Network>Transform> Remove> Loops 
 Network> Create Partition> Degree> All
@@ -29,15 +28,8 @@ Create Vector> Centrality> Degree
 [Network - All Degree Centralization]
 ```
 
-### Распределение по степени узла
-```
-Network - Create partition - Centrality - Degree - All | Indegree | Outdegree
-```
-Вы также можете аналогичным образом составить вектор и нарисовать его распределение в R.
+См. также другие метрики, связанные с метрикой степени центральности (degree): 
 
-### Ассортативность           
-Ассортативность по степени (количеству связей, degree) - это феномен в социальных сетях, согласно которому узлы с высокой степенью связей связаны с узлами с высокой степенью связей, тогда как узлы с низкой степенью связаны с узлами с низкой степенью связей (похоже на гомофилию - "Рыбак рыбака видит издалека", но для числовых (не категориальных, как при гомофилии) переменных). Можно сравнивать соответствие значений для "отправителя" и "получателя".
-```
-Network - Info - Degree Assortativity - Input/Output-Input/Output [для направленных сетей; для ненаправленных подходит любой вариант]
-```
-Возвращает коэффициент ассортативности - корреляцию Пирсона между числовыми значениями узлов (их степенями). Максимальное значение = 1, минимальное = -1 (дисассортативность).
+* [Распределение по степени узла](https://github.com/Daria-Maltseva/pajek/wiki/rsuh_2#%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE-%D1%81%D1%82%D0%B5%D0%BF%D0%B5%D0%BD%D0%B8-%D1%83%D0%B7%D0%BB%D0%B0)
+
+* [Ассортативность](https://github.com/Daria-Maltseva/pajek/wiki/rsuh_2#%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C)         
