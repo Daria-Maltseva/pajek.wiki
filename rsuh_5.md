@@ -7,6 +7,6 @@
 Наши материалы (TBD): 
 Just in case -- the same materials are in Russian:
 
-[Матрицы и перестановка узлов](https://github.com/Daria-Maltseva/pajek/wiki/Matrices_Perm_rus)
-[Непрямой подход: Роли и позиции — эквивалентность](https://github.com/Daria-Maltseva/pajek/wiki/Equivalence_rus)
-[Прямой подход: Блокмоделинг на основе структурной и регулярной эквивалентности](https://github.com/Daria-Maltseva/pajek/wiki/Blockmodeling_rus)
+[Матрицы и перестановка узлов](https://github.com/Daria-Maltseva/pajek/wiki/Matrices_Perm_rus)     
+[Непрямой подход: Роли и позиции — эквивалентность](https://github.com/Daria-Maltseva/pajek/wiki/Equivalence_rus)     
+[Прямой подход: Блокмоделинг на основе структурной и регулярной эквивалентности](https://github.com/Daria-Maltseva/pajek/wiki/Blockmodeling_rus)     
