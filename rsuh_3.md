@@ -8,6 +8,7 @@ Network - Create vector - Centrality - Degree - Input \ Output \ All
 Network - Create vector - Centrality - Weighted Degree - Input \ Output \ All [для взвешенных (с разным весом связей) сетей] 
 Network - Create vector - Centrality - Closenness
 Network - Create vector - Centrality - Betweenness 
+Network - Create vector - Hubs-Authorities
 ...
 ```
 
