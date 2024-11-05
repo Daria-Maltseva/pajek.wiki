@@ -8,6 +8,8 @@
 - Рассчитаны сетевые статистики на глобальном уровне - 5 статистик = 5 баллов 
 - Проведена интерпретация результатов = 2 балла 
 
+Отправьте отчет через [форму](https://forms.yandex.ru/u/6729c6485d2a068faeb9d804/).
+
 ## Пример описания сети и подсчета метрик 
 
 Use dataset [Graph and Digraph Glossary](http://vlado.fmf.uni-lj.si/pub/networks/data/DIC/TG/glossTG.htm) and reproduce everything we have done in class -- describe the network with all possible measures.    
