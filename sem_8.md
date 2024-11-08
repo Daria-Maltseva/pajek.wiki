@@ -1,7 +1,7 @@
 Набор данных [Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm). 
 
 ## Продвинутая сетевая визуализация 
-Подробнее ознакомимся с правилами введения информации для визуализации [по ссылке 1](https://github.com/Daria-Maltseva/pajek/wiki/visualization) или [по ссылке 2](https://github.com/Daria-Maltseva/pajek/wiki/Visual) (на английском). 
+Подробнее ознакомимся с правилами введения информации для визуализации [по ссылке 1](https://github.com/Daria-Maltseva/pajek/wiki/visualization) (на русском) или [по ссылке 2](https://github.com/Daria-Maltseva/pajek/wiki/Visual) (на английском). 
 
 ## Практика   
 Вернемся к набору данных про забастовкам. Постараемся использовать продвинутые способы для улучшения визуализации сети (узлы в виде символов или человечков).
