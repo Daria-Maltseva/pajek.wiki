@@ -1,5 +1,6 @@
 Набор данных [Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm). 
 
+## Продвинутая сетевая визуализация 
 [Продвинутая сетевая визуализация](https://github.com/Daria-Maltseva/pajek/wiki/visualization).      
 
 ## Практика   
