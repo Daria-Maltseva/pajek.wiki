@@ -152,7 +152,7 @@ File - Network - Read
 ```
 Network - Create New Network - Transform - Arcs to Edges - Bidirected only - SUM
 ```
-6. Рассчитываем входящую центральность
+6. Рассчитываем входящую центральность (степень узла)    
 ```
 Network - Create vector - Centrality - Degree - Input 
 ```
