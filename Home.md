@@ -11,7 +11,8 @@ Here I share some features of network analysis with Pajek - program for the anal
 [[Seminar Minor HSE 2022/2023|hseminor]]     
 [[Texts and networks - HSE Fall 2023|hse_sna_2023]]      
 [[Intro to SNA at HSE|hse‐sna]]   
-[[Intro to SNA at RSUH|rsuh_sna]]             
+[[Intro to SNA at RSUH|rsuh_sna]]          
+[[Intro to SNA, Faculty of Creative Industries|fci_sna]]       
 
 ## Workshops and seminars:    
 [[Workshop Tomsk 2019|tomsk]]     
