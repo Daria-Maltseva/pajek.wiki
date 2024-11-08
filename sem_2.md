@@ -1,19 +1,27 @@
-# Семинар 1. Ввод данных и визуализация 
+# Семинар 2. Программа Pajek для анализа и визуализации больших сетей. Ввод сетевых данных и визуализация 
 
-## Часть 1 
+## (1) Программа Pajek для анализа и визуализации больших сетей.
 [Установка программы Pajek ](https://github.com/Daria-Maltseva/pajek/wiki/Start)
 
-## Практика: разные форматы сетевых данных 
+## (2) Ввод сетевых данных и визуализация
 
-### Без координат:       
+### Различные форматы сетевых данных  
+На семинаре мы говорили про разные возможные форматы для ввода сетевых данных в программу Pajek. Ниже представлены примеры того, как может быть "записана" рассмотренная нами сеть. 
+
+![image](https://github.com/user-attachments/assets/1106d1dc-975c-448a-9771-5d04eeb169e5)
+ 
+Посмотрите по очереди на эти примеры и определите, какой формат записи сетевых данных в них реализован:      
 [example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1.net)       
 [example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2.net)     
 [example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3.mat)   
 
-### С координатами:     
+А теперь посмотрите на эти примеры и найдите, в чем разница:  
 [example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1c.net)    
 [example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2c.net)     
 [example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3c.mat)  
+
+Координаты позволяют нам указывать конкретное местоположение узлов на сетевом графе. Поскольку мы визуализируем сеть в 2D формате, то третья колонка по умолчанию устанавливается как 0.5. 
+
 
 ### С разными типами отношений     
 [example](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.paj)      
