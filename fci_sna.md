@@ -6,5 +6,4 @@
 [[Get started|start]]: как установить Pajek         
 [[Seminars materials|fci_seminars]]: материалы семинаров  
 [[Homeworks|fci_hw]]: домашние задания              
-[All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki): основная страница wiki   
 [[Final project|fci_project]]: описание финального проекта (tbd)   
