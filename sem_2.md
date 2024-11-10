@@ -173,7 +173,7 @@ Draw - Network + First vector
 `Рассмотрим работу с готовыми сетевыми файлами. На примере набора данных про забастовки посмотрим, какой информацией мы обладаем и попробуем представить ее на визуализации. Затем рассчитаем базовые сетевые характеристики.`        
 
 1. Скачаем набор данных      
-Informal communication within a sawmill on strike - [скачать](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm). 
+Informal communication within a sawmill on strike - [скачать здесь](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm) или [здесь](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/strike.paj).  
 
 2. Посмотрим на данные      
 Перед нами файл формата `paj`, который содержит два файла - сеть в формате `net` и кластеринг (разделение на группы) в формате `clu`.
