@@ -5,8 +5,8 @@
 * научитесь рассчитывать основные сетевые статистики, относящиеся к глобальному уровню анализа (с которыми вы должны были познакомиться в ходе самостоятельного изучения) 
  
 Сетевые файлы для работы на семинаре:  
-[Мировая торговля различными изделиями из металла, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm) 
-[Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm) или [здесь](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/strike.paj).               
+[Мировая торговля различными изделиями из металла, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm) или [здесь](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/world_trade.paj)       
+[Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm) или [здесь](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/strike.paj)                    
 
 Метрики для описания сети на глобальном уровне можно в самом общем виде разделить на два типа: информация по сети и ее отдельным объектам и глобальные сетевые метрики, которые мы получаем путем расчетов. Давайте узнаем, как получать информацию по этим метрикам. 
 
