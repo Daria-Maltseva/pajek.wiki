@@ -180,3 +180,5 @@ Frequency distribution of cluster values:
 Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*]    
 ```
 ![Islands](https://user-images.githubusercontent.com/40298662/203669540-b87f3a16-ede7-483e-acc7-0d4b4cd4d4b9.jpg)
+
+Тема выделения сплоченных подгрупп продолжается в теме поиска сообществ (Community detection) и блокмоделинга (blockmodeling).   
