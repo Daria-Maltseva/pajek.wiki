@@ -28,9 +28,9 @@ Partitions/Info/Cramer's V, Rajski, Adjusted Rand Index
 В Pajek реализовано два варианта блокмоделинга: непрямой и прямой подходы.    
 
 Наборы данных, которые мы будем использовать:
-[World trade in miscellaneous manufactures of metal, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)
-[Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)
-[Student government discussion network](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/student.htm)
+[World trade in miscellaneous manufactures of metal, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)         
+[Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)         
+[Student government discussion network](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/student.htm)           
 
 Материалы: 
 * [Матрицы и перестановка узлов](https://github.com/Daria-Maltseva/pajek/wiki/Matrices_Perm_rus)     
