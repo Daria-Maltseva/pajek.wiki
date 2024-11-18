@@ -27,7 +27,7 @@ Partitions/Info/Cramer's V, Rajski, Adjusted Rand Index
 полученными кластерами – «группировку узлов в кластеры и определение отношений между кластерами» (Wasserman & Faust, 1994). Это позволяет определять сплоченность, структуру и ранги групп в сетях.     
 В Pajek реализовано два варианта блокмоделинга: непрямой и прямой подходы.    
 
-Наборы данных, которые мы будем использовать:
+Наборы данных, которые мы будем использовать:       
 [World trade in miscellaneous manufactures of metal, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)         
 [Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)         
 [Student government discussion network](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/student.htm)           
