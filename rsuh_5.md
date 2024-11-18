@@ -1,17 +1,22 @@
 # Поиск сообществ в сети 
 Нахождение сообществ в сети (community detection) – нахождение в социальной сети естественно образовавшихся сообществ. Размеры и количество сообществ могут варьироваться в зависимости от структуры социальной сети.      
 В Pajek поддерживается несколько вариантов поиска сообществ: 
-* Louvain community detection algorithm
-* VOS Clustering 
+## Louvain community detection algorithm
 ```
-Network - Create Partition - Communities - Louvain Method / VOS Clustering 
+Network - Create Partition - Communities - Louvain Method 
+```
+
+## VOS Clustering 
+```
+Network - Create Partition - Communities - VOS Clustering 
 ```
 Подробнее информацию (на английском) можно посмотреть [здесь](http://mrvar.fdv.uni-lj.si/pajek/community/CommunityDrawExample.htm). 
 
-* Label propagation (основан на идее распространения меток (labels) среди вершин графа)
+## Label propagation (основан на идее распространения меток (labels) среди вершин графа)
 ```
 Network - Create partition - Label Propagation - Standard - Random start / Optimize partition 
 ```
+
 При использовании алгоритмов с несколькими параметрами / разных алгоритмов рекомендуется сравнить полученные разбиения: 
 ```
 Partitions/Info/Cramer's V, Rajski, Adjusted Rand Index
@@ -28,6 +33,6 @@ Partitions/Info/Cramer's V, Rajski, Adjusted Rand Index
 [Student government discussion network](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/student.htm)
 
 Материалы: 
-[Матрицы и перестановка узлов](https://github.com/Daria-Maltseva/pajek/wiki/Matrices_Perm_rus)     
-[Непрямой подход: Роли и позиции — эквивалентность](https://github.com/Daria-Maltseva/pajek/wiki/Equivalence_rus)     
-[Прямой подход: Блокмоделинг на основе структурной и регулярной эквивалентности](https://github.com/Daria-Maltseva/pajek/wiki/Blockmodeling_rus)    
+* [Матрицы и перестановка узлов](https://github.com/Daria-Maltseva/pajek/wiki/Matrices_Perm_rus)     
+* [Непрямой подход: Роли и позиции — эквивалентность](https://github.com/Daria-Maltseva/pajek/wiki/Equivalence_rus)     
+* [Прямой подход: Блокмоделинг на основе структурной и регулярной эквивалентности](https://github.com/Daria-Maltseva/pajek/wiki/Blockmodeling_rus)    
