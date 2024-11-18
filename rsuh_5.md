@@ -12,7 +12,8 @@ Network - Create Partition - Communities - VOS Clustering
 ```
 Подробнее информацию (на английском) можно посмотреть [здесь](http://mrvar.fdv.uni-lj.si/pajek/community/CommunityDrawExample.htm). 
 
-## Label propagation (основан на идее распространения меток (labels) среди вершин графа)
+## Label propagation 
+Основан на идее распространения меток (labels) среди вершин графа. 
 ```
 Network - Create partition - Label Propagation - Standard - Random start / Optimize partition 
 ```
