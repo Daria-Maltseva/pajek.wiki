@@ -6,7 +6,8 @@
 ```
 Network - Create Partition - Communities - Louvain Method / VOS Clustering 
 ```
-Смотрите подробнее [здесь](http://mrvar.fdv.uni-lj.si/pajek/community/CommunityDrawExample.htm). 
+Подробнее информацию (на английском) можно посмотреть [здесь](http://mrvar.fdv.uni-lj.si/pajek/community/CommunityDrawExample.htm). 
+
 * Label propagation (основан на идее распространения меток (labels) среди вершин графа)
 ```
 Network - Create partition - Label Propagation - Standard - Random start / Optimize partition 
