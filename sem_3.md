@@ -128,7 +128,7 @@ Frequency distribution of cluster values:
 
 Вы также можете аналогичным образом составить вектор и нарисовать его распределение в Excel или R.
 ```
-Network - Create partition - Centrality - Degree - All | Indegree | Outdegree
+Network - Create partition - Degree - All | Indegree | Outdegree
 Save vector / or Tools - Excel - Send to Excel - Current Vector 
 ```
 Например,      
