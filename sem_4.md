@@ -106,7 +106,7 @@ Network Betweenness Centralization = 0.54751676
 * [Ассортативность](https://github.com/Daria-Maltseva/pajek/wiki/rsuh_2#%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C)    
 
 # Практика 
-Для [сети связей между аэропортами](http://vlado.fmf.uni-lj.si/pub/networks/data/mix/USAir97.net) посчитайте центральность 1) по степени узла 2) по близости и 3) по посредничеству. Укажите: 
+Для [сети связей между аэропортами](http://vlado.fmf.uni-lj.si/pub/networks/data/mix/USAir97.net) (или файл [здесь](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/USAir97.net)) посчитайте центральность 1) по степени узла 2) по близости и 3) по посредничеству. Укажите: 
 1. Индекс централизации в сети (на основе ц. по степени)
 2. Наибольшее значение центральности по близости 
 3. Название узла с наибольшим значением ц. по посредничеству 
