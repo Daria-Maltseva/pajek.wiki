@@ -107,7 +107,7 @@ Network - Info - General
        
 Сеть можно описать с помощью степенного распределения (degree distribution) - посмотреть на то, как распределяются степени узлов (входящие, исходящие или все в сумме).
 ```
-Network - Create partition - Centrality - Degree - All | Indegree | Outdegree
+Network - Create partition - Degree - All | Indegree | Outdegree
 Partition - Info (кнопка в поле Partition) 
 ```
 Используя вариант "All", мы получаем такое распределение (у 1 узла - all degree составляет 1, у 7 - 2, у 9 - 3, ..., у 1 - 7).     
@@ -128,7 +128,7 @@ Frequency distribution of cluster values:
 
 Вы также можете аналогичным образом составить вектор и нарисовать его распределение в Excel или R.
 ```
-Network - Create partition - Degree - All | Indegree | Outdegree
+Network - Create vector - Centrality - Degree - All | Indegree | Outdegree
 Save vector / or Tools - Excel - Send to Excel - Current Vector 
 ```
 Например,      
