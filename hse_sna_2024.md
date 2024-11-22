@@ -6,8 +6,9 @@
 
 [[Начало работы|start]]: как установить Pajek на ваш компьютер (Windows и Mac OS)     
 [Ссылка на лекции](https://disk.yandex.ru/d/_XUPtWlClS0cbQ): слайды на Яндекс.Диске        
-[[Материалы семинаров|hse_sna_2024_seminars]]: материалы семинаров             
-[Все wiki-страницы](https://github.com/Daria-Maltseva/pajek/wiki): больше информации про использование Pajek в моих wiki         
+[[Материалы семинаров|hse_sna_2024_seminars]]: материалы семинаров               
+[[Домашние работы|hse_sna_2024_hw]]: домашние работы                
+[Все wiki-страницы](https://github.com/Daria-Maltseva/pajek/wiki): больше информации про использование Pajek в моих wiki             
 [[Финальный проект|hse_sna_2024_fp]]: описание финального проекта (появится позже)     
 
 Архив: 
