@@ -317,3 +317,6 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.91358025
 Average Degree = 32.88888889
 ```
+
+### Задание для самостоятельной работы 
+Возьмите [другой пример двумодальной сети](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/kdorola.net), посмотрите на информацию по ней и протестируйте использованные нами алгоритмы. Постройте две одномодальные сети. Объясните, что за сетевые структуры у вас получились. 
