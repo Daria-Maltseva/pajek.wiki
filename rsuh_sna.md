@@ -6,3 +6,5 @@
 [[Homeworks|rsuh_hw]]: домашние задания              
 [All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki): основная страница wiki   
 [[Final project|project]]: описание финального проекта (tbd)   
+
+[Рабочая ведомость](https://disk.yandex.ru/i/1Y5ai2L2KlOs6A)
