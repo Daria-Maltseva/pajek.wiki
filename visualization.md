@@ -126,3 +126,13 @@ Options -- Symbols for Partition Clusters
 Options -- Size of Symbols -- Select (window opens: 0.75 = 75% of vertex size; negative value -20 = absolute size in pixels, 20 is a recommended value)     
 ```
 Сделать узлы невидимыми: нарисуйте сеть без разделения на группы (partition), установите границы вершин = 0, и цвета узлов = white; в файле с сетью не должно быть никаких указаний на цвета узлов.    
+
+## Дополнительные возможности визуализаций в SVG и EPS
+[Большое про использование символов в визуализациях](http://mrvar.fdv.uni-lj.si/pajek/Symbols/symbols-examples.htm)    
+[Символы «дом», «мужчина» и «женщина» в Pajek](http://mrvar.fdv.uni-lj.si/pajek/Transparent/ManWomanHouse.htm)    
+[Кривые Безье как формы линий по умолчанию в Pajek](http://mrvar.fdv.uni-lj.si/pajek/Exports/Bezier.htm)       
+[Прозрачность (непрозрачность) ребер и дуг в Pajek](http://mrvar.fdv.uni-lj.si/pajek/Transparent/Transparent.htm)      
+[Решение проблемы нежелательной видимости линий за прозрачными вершинами в Pajek](http://mrvar.fdv.uni-lj.si/pajek/Transparent/BorderCenter.htm)    
+[Градиенты цветов линий в Pajek](http://mrvar.fdv.uni-lj.si/pajek/Transparent/GradientLines.htm)     
+[Включение разных типов отношений в мульти-реляционных сетях](http://mrvar.fdv.uni-lj.si/pajek/Exports/uscounties2.htm)      
+     
