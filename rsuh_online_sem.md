@@ -32,7 +32,7 @@ Pajek main window - Options - Read-Write - Save coordinates of vertices
 ### Pajek project file 
 [Florentine](https://github.com/Daria-Maltseva/pajek/blob/master/Padgett.paj)    
 
-## Практика 
+# Практика 
 
 ## Упражнение 1 
 `Вручную внесем данные о коммуникациях между 6 студентами, создадим сетевой файл, откроем и визуализируем его в программе Pajek. При этом взаимные связи переведем из арок (arcs) в ребра (edges), а размер узлов сделаем соотносимым с популярностью студентов (количеством входящих связей).`
