@@ -3,4 +3,7 @@
 
 [[Начало работы|start]]: как установить Pajek         
 [[Семинары|rsuh_online_sem]]: материалы семинаров     
-[Лекции](https://disk.yandex.ru/d/SwkR9oMbR-UR1g): ссылка на Yandex Disk            
+[Лекции](https://disk.yandex.ru/d/SwkR9oMbR-UR1g): ссылка на Yandex Disk      
+[[Задания|tasks]]    
+Текущая ведомость    
+      
