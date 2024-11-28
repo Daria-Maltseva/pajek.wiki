@@ -3,3 +3,4 @@
 
 [[Get started|start]]: как установить Pajek         
 [[Seminars materials|rsuh_online_sem]]: материалы семинаров     
+[Лекции](https://disk.yandex.ru/d/SwkR9oMbR-UR1g)        
