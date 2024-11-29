@@ -229,7 +229,7 @@ Export -- 2D -- JPEG -- RUN [the picture will be as close as possible to what yo
 Export -- 2D -- SVG -- General [the picture will differ from the image on the screen and will be mediated by the parameters in:] 
 Export -- Options
 ```
-**Более подробная информация по визуализации** представлена [здесь](https://github.com/Daria-Maltseva/pajek/wiki/Visual). 
+**Более подробная информация по визуализации** представлена [здесь](https://github.com/Daria-Maltseva/pajek/wiki/Visualization). 
 
 ## Полезная информация 
 1. При сохранении файлов указывайте их расширение в названии и сохраняйте, используя кавычки, например "Network1.net" или "Partition1.clu". Тогда файлы будут сразу же сохраняться в нужном формате. 
