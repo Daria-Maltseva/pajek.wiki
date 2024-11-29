@@ -82,6 +82,7 @@ Draw - Network + First vector
 
 1. Скачаем набор данных      
 Informal communication within a sawmill on strike - [скачать](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm). 
+Или [здесь](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/strike.paj)
 
 2. Посмотрим на данные      
 Перед нами файл формата `paj`, который содержит два файла - сеть в формате `net` и кластеринг (разделение на группы) в формате `clu`.
