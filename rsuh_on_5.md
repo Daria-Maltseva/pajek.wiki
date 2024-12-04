@@ -1,7 +1,7 @@
 # Важные узлы в сети 
 Сетевые файлы для работы:  
-[Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)     
-[Мировая торговля различными изделиями из металла, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)          
+[Мировая торговля различными изделиями из металла, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm) или [здесь](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/world_trade.paj)       
+[Неформальное общение на лесопилке во время забастовки](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm) или [здесь](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/strike.paj)       
 
 ## Центральность узлов    
 
