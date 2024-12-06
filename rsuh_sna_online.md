@@ -5,5 +5,5 @@
 [[Семинары|rsuh_online_sem]]: материалы семинаров     
 [Лекции](https://disk.yandex.ru/d/SwkR9oMbR-UR1g): ссылка на Yandex Disk      
 [[Задания|tasks]]    
-Текущая ведомость    
+[Текущая ведомость](https://yadi.sk/i/r-Iw8L7gIlMdTg)      
       
