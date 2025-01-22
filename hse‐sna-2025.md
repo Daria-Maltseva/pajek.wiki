@@ -4,7 +4,7 @@ Below you will find the materials on how to work in **Pajek** - program for the 
 
 [[Get started|start]]: how to install Pajek on your computer        
 [[Seminars materials|seminars_sna_hse_2025]]: materials for and from our seminars         
-[[Presentations|readings_sna_hse_2025]]: List of articles to read for presentation and discussion in class 
+[[Presentations|readings_sna_hse_2025]]: List of articles to read for presentation and discussion in class        
 [[Final project|fp2024]]: description of you final project     
 
 [All wiki-pages](https://github.com/Daria-Maltseva/pajek/wiki): find more information about Pajek in my wiki   
