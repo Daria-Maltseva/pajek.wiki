@@ -10,7 +10,7 @@ Here I share some features of network analysis with Pajek - program for the anal
 ## Courses in SNA and Pajek 
 [[Seminar Minor HSE 2022/2023|hseminor]]     
 [[Texts and networks - Faculty of Social Sciences, HSE|hse_sna_2024]]      
-[[Intro to SNA - Faculty of Social Sciences, HSE|hse‐sna]]   
+[[Intro to SNA - Faculty of Social Sciences, HSE|hse‐sna-2025]]   
 [[Intro to SNA - Faculty of Sociology, RSUH|rsuh_sna]]       
 [[Intro to SNA - Faculty of Sociology, RSUH, online|rsuh_sna_online]]         
 [[Intro to SNA - Faculty of Creative Industries|fci_sna]]       
@@ -28,3 +28,5 @@ Here I share some features of network analysis with Pajek - program for the anal
 [[Summer school CSR 2022|sscsr22]]       
 [[Summer school ANR-Lab 2022|14ss2023]]    
 [[Winter school in Tomsk|tomsk2023]]             
+
+[[Archive|hse‐sna]]    
