@@ -141,7 +141,7 @@ k-core - a subgraph where each node is connected to at least a minimum number k 
 Network - Create Partition - k-Core 
 ```
 
-## Task 3 
+## Practical task 3 
 `Go back to the strike dataset. We'll try to use advanced algorithms to improve the visualization of the network (nodes as symbols or people).`
 
 1. Let's take a closer look at the rules for entering information for visualization [via this link](https://github.com/Daria-Maltseva/pajek/wiki/Visual). 
