@@ -11,7 +11,7 @@ During this DASS workshop, you will gain skills in working with the Pajek progra
 First, you need to [install Pajek ](https://github.com/Daria-Maltseva/pajek/wiki/Start)
 
 ## Practical task 1 
-`Manually enter the data on communications between 6 students, create a network file, open it and visualize it in the Pajek program. Transfer mutual connections from arcs to edges, and make the size of nodes proportional to the popularity of students (the number of incoming ties).
+`Manually enter the data on communications between 6 students, create a network file, open it and visualize it in the Pajek program. Transfer mutual connections from arcs to edges, and make the size of nodes proportional to the popularity of students (the number of incoming ties).`
 
 1. Create a list of all nodes 
 ```
