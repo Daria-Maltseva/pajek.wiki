@@ -51,6 +51,34 @@ Network - Create vector - Centrality - Degree - Input
 Draw - Network + First vector 
 ```
 
+### Other network file formats
+
+Without coordinates:       
+[example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1.net)       
+[example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2.net)     
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3.mat)   
+
+With coordinates:     
+[example1](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex1c.net)    
+[example2](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex2c.net)     
+[example3](https://raw.githubusercontent.com/Daria-Maltseva/pajek/master/ex3c.mat)  
+
+Weighted:       
+[USair](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/USAir97.net)    
+
+Multirelational:      
+[Biblio net](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.paj)    
+[Moreno net](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/Moreno.net) 
+
+2-mode:        
+[2-mode](https://github.com/Daria-Maltseva/pajek/blob/master/DAVIS.NET) 
+
+Signed:    
+[Sampson](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/SampsonT4.paj) 
+
+### Pajek project file 
+[Florentine](https://github.com/Daria-Maltseva/pajek/blob/master/Padgett.paj)    
+
 ## Practical task 2
 `Consider working with ready-made network files. Using the example of a dataset on strikes, see what information we have and try to present it in a visualization. Then calculate the basic network characteristics.`       
 
