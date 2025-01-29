@@ -204,3 +204,24 @@ File - Ini File - Save
 ```
 Options - Read / Write - Max vertices to Draw [1000] 
 ```
+
+## Practical task 4 
+`Let's try to work with REALLY LARGE networks.`
+For network multiplication, transpose 2-mode network:    
+```
+Network - 2-mode Network - Transpose 2-mode      
+Select Transposed network as First 
+Select Original network as Second 
+Networks - Multiply Networks - [Result is a 1-mode network? - Yes] 
+```
+For network transformation: 
+```
+[Look at the line values]
+Network - Info - Line values [write the number of clusters to which you`d like to split the line values]
+[Choose the threshold]
+Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold]
+[To remove isolates]
+Network - Create Partition - Centrality - Degree - All [look at partition, see cluster 0] 
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, i.e. don't include cluster 0] 
+We get the network without isolates. 
+```
