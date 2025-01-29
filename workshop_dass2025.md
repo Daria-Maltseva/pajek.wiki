@@ -36,9 +36,7 @@ Save it in the `net` resolution.
 ```
 File - Network - Read
 ```
-or use the button Read Network (first yellow button)         
-![image](https://github.com/user-attachments/assets/69740bab-61e3-4dc1-90fe-0ff6565bb6b5)
-
+or use the button Read Network (first yellow button)       
 
 5. Transform lines  
 ```
