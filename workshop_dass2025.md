@@ -76,7 +76,7 @@ Multirelational:
 Signed:    
 [Sampson](https://raw.githubusercontent.com/Daria-Maltseva/pajek/refs/heads/master/SampsonT4.paj) 
 
-### Pajek project file 
+Pajek project file 
 [Florentine](https://github.com/Daria-Maltseva/pajek/blob/master/Padgett.paj)    
 
 ## Practical task 2
