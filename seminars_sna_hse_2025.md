@@ -4,6 +4,6 @@
   * [[Seminar 3. Advanced visualization|Visual]]        
   * [[Seminar 4. Important nodes|2025_sem3]]         
   * [[Seminar 5. Cohesive subgroups|2025_sem5]]    
-*   [[Seminar 6. Two-mode networks|2025_sem6-1]]        
-  * [[Seminar 6. Community detection|2025_sem6-2]]        
+*   [[Seminar 6. Two-mode networks|2025_sem6_1]]        
+  * [[Seminar 6. Community detection|2025_sem6_2]]        
   * [[Seminar 7. Blockmodeling|2025_sem7]]      
