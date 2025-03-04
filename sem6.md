@@ -1,9 +1,9 @@
 # Blockmodeling in Pajek 
 
 For our blockmodeling analyses, we will use the following datasets - please download them in advance and put to the folder where you work:    
-* [World trade in miscellaneous manufactures of metal, 1994](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm)   
-* [Informal communication within a sawmill on strike](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/strike.htm)   
-* [Student government discussion network](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/student.htm)    
+* [World trade in miscellaneous manufactures of metal, 1994](https://github.com/bavla/Nets/blob/master/data/Pajek/esna/metalWT.md)   
+* [Informal communication within a sawmill on strike](https://github.com/bavla/Nets/blob/master/data/Pajek/esna/strike.md)   
+* [Student government discussion network](https://github.com/bavla/Nets/blob/master/data/Pajek/esna/student.md)    
 
 There are different ways of blockmodeling that you can implement in Pajek. Follow the links and see what we have (these materials are in **English**):         
 * [[Matrices and Permutation|Matrices_Perm]]    
