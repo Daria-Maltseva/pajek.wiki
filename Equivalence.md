@@ -11,7 +11,7 @@ Knowing the (dis)similarities between all pairs of vertices, we can cluster vert
 
 ## Application 
 
-[File](http://vlado.fmf.uni-lj.si/pub/networks/data/esna/metalwt.htm) `world_trade.paj`   
+[File](https://github.com/bavla/Nets/blob/master/data/Pajek/esna/metalWT.md) `world_trade.paj`   
 ```
 Network `Imports_manufactures` - Info  
 Partition `World_system_1980` - Info    
