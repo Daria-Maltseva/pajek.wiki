@@ -8,3 +8,14 @@ Below, the list of reading for the class is provided. You are supposed to read a
 * 26.02 - **Small-world phenomenon and "rich get richer effect"** - Merton, R. K. (1968).The Matthew Effect in Science. Science, 159(3810), 56–63 and Brian Uzzi, Jarrett Spiro (2005). Collaboration and creativity: The small world problem American journal of sociology 111 (2), 447-504. 
 * 05.03 - **Information Diffusion in social networks** - Centola, D., & Macy, M. (2007). Complex contagions and the weakness of long ties. American journal of Sociology, 113(3), 702-734.
 * 05.03 - **Global network structures** - Borgatti, S. P., & Everett, M. G. (2000). Models of Core/Periphery Structures. Social Networks, 21(4), 375–395.
+
+## Additional reading 
+for those who didn't present any article in class. 
+
+Please visit the web-site of the [Social Networks Journal](https://www.sciencedirect.com/journal/social-networks). This is a leading journal in the sphere of social network analysis.    
+1. On the main page, look at the Top cited / Most downloaded / Most popular articles.    
+2. Select the article for reading. 
+3. Prepare a presentation on this article, similar to those which were presented by your classmates (you can have a look at the examples in "2025_SNA_Students folder\Presentations"). 
+4. Send you presentation to me till March 19, 23.59.  
+  
+I will have to grade the presentations with the 0.8 coefficient. 
