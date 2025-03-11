@@ -15,7 +15,7 @@ for those who didn't present any article in class.
 Please visit the web-site of the [Social Networks Journal](https://www.sciencedirect.com/journal/social-networks). This is a leading journal in the sphere of social network analysis.    
 1. On the main page, look at the Top cited / Most downloaded / Most popular articles.    
 2. Select the article for reading. 
-3. Prepare a presentation on this article, similar to those which were presented by your classmates (you can have a look at the examples in "2025_SNA_Students folder\Presentations"). 
-4. Send you presentation to me till March 19, 23.59.  
+3. Prepare a presentation on this article, similar to those which were presented by your classmates (you can have a look at the examples in "2025_SNA_Students folder\Presentations"). In presentation, include 2 additional slides to the slides describing article's content -- 1 slide with explanation of the choice of the article, and 1 slide with some reflection from you about this article. 
+4. Send you presentation to me till March 18, 23.59 via email dmaltseva@hse.ru.         
   
 I will have to grade the presentations with the 0.8 coefficient. 
