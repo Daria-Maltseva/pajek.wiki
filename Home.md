@@ -20,10 +20,9 @@ Here I share some features of network analysis with Pajek - program for the anal
 [[Worskshop HSE 2021|hse]]     
 [[Seminar HSE 2021|hsesna]]     
 [[Workshop MASNA - June, 29, 2023|workshop_masna2023]]       
-[[Worskshop HSE 2024|workshop_dass2024]]   
-[[Worskshop HSE 2026|workshop_dass2026]]                       
+[[Worskshop HSE 2024|workshop_dass2024]]                    
 [[Semiars video|video]]        
-[[Workshop Citation Networks 2025|workshop_cite]]      
+[[Workshop Citation Networks 2025|workshop_cite]]        
 
 ## Schools
 [Summer school bibliometrics 2019](https://github.com/bavla/biblio/wiki/SS19)    
