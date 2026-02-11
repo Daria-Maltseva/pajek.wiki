@@ -21,7 +21,7 @@ Here I share some features of network analysis with Pajek - program for the anal
 [[Seminar HSE 2021|hsesna]]     
 [[Workshop MASNA - June, 29, 2023|workshop_masna2023]]       
 [[Worskshop HSE 2024|workshop_dass2024]]   
-[[Worskshop HSE 2025|workshop_dass2025]]                       
+[[Worskshop HSE 2026|workshop_dass2026]]                       
 [[Semiars video|video]]        
 [[Workshop Citation Networks 2025|workshop_cite]]      
 
