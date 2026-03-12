@@ -12,7 +12,8 @@
 * [Pajek web-site](http://mrvar.fdv.uni-lj.si/pajek/)    
 * [Paejk Manual 2025](http://mrvar.fdv.uni-lj.si/pajek/pajekman.pdf)     
 * [Exploratory Social Network Analysis with Pajek](http://mrvar.fdv.uni-lj.si/pajek/be3.htm)     
-* [Description of Pajek features](https://casmodeling.springeropen.com/articles/10.1186/s40294-016-0017-8)     
+* [Description of Pajek features](https://casmodeling.springeropen.com/articles/10.1186/s40294-016-0017-8) 
+* [Pajek datasets](https://github.com/bavla/Nets/blob/master/data/Pajek/README.md)    
 
 ### Supplementary programs:    
 * [[TextPad|https://www.textpad.com/]] - editing blocks of text
