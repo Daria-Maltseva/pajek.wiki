@@ -2,10 +2,11 @@
 1. Go to [Pajek program](http://mrvar.fdv.uni-lj.si/pajek/). _Read [[more |aboutpajek]] about Pajek_    
 2. For Windows: choose the options you need according to your computer's requirements (32/64 bit) and press "Install Shield" and just follow the Setup Wizard. Please pay attention to which folder your Pajek will be installed (it might be used later).        
 
-3. For MAC OS: follow these [instructions](http://mrvar.fdv.uni-lj.si/pajek/MAC/PajekOSX1.pdf). 2024 update: 
-* Wine from the original instruction from Pajek doesn’t work (in some cases). Download [Wine](https://github.com/Gcenx/macOS_Wine_builds/releases), and then you finally can download Pajek from the website. 
-* Downloaded Pajek to Mac successfully by following this alternative [instruction from official Pajek web-site](http://mrvar.fdv.uni-lj.si/pajek/MAC/Zaretskiy.pdf). 2nd step from the instruction might not be needed.
-* In the new versions of Mac OS Stable Wine is not working, and an option can be to install [Parallels](https://kb.parallels.com/ru/124250) - a virtual Windows OS.      
+3. For MAC OS: 
+* Follow the [instructions](http://mrvar.fdv.uni-lj.si/pajek/MAC/PajekOSX3.pdf) from official web-site.
+! Please note that Pajek is free and its installation does not require any paid software. If you encounter a request to install any paid software, please let me know.
+* Other options could be Instruction-1 or Instruction-2 prepared by the HSE University team and students. 
+    
 
 ### Useful sources:    
 * [Pajek web-site](http://mrvar.fdv.uni-lj.si/pajek/)    
