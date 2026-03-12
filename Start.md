@@ -3,7 +3,7 @@
 2. For Windows: choose the options you need according to your computer's requirements (32/64 bit) and press "Install Shield" and just follow the Setup Wizard. Please pay attention to which folder your Pajek will be installed (it might be used later).        
 
 3. For MAC OS: 
-* Follow the [instructions](http://mrvar.fdv.uni-lj.si/pajek/MAC/PajekOSX3.pdf) from official web-site. Please note that Pajek is free and its installation does not require any paid software. If you encounter a request to install any paid software, please let me know.
+* Follow the [instructions](http://mrvar.fdv.uni-lj.si/pajek/MAC/PajekOSX3.pdf) from official web-site. Please note that _Pajek is free and its installation does not require any paid software_. If you encounter a request to install any paid software, please let me know.
 * Other options could be [Instruction-1](https://github.com/Daria-Maltseva/pajek/blob/master/Pajek_full_Install-1.pdf) or [Instruction-2](https://github.com/Daria-Maltseva/pajek/blob/master/Pajek_Instruction-2.pdf) prepared by the HSE University team and students. 
     
 
