@@ -1,5 +1,5 @@
 ### Installation:    
-1. Go to [Pajek program](http://mrvar.fdv.uni-lj.si/pajek/). _Read [[more |aboutpajek]] about Pajek_    
+1. Go to [Pajek program](http://mrvar.fdv.uni-lj.si/pajek/). Read [[more |aboutpajek]] about Pajek.    
 2. For Windows: choose the options you need according to your computer's requirements (32/64 bit) and press "Install Shield" and just follow the Setup Wizard. Please pay attention to which folder your Pajek will be installed (it might be used later).        
 
 3. For MAC OS: 
